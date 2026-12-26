@@ -1,4 +1,6 @@
-# 2027
+[![Qui porte mes idées ? Présidentielle 2027](.github/entete.png)](https://2027.sylve.org)
+
+# presidentielle-2027
 
 **Compare les programmes des candidats à la présidentielle de 2027 à vos idées, avec leurs phrases exactes et les
 sources.**
@@ -28,7 +30,7 @@ Le détail est dans [METHODE.md](METHODE.md), les études qui l'appuient dans [R
 ## Signaler une erreur
 
 Une phrase mal classée, une source périmée, une position oubliée : ouvrez une
-[issue](https://github.com/s0lness/2027/issues) avec le nom du candidat, le sujet et le lien vers la page qui le montre.
+[issue](https://github.com/s0lness/presidentielle-2027/issues) avec le nom du candidat, le sujet et le lien vers la page qui le montre.
 N'y mettez pas vos propres réponses au quiz.
 
 ## Lancer
