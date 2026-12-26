@@ -16,10 +16,10 @@ const PETIT = 46;
 const ENCRE = "#17181b";
 const DOUX = "#5c5f66";
 const marques: Record<Accord, { mot: string; fond: string; trait: string; trace: string }> = {
-  identique: { mot: "D’accord", fond: "#7a5cf0", trait: "#fff", trace: "M-9 0l6 7 12-14" },
-  proche: { mot: "Proche", fond: "#d9cfff", trait: ENCRE, trace: "M-9 0q4.5-7 9 0t9 0" },
-  different: { mot: "Pas d’accord", fond: "#d2d2ce", trait: ENCRE, trace: "M-7-7l14 14M7-7l-14 14" },
-  absent: { mot: "Avis inconnu", fond: "#fff", trait: DOUX, trace: "M-5 0h10" },
+  identique: { mot: "D’accord", fond: "#2b7a4b", trait: "#fff", trace: "M-9 0l6 7 12-14" },
+  proche: { mot: "Proche", fond: "#c4c3bd", trait: ENCRE, trace: "M-9 0q4.5-7 9 0t9 0" },
+  different: { mot: "Pas d’accord", fond: "#b93a2c", trait: "#fff", trace: "M-7-7l14 14M7-7l-14 14" },
+  absent: { mot: "Avis inconnu", fond: "transparent", trait: DOUX, trace: "M-5 0h10" },
 };
 
 const charger = (source: string) => new Promise<HTMLImageElement>((ok, ko) => {
@@ -56,7 +56,7 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
     c.save();
     c.translate(x, y);
     c.strokeStyle = m.trait;
-    c.lineWidth = 3.5;
+    c.lineWidth = 4;
     c.lineCap = c.lineJoin = "round";
     c.stroke(new Path2D(m.trace));
     c.restore();
@@ -190,4 +190,19 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
   ecrire([carte.adresse], MARGE, pied, 80);
   police(23);
   ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 88, 30);
+}
+
+const CASES = 10;
+
+export function cases(comptes: [number, number, number]) {
+  const total = comptes[0] + comptes[1] + comptes[2];
+  const infidele = (parts: number[]) => parts.reduce((n, p, i) => {
+    const cachee = comptes[i] > 0 !== p > 0 ? 100 : 0;
+    const j = (i + 1) % 3;
+    const ordre = Math.sign(comptes[i] - comptes[j]) * Math.sign(p - parts[j]) < 0 || (comptes[i] === comptes[j] && p !== parts[j]) ? 10 : 0;
+    return n + cachee + ordre + Math.abs(p - (comptes[i] * CASES) / total);
+  }, 0);
+  const barres = Array.from({ length: CASES + 1 }, (_, a) => Array.from({ length: CASES + 1 - a }, (_, b) => [a, b, CASES - a - b])).flat();
+  const barre = barres.reduce((mieux, b) => (infidele(b) < infidele(mieux) - 1e-9 ? b : mieux));
+  return `${barre[0] ? "✓" : ""}${["🟩", "⬜", "🟥"].map((signe, i) => signe.repeat(barre[i])).join("")}${barre[2] ? "✕" : ""}`;
 }

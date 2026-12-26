@@ -7,7 +7,7 @@ import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, t
 import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
 import { bilansSecond, comparable, type Duel, duelSecond, ECARTS_MINIMUM, finalistes, positionsConnues, questionsSecond } from "./second";
-import { type Accord, type Carte, dessiner } from "./partage";
+import { type Accord, type Carte, cases, dessiner } from "./partage";
 import citations from "./jeu.json";
 import controle from "./controle.json";
 import fichier from "./portraits.json";
@@ -298,7 +298,7 @@ function tuiles({ retenus, reactions }: Calcul) {
   const cartes = choisis.map((s) => `<button class="sujet-carte" data-teinte="${s.theme}" data-ouvrir="${s.id}">${icone(s.theme)}<strong>${s.titre}</strong><span class="visages">${retenus.map((b) => visage(b, avis(b, s, reactions[`sujet:${s.id}`]))).join("")}</span></button>`);
   if (coutsDe(retenus).length) cartes.splice(TUILES - 1, 0, `<button class="sujet-carte" data-ouvrir="couts">${icone("impots")}<strong>Le coût de leurs mesures</strong><span class="visages">${retenus.map((b) => `<span class="visage">${portrait(candidats.find((x) => x.id === b.id)!)}</span>`).join("")}</span></button>`);
   return `<h2 class="partie">Sujet par sujet</h2>
-    <p class="legende"><span><b data-etat="identique"></b>D’accord</span><span><b data-etat="proche"></b>Proche</span><span><b data-etat="different"></b>En désaccord</span><span>Visage pâle : rien trouvé</span></p>
+    <p class="legende"><span><b data-etat="identique"></b>D’accord</span><span><b data-etat="proche"></b>Proche</span><span><b data-etat="different"></b>En désaccord</span><span><b data-etat="absent"></b>Rien trouvé</span></p>
     <div class="sujets-cartes">${cartes.join("")}</div>
     ${cartes.length > TUILES ? `<button class="bouton" data-deplier>Voir ${prononcer(cartes.length - TUILES, "autre carte", "autres cartes")}</button>` : ""}`;
 }
@@ -430,6 +430,16 @@ function preparerCarte(quoi: string): Carte {
   };
 }
 
+function preparerTexte(quoi: string) {
+  const { loins, proches, pres, bout } = polesSecond();
+  const barre = (b: Bilan) => cases([b.nombre("identique"), b.nombre("proche"), b.nombre("different")]);
+  const cote = (titre: string, bilans: Bilan[]) => bilans.map((b) => `${titre} : ${dernier(b.id)}\n${barre(b)}`);
+  const [titre, lignes, adresse] = quoi === "second"
+    ? ["2027, 2e tour : et s’il n’en reste que deux ?", proches.length ? [...cote(`Le ${pres}`, proches), ...cote(bout, loins)] : cote("À égalité", loins), "2027.sylve.org/second-tour"]
+    : ["2027, 1er tour : qui porte mes idées ?", calculer().retenus.slice(0, PARTAGES).map((b) => `${dernier(b.id)}\n${barre(b)}`), "2027.sylve.org"];
+  return `${titre}\n\n${lignes.join("\n")}\n\n⬜ proche\n${adresse}`;
+}
+
 const enTexte = (fichier: File) => new Promise<string>((ok, ko) => {
   const lecteur = new FileReader();
   lecteur.onload = () => ok(lecteur.result as string);
@@ -439,6 +449,7 @@ const enTexte = (fichier: File) => new Promise<string>((ok, ko) => {
 
 async function partager(quoi: string) {
   const carte = preparerCarte(quoi);
+  const texte = preparerTexte(quoi);
   const toile = document.createElement("canvas");
   const peindre = async (avecReponses: boolean) => {
     await dessiner(toile, carte, avecReponses);
@@ -450,13 +461,27 @@ async function partager(quoi: string) {
     return navigator.canShare?.(avecTexte) ? avecTexte : { files: [image] };
   };
   const parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image] });
-  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage">${parTelephone ? `<button class="bouton plein" data-envoyer>Partager</button>` : ""}<button class="bouton${parTelephone ? "" : " plein"}" data-copier-image>Copier l’image</button><button class="bouton" data-garder>Enregistrer</button></div>`);
+  montrerFeuille("", "", "Partager mon résultat", `<div class="formes"><button class="bouton" data-forme="image" aria-pressed="true">Image</button><button class="bouton" data-forme="texte" aria-pressed="false">Texte</button></div><div data-vue="image"><label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage">${parTelephone ? `<button class="bouton plein" data-envoyer>Partager</button>` : ""}<button class="bouton${parTelephone ? "" : " plein"}" data-copier-image>Copier l’image</button><button class="bouton" data-garder>Enregistrer</button></div></div><div data-vue="texte" hidden><p class="texte-partage">${texte}</p><p class="repere">Une case vaut environ un dixième des réponses comparées. Vos réponses n’y sont pas.</p><div class="actions-partage seule"><button class="bouton plein" data-copier>Copier en texte</button></div></div>`);
+  feuille.querySelectorAll<HTMLElement>("[data-forme]").forEach((b, _, tous) => b.addEventListener("click", () => {
+    tous.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    feuille.querySelectorAll<HTMLElement>("[data-vue]").forEach((v) => (v.hidden = v.dataset.vue !== b.dataset.forme));
+  }));
+  feuille.querySelector<HTMLElement>("[data-copier]")!.addEventListener("click", async (e) => {
+    const bouton = e.currentTarget as HTMLElement;
+    try {
+      await navigator.clipboard.writeText(texte);
+      bouton.textContent = "Copié";
+    } catch {
+      getSelection()!.selectAllChildren(feuille.querySelector(".texte-partage")!);
+      bouton.textContent = "Texte sélectionné, copiez-le";
+    }
+  });
   const vue = feuille.querySelector<HTMLImageElement>(".carte-partage")!;
   const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]");
   const copier = feuille.querySelector<HTMLButtonElement>("[data-copier-image]")!;
   const garder = feuille.querySelector<HTMLButtonElement>("[data-garder]")!;
   const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
-  const bloquer = (oui: boolean) => [choix, ...feuille.querySelectorAll<HTMLButtonElement>(".actions-partage button")].forEach((x) => (x.disabled = oui));
+  const bloquer = (oui: boolean) => [choix, ...feuille.querySelectorAll<HTMLButtonElement>("[data-vue=image] .actions-partage button")].forEach((x) => (x.disabled = oui));
   const avis = feuille.querySelector<HTMLElement>("[role=status]")!;
   const prevenir = (message: string) => {
     avis.textContent = message;
