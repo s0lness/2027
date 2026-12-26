@@ -430,31 +430,52 @@ function preparerCarte(quoi: string): Carte {
   };
 }
 
+const enTexte = (fichier: File) => new Promise<string>((ok, ko) => {
+  const lecteur = new FileReader();
+  lecteur.onload = () => ok(lecteur.result as string);
+  lecteur.onerror = ko;
+  lecteur.readAsDataURL(fichier);
+});
+
 async function partager(quoi: string) {
   const carte = preparerCarte(quoi);
-  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><canvas class="carte-partage" role="img" aria-label="Image de votre résultat"></canvas><p class="repere">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>Partager</button><button class="bouton" data-garder>Enregistrer</button></div>`);
-  const toile = feuille.querySelector("canvas")!;
-  const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]")!;
-  const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
-  let image: File;
-  const refaire = async () => {
-    await dessiner(toile, carte, choix.checked);
-    image = new File([await new Promise<Blob>((ok) => toile.toBlob((b) => ok(b!), "image/png"))], "mon-resultat-2027.png", { type: "image/png" });
+  const toile = document.createElement("canvas");
+  const peindre = async (avecReponses: boolean) => {
+    await dessiner(toile, carte, avecReponses);
+    return new File([await new Promise<Blob>((ok, ko) => toile.toBlob((b) => (b ? ok(b) : ko()), "image/png"))], "mon-resultat-2027.png", { type: "image/png" });
   };
-  await refaire();
-  const parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image!] });
-  if (!parTelephone) envoyer.textContent = "Copier l’image";
-  choix.addEventListener("change", refaire);
+  let image = await peindre(false);
+  const envoi = () => {
+    const avecTexte = { files: [image], text: `${carte.titre} https://${carte.adresse}` };
+    return navigator.canShare?.(avecTexte) ? avecTexte : { files: [image] };
+  };
+  let parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image] });
+  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>${parTelephone ? "Partager" : "Copier l’image"}</button><button class="bouton" data-garder>Enregistrer</button></div>`);
+  const vue = feuille.querySelector<HTMLImageElement>(".carte-partage")!;
+  const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]")!;
+  const garder = feuille.querySelector<HTMLButtonElement>("[data-garder]")!;
+  const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
+  const avis = feuille.querySelector<HTMLElement>("[role=status]")!;
+  choix.addEventListener("change", async () => {
+    choix.disabled = envoyer.disabled = garder.disabled = true;
+    image = await peindre(choix.checked);
+    Object.assign(vue, { src: await enTexte(image), width: toile.width, height: toile.height });
+    if (!parTelephone) envoyer.textContent = "Copier l’image";
+    choix.disabled = envoyer.disabled = garder.disabled = false;
+  });
   envoyer.addEventListener("click", async () => {
     try {
-      if (parTelephone) return await navigator.share({ files: [image], text: `${carte.titre} https://${carte.adresse}` });
+      if (parTelephone) return await navigator.share(envoi());
       await navigator.clipboard.write([new ClipboardItem({ "image/png": image })]);
       envoyer.textContent = "Image copiée";
     } catch (e) {
-      if ((e as Error).name !== "AbortError") envoyer.textContent = "Impossible ici";
+      if (["AbortError", "InvalidStateError"].includes((e as Error).name)) return;
+      avis.textContent = parTelephone ? "Le partage n’a pas marché. Copiez l’image, ou gardez le doigt appuyé dessus pour l’enregistrer." : "La copie n’a pas marché. Enregistrez l’image, ou gardez le doigt appuyé dessus.";
+      parTelephone = false;
+      envoyer.textContent = "Copier l’image";
     }
   });
-  feuille.querySelector("[data-garder]")!.addEventListener("click", () => {
+  garder.addEventListener("click", () => {
     const lien = Object.assign(document.createElement("a"), { href: URL.createObjectURL(image), download: image.name });
     lien.click();
     setTimeout(() => URL.revokeObjectURL(lien.href), 10_000);
@@ -469,7 +490,7 @@ function resultatSecond() {
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
     <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici.</p>
     ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
-    ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
+    <button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>
     <h2 class="partie">Duel par duel</h2>
     <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous, de + (un peu) à +++ (franchement). = : presque à égalité. ? : on n’en sait pas assez.</p>
     ${duelsDe()}
@@ -563,7 +584,7 @@ function resultat() {
     <h1>${retenus.length ? (retenus.length > 1 ? "Ils portent le plus vos idées" : "Un seul porte vraiment vos idées") : "Personne ne porte vraiment ces idées"}</h1>
     <p class="repere">${retenus.length ? "Touchez un nom pour voir ses phrases exactes et vos désaccords." : "Aucun candidat assez connu ne partage au moins deux de vos réponses avec plus d’accords que de désaccords."}</p>
     ${retenus.map((b) => carte(b, reactions)).join("")}
-    ${retenus.length ? `<a class="bouton plein" href="#/departager/${reste || questions.length + 1}">${reste ? "Voir ce qu’ils veulent faire" : "Voir le départage"}</a>${essai ? `<button class="bouton" data-ouvrir="partager:quiz">Partager mon résultat</button>` : ""}<a class="bouton" href="#/budget">Combien coûtent mes réponses ?</a><a class="bouton" href="#/second">Et au second tour ?</a><a class="bouton" href="#/aucun">Aucun ne me convient</a>`.replace("ce qu’ils veulent", retenus.length > 1 ? "ce qu’ils veulent" : "ce que ce candidat veut") : autrement(calcul)}
+    ${retenus.length ? `<button class="bouton plein" data-ouvrir="partager:quiz">Partager mon résultat</button><a class="bouton" href="#/departager/${reste || questions.length + 1}">${reste ? "Voir ce qu’ils veulent faire" : "Voir le départage"}</a><a class="bouton" href="#/budget">Combien coûtent mes réponses ?</a><a class="bouton" href="#/second">Et au second tour ?</a><a class="bouton" href="#/aucun">Aucun ne me convient</a>`.replace("ce qu’ils veulent", retenus.length > 1 ? "ce qu’ils veulent" : "ce que ce candidat veut") : autrement(calcul)}
     <button class="bouton" data-effacer>Recommencer le quiz</button>
     ${flous.length ? `<h2 class="partie">On n’en sait pas assez</h2><p class="repere">Ce que nous avons trouvé va plutôt dans votre sens. Mais leur avis n’est connu que sur moins d’un tiers de vos réponses : impossible de les comparer aux autres.</p><ul>${flous.map((b) => rangFace(b, `Avis connu sur ${comparees(b)} de vos ${couverture(b).sur} réponses : ${bilanCourt(b)}`)).join("")}</ul>` : ""}
     <h2 class="partie">Un candidat vous attire quand même ?</h2>
