@@ -795,7 +795,7 @@ function fiche(id: string) {
   const phares = (lesquelles: typeof siennes) => lesquelles.map(({ m, x }) => ({ texte: m.texte, cout: m.cout === "Aucun coût donné" ? undefined : m.cout, theme: m.theme, p: x }));
   const cartes = (lesquels: Sujet[]) => lesquels.flatMap((s) => {
     const p = trouver(c.id, s.id);
-    return p ? [{ texte: `<small>${s.titre}</small>${p.option ? nommer(s, reponses(p).join("+")) : "Position pas assez claire"}`, cout: p.detail, theme: s.theme, p }] : [];
+    return p ? [{ texte: `<small>${s.titre}</small>${p.option ? nommer(s, reponses(p).join("+")) : p.nonCompte?.startsWith("Ne correspond") ? "Ne répond pas à notre question" : p.nonCompte}`, cout: p.option ? p.detail : `Notre question : ${s.question}`, theme: s.theme, p }] : [];
   });
   const autres = cartes(themes.flatMap((t) => sujets.filter((s) => s.theme === t.id && !choisis.includes(s))));
   const premieres = [...phares(enTete), ...cartes(choisis.filter((s) => !enTete.some(({ m }) => m.sujet === s.id))).sort((a, b) => Number(!a.p.option) - Number(!b.p.option))];
@@ -847,7 +847,7 @@ function sujet(id: string) {
     <header data-teinte="${s.theme}">${icone(s.theme)}<div><h1>${s.question}</h1>
     ${s.repere ? `<a class="repere" href="${s.repere.url}" target="_blank" rel="noreferrer">${s.repere.texte}<small>${s.repere.source}</small></a>` : ""}</div></header>
     <div class="camps">${s.options.map((o) => colonne(o.texte, tous.filter(({ p }) => compte(p) && reponses(p).includes(o.id)))).join("")}</div>
-    ${flous.length ? `<section class="theme"><h2>Position pas assez claire</h2><div class="flous">${flous.map(({ c, p }) => `<details><summary>${portrait(c)}<span>${nomComplet(c)}</span></summary>${citation(p)}</details>`).join("")}</div></section>` : ""}
+    ${flous.length ? `<section class="theme"><h2>Phrases non comptées</h2><div class="flous">${flous.map(({ c, p }) => `<details><summary>${portrait(c)}<span>${nomComplet(c)}</span></summary>${citation(p)}</details>`).join("")}</div></section>` : ""}
     ${sans.length ? `<section class="theme manque"><h2>Pas de position trouvée</h2><ul>${sans.map((c) => `<li><a href="#/candidat/${c.id}">${nomComplet(c)}</a></li>`).join("")}</ul></section>` : ""}
     ${travaux.length ? `<h2 class="partie">Ce que disent les études</h2>${travaux.map(({ b, bloc }) => `<section class="theme"><h2>${natures[b]}</h2><div>${bloc.map(articleEtude).join("")}</div></section>`).join("")}` : ""}
   </section>`;

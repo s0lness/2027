@@ -54,6 +54,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
 - « Et au second tour ? » (26/12/2026) : `src/second.ts`, page `#/second`, à part du quiz. Logique du moins loin, pas du plus proche. Réponses gardées à part (`second`), celles du quiz reprises et jamais modifiées. Jamais le mot « ennemi ».
   `src/finalistes.json` : les candidats comparés, la règle et le sondage, à revoir à chaque grande enquête. Le soir du premier tour, n'y laisser que les deux qualifiés et revoir les textes qui disent « cinq ».
 - Page Candidats (26/12/2026) : signatures promises visibles dans la liste, tri au choix (alphabétique, signatures), au hasard par défaut. L'ordre au hasard est tiré une fois par ouverture du site, pour ne pas bouger au retour d'une fiche.
+- « Ne répond pas à notre question » (26/12/2026) remplace « Position pas assez claire » : la phrase est souvent nette, c'est notre question qui ne la couvre pas. La question est rappelée sous la phrase.
 - « Contre » à gauche, « Pour » à droite (25/12/2026).
 - Question de précision : une question courte (« Comment ? », « Jusqu’où ? »), puis dessous le choix déjà fait dans un encadré (« Vous voulez… »).
   Les deux textes sont écrits à la main dans `versions.json` (`choix`, `suite`).
