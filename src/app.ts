@@ -372,8 +372,10 @@ let enDuel: string | undefined;
 function rangDuel(d: Duel) {
   const [moi, autre] = d.a === enDuel ? [d.a, d.b] : [d.b, d.a];
   const gagne = d.issue === "moins-loin";
-  const texte = gagne ? `<strong>${dernier(d.moinsLoin)}</strong><small>face à ${dernier(d.moinsLoin === moi ? autre : moi)}</small>` : `<strong>${dernier(moi)} ou ${dernier(autre)}</strong>`;
-  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${gagne ? teteDe(d.moinsLoin) : `<span class="deux">${teteDe(moi)}${teteDe(autre)}</span>`}<span>${texte}</span><em>${gagne ? nettetes[d.palier] : d.issue === "egalite" ? "presque à égalité" : "on n’en sait pas assez"}</em></button></li>`;
+  const [gauche, droite] = gagne && d.moinsLoin === autre ? [autre, moi] : [moi, autre];
+  const noms = `<strong>${dernier(gauche)}</strong>${gagne ? `<small>face à ${dernier(droite)}</small>` : `<strong>ou ${dernier(droite)}</strong>`}`;
+  const mot = gagne ? nettetes[d.palier] : d.issue === "egalite" ? "presque à égalité" : "on n’en sait pas assez";
+  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${teteDe(gauche)}<span>${noms}</span><em>${mot}</em>${teteDe(droite)}</button></li>`;
 }
 
 function duelsDe() {
