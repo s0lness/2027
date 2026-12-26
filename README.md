@@ -25,7 +25,7 @@ qui les reçoive.
   le texte. Une phrase trop vague est affichée mais ne compte pas.
 - **Limites** : il n'y a pas eu de relecture humaine complète, et on en sait moins sur les petits candidats.
 
-Le détail est dans [METHODE.md](METHODE.md), les études qui l'appuient dans [RECHERCHE.md](RECHERCHE.md).
+Le détail est dans [la méthode](docs/METHODE.md), les études qui l'appuient dans [les recherches](docs/RECHERCHE.md).
 
 ## Signaler une erreur
 
@@ -42,7 +42,7 @@ bun install
 bun run servir            # http://127.0.0.1:8427, reconstruit à chaque lancement
 bun run types             # vérifie les types
 bun run build             # construit le site dans dist/
-bun simulation.ts 900     # essaie le quiz sur des profils simulés, une minute environ
+bun outils/simulation.ts 900 # essaie le quiz sur des profils simulés, une minute environ
 ```
 
 Le site est statique. Les positions sont dans `src/positions.json`, les questions dans `src/sujets.json`, le calcul dans

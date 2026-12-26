@@ -1,5 +1,5 @@
-import { candidats, sujets, themes } from "./src/donnees";
-import { cle, compte, conclure, mesureDe, parcours, proximite, reponses, sujetDe, trouver, versions, type Choix, type Etape } from "./src/idees";
+import { candidats, sujets, themes } from "../src/donnees";
+import { cle, compte, conclure, mesureDe, parcours, proximite, reponses, sujetDe, trouver, versions, type Choix, type Etape } from "../src/idees";
 
 const TIRAGES = Number(process.argv[2] ?? 3000);
 const ids = candidats.map((c) => c.id);

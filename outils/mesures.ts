@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 type Piece = { id: string; g: "rp" | "rm" | "dp" | "dm"; v: number; nom: string; src: string };
 type Copie = Record<string, { nom: string; nature: string; effet: number; url: string }>;
 
-const jeu = resolve(process.argv[2] ?? join(import.meta.dir, "../budget-2027"));
+const jeu = resolve(process.argv[2] ?? join(import.meta.dir, "../../budget-2027"));
 const { pieces } = (await import(pathToFileURL(join(jeu, "src/donnees.ts")).href)) as { pieces: Piece[] };
 const budget = (await Bun.file("src/budget.json").json()) as { choix: { piece?: string }[] }[];
 const fichier = Bun.file("src/mesures.json");

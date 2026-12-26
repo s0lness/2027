@@ -1,20 +1,20 @@
 import { cp, mkdir, rm } from "node:fs/promises";
 import { aNettoyer } from "./citations";
-import budget from "./src/budget.json";
-import mesures from "./src/mesures.json";
+import budget from "../src/budget.json";
+import mesures from "../src/mesures.json";
 
-const src = `${import.meta.dir}/src`;
-const dist = `${import.meta.dir}/dist`;
+const src = `${import.meta.dir}/../src`;
+const dist = `${import.meta.dir}/../dist`;
 
 const orales = await aNettoyer();
 if (orales.length) {
-  console.error(`${orales.length} citations avec des hésitations : bun citations.ts, relire, puis --ecrire`);
+  console.error(`${orales.length} citations avec des hésitations : bun outils/citations.ts, relire, puis --ecrire`);
   process.exit(1);
 }
 
 const manquantes = budget.flatMap((p) => p.choix).flatMap((c) => ("piece" in c && c.piece && !(c.piece in mesures) ? [c.piece] : []));
 if (manquantes.length) {
-  console.error(`Mesures absentes de src/mesures.json : ${manquantes.join(", ")}. Lancer bun mesures.ts ../budget-2027`);
+  console.error(`Mesures absentes de src/mesures.json : ${manquantes.join(", ")}. Lancer bun outils/mesures.ts ../budget-2027`);
   process.exit(1);
 }
 

@@ -1,17 +1,17 @@
 # 2027
 
 « Qui porte mes idées ? » : comparateur des programmes de la présidentielle 2027, en ligne sur https://2027.sylve.org
-(`noindex`). Présentation et installation : `README.md`. Règles de position et calcul : `METHODE.md`.
+(`noindex`). Présentation et installation : `README.md`. Règles de position et calcul : `docs/METHODE.md`.
 
 - `src/donnees.ts` : candidats et thèmes. `src/sujets.json`, `positions.json`, `etudes.json` : contenu. `controle.json` : écarts entre lecteurs.
-- `src/idees.ts` : parcours, calcul, sélection des mesures. `src/versions.json` : versions d'une même réponse. `src/app.ts` : vues, jeu. `build.ts` produit `dist/`.
-- `simulation.ts` : profils simulés, avec le vrai calcul. `bun simulation.ts 900` (une minute), à relancer après tout changement de données ou de sélection.
-- `rejeu.ts` : rejoue de vraies réponses avec le code et les données de la version où elles ont été données, puis avec ceux d'ici. `bun rejeu.ts` après tout changement de questions, de positions ou de calcul (`--depuis <commit>` pour un autre départ), `bun rejeu.ts --ajouter <prénom> < texte` pour une nouvelle fiche. Le texte vient du bouton « Copier mes réponses », visible sur l'accueil et le résultat à l'adresse `/?test=1` seulement. Fiches dans `fiches/` du dépôt principal, jamais dans git : ce sont des opinions politiques. Rien n'est envoyé par le site (25/12/2026 : pour ses données de test, pas une fonction pour les visiteurs).
-- Veille (26/12/2026) : mardi et vendredi, sur la machine de l'auteur. Consigne `routines/veille-2027.md`, commandes `veille/veille.ts`, sites et médias admis `veille/sites.ts`, état hors git `veille/etat/`.
+- `src/idees.ts` : parcours, calcul, sélection des mesures. `src/versions.json` : versions d'une même réponse. `src/app.ts` : vues, jeu. `outils/build.ts` produit `dist/`.
+- `outils/simulation.ts` : profils simulés, avec le vrai calcul. `bun outils/simulation.ts 900` (une minute), à relancer après tout changement de données ou de sélection.
+- `outils/rejeu.ts` : rejoue de vraies réponses avec le code et les données de la version où elles ont été données, puis avec ceux d'ici. `bun outils/rejeu.ts` après tout changement de questions, de positions ou de calcul (`--depuis <commit>` pour un autre départ), `bun outils/rejeu.ts --ajouter <prénom> < texte` pour une nouvelle fiche. Le texte vient du bouton « Copier mes réponses », visible sur l'accueil et le résultat à l'adresse `/?test=1` seulement. Fiches dans `fiches/` du dépôt principal, jamais dans git : ce sont des opinions politiques. Rien n'est envoyé par le site (25/12/2026 : pour ses données de test, pas une fonction pour les visiteurs).
+- Veille (26/12/2026) : mardi et vendredi, sur la machine de l'auteur. Consigne `veille/veille-2027.md`, commandes `veille/veille.ts`, sites et médias admis `veille/sites.ts`, état hors git `veille/etat/`.
   Publie seule les promesses de parrainage. Toute position attend un accord humain : la commande `appliquer <numéro>` l'écrit et la publie ensuite. Chaque phrase est relue mot pour mot dans sa page, puis classée par deux lecteurs qui ne voient pas le nom.
   Zemmour (403) et Lalanne refusent la lecture automatique : à lire à la main. Vidéos, sujets à choix multiple et mesures phares : en session. La routine lit le web, elle n'a donc que ses commandes, jamais `appliquer`.
   `VEILLE_OUTILS` désigne le dossier qui fournit `lanceur.ts` (appel du modèle) et `notify.ts` (alerte), hors de ce dépôt ; sans lui, `lire`, `positions`, `relever` et `nouveautes` marchent. `PDFTOTEXT` désigne l'outil PDF s'il n'est pas dans le PATH.
-- `RECHERCHE.md` : études sur la méthode.
+- `docs/RECHERCHE.md` : études sur la méthode.
 - Lancer : `bun install`, `bun run servir`, puis http://127.0.0.1:8427. Avant un push : `bun run types && bun run build`.
 - Déployer : `git push` sur `main`, Cloudflare Pages (projet `programmes-2027`) construit (`bun install && bun run build`, sortie `dist`).
 
@@ -46,7 +46,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
 - 500 signatures (26/12/2026) : `src/signatures.json`, page `#/signatures` et une ligne par candidat. Avant la collecte officielle (fin janvier 2027), seulement des promesses annoncées, datées et sourcées, jamais présentées comme validées.
   Dès la première publication du Conseil constitutionnel, ses chiffres remplacent les promesses. 2022 : compté dans son fichier `parrainagestotal.csv`.
 - Accueil sur ordinateur : le jeu, « Recommencer » et la méthode tiennent sur une seule ligne sous les cartes (26/12/2026). Quatre cartes : quiz, second tour, candidats, sujets (26/12/2026) ; tout tient en 1280 × 720.
-- Cloudflare fait garder `app.js` et `style.css` 4 h aux navigateurs malgré `_headers` : `build.ts` leur ajoute `?v=`.
+- Cloudflare fait garder `app.js` et `style.css` 4 h aux navigateurs malgré `_headers` : `outils/build.ts` leur ajoute `?v=`.
 - « Recommencer le quiz » (25/12/2026) : sous les boutons du résultat, et sur l’accueil dès qu’une réponse existe. Demande une confirmation, puis efface réponses, sujets et budget.
 - Double toucher (26/12/2026) : dans le quiz et le départage, un toucher est ignoré pendant `TEMPS_DE_LIRE` (0,5 s) après chaque nouvel écran, sinon il répond à une question pas encore lue.
 - « Déclarés ou pressentis » (26/12/2026) : Xavier Bertrand n'a pas encore annoncé sa candidature et aucune n'est validée. À revoir à la liste officielle.
@@ -99,7 +99,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
   plein = réduit le déficit, pointillé = le creuse. Toucher ou glisser une mesure la pose, une seule par sujet ; toucher dans la boîte ouvre la bulle qui la retire.
   Jamais de déficit calculé pour un candidat : les programmes ne sont pas tous chiffrés. institutmontaigne.org refuse les lecteurs automatiques : ne pas l'ouvrir, chercher une autre source.
 - Mesures communes avec le jeu (25/12/2026) : la référence est `pieces` dans `src/donnees.ts` du dépôt du jeu. Un choix commun porte `piece` ; montant et lien
-  viennent de `src/mesures.json`, copie écrite par `bun mesures.ts <dossier du jeu>`, à relire puis pousser. Jamais pendant la construction : un travail en cours dans le jeu partirait en ligne. Sans montant depuis le 25/12/2026, comme dans le jeu : éolien 5 (chiffre du seul RN), cotisations 3,9 (barème refondu en 2026), chômage 2 (remplacé par l'accord de 2026).
+  viennent de `src/mesures.json`, copie écrite par `bun outils/mesures.ts <dossier du jeu>`, à relire puis pousser. Jamais pendant la construction : un travail en cours dans le jeu partirait en ligne. Sans montant depuis le 25/12/2026, comme dans le jeu : éolien 5 (chiffre du seul RN), cotisations 3,9 (barème refondu en 2026), chômage 2 (remplacé par l'accord de 2026).
   Ne rattacher que la même mesure. Gardent leur montant : aides aux étrangers (autres aides que `etrang`) et suppression de l'aide médicale. Armée : 6,68 (Sénat) moins 0,25 au texte final
   (https://www.ici.fr/infos/economie-social/budget-2027-les-grandes-mesures-du-texte-en-passe-d-etre-definitivement-adopte-8867547). Aucun lien visible entre les deux sites.
 - Le jeu https://budget-2027.sylve.org (autre dépôt) a déjà les montants du budget, relus : les reprendre, ne pas les refaire.
@@ -122,8 +122,8 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
   Ce compte dépend de nos questions et de notre relevé : corrélation de rang 0,37 avec la présence des mots du sujet dans les textes gardés de 28 candidats. Ne pas l'appeler « importance ».
 - Le site retient lui-même la hauteur de page (`history.state.y`, `scrollRestoration` à `manual`) : un retour ramène là où on était, un lien ouvre en haut.
 - `afficher` redessine tout : la rangée `nav.puces` et la hauteur de page sont remises à leur place quand on passe d'une pilule à l'autre, et la pilule active est toujours montrée.
-- Hésitations de l'oral (25/12/2026) : `bun citations.ts` montre avant et après, relire une par une, puis `--ecrire`. La construction s'arrête s'il en reste.
+- Hésitations de l'oral (25/12/2026) : `bun outils/citations.ts` montre avant et après, relire une par une, puis `--ecrire`. La construction s'arrête s'il en reste.
   Seuls « euh », « heu », « hum », « e » isolés et les petits mots répétés tels quels partent. « nous nous », « plus, plus », « bah », « le la » restent.
-  Pour vérifier une citation contre sa source, passer les deux dans `propre` (`citations.ts`).
+  Pour vérifier une citation contre sa source, passer les deux dans `propre` (`outils/citations.ts`).
 - Quiz sans saut (25/12/2026) : icône ou portrait à gauche, question à droite, contexte dessous ; `.pose` réserve leur hauteur (`--enonce`) ; icône, titre, première réponse et navigation ne bougent
   pas d'un écran à l'autre, en sujet, version et mesure. Une question ou une mesure plus longue que 107 caractères : vérifier qu'elle tient en 375x667. Sur écran trop court, seules les réponses défilent.

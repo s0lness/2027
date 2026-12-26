@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { propre } from "../citations";
+import { propre } from "../outils/citations";
 
 const AGENT = "veille-programmes/1.0";
 const INTERDITS = ["dieudolalanne2027.com", "institutmontaigne.org", "ladepeche.fr", "tf1info.fr", "bfmtv.com", "leparisien.fr", "lejdd.fr", "europe1.fr", "ouest-france.fr", "reporterre.net", "x.com", "twitter.com"];

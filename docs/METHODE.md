@@ -89,7 +89,7 @@ départage. La plupart de ces mesures n'ont pas été cherchées chez les autres
 
 ## Vérifier le calcul
 
-`bun simulation.ts 900` crée des profils qui pensent comme un candidat et regarde si le quiz le retrouve. Avec les
+`bun outils/simulation.ts 900` crée des profils qui pensent comme un candidat et regarde si le quiz le retrouve. Avec les
 thèmes tirés au sort, il est retrouvé dans environ 65 % des cas et affiché à part, faute de positions connues, dans
 12 à 13 %. Le résultat dépend des questions posées et de ce qu'on a trouvé chez chaque candidat.
 

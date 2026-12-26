@@ -1,9 +1,9 @@
 import { mkdir, readdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
-import type { Bilan, Fiche } from "./src/idees";
+import type { Bilan, Fiche } from "../src/idees";
 
-type Moteur = typeof import("./src/idees") & Pick<typeof import("./src/donnees"), "candidats" | "sujets" | "themes">;
+type Moteur = typeof import("../src/idees") & Pick<typeof import("../src/donnees"), "candidats" | "sujets" | "themes">;
 type Partielle = Pick<Fiche, "version" | "reactions" | "doubles"> & { manque: string };
 type Gardee = (Fiche | Partielle) & { nom: string; date: string };
 
@@ -12,7 +12,7 @@ const dossier = join(dirname(resolve((await Bun.$`git rev-parse --git-common-dir
 await mkdir(dossier, { recursive: true });
 
 const charger = async (src: string): Promise<Moteur> => ({ ...(await import(join(src, "donnees.ts"))), ...(await import(join(src, "idees.ts"))) });
-const present = await charger(join(import.meta.dir, "src"));
+const present = await charger(join(import.meta.dir, "../src"));
 async function auCommit(ref: string) {
   const sha = (await Bun.$`git rev-parse --verify ${`${ref}^{commit}`}`.text()).trim();
   const racine = join(tmpdir(), "2027-rejeu", sha);

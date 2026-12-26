@@ -20,8 +20,8 @@ const citations = (noeud: unknown): string[] =>
 
 export async function aNettoyer() {
   const trouvees: { fichier: string; avant: string; apres: string }[] = [];
-  for (const nom of new Glob("*.json").scanSync(`${import.meta.dir}/src`)) {
-    const fichier = `${import.meta.dir}/src/${nom}`;
+  for (const nom of new Glob("*.json").scanSync(`${import.meta.dir}/../src`)) {
+    const fichier = `${import.meta.dir}/../src/${nom}`;
     for (const avant of citations(await Bun.file(fichier).json())) if (propre(avant) !== avant) trouvees.push({ fichier, avant, apres: propre(avant) });
   }
   return trouvees;
