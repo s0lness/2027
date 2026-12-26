@@ -7,7 +7,7 @@ import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, t
 import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
 import { bilansSecond, comparable, type Duel, duelSecond, ECARTS_MINIMUM, finalistes, positionsConnues, questionsSecond } from "./second";
-import { type Accord, type Carte, cases, dessiner } from "./partage";
+import { type Accord, type Carte, cases, dessiner, marques } from "./partage";
 import citations from "./jeu.json";
 import controle from "./controle.json";
 import fichier from "./portraits.json";
@@ -387,10 +387,29 @@ function duelsDe() {
   return `<div class="duels"><div class="qui-duel" role="group" aria-label="Candidat">${finalistes.candidats.map((id) => `<button data-duels-de="${id}" aria-pressed="${id === enDuel}">${teteDe(id)}<span>${dernier(id)}</span></button>`).join("")}</div><ul>${duels.map(rangDuel).join("")}</ul></div>`;
 }
 
+const MARQUES = [["identique", "accord", "accords"], ["proche", "proche", "proches"], ["different", "désaccord", "désaccords"]] as const;
+
 function pole(b: Bilan, etat: "identique" | "different") {
   const dedans = b.lignes.filter((l) => l.etat === etat);
   const reste = dedans.length - RAISONS;
-  return `<button class="pole" data-ouvrir="tete:${b.id}">${teteDe(b.id)}<strong>${nomDe(b.id)}</strong><small>${bilanCourt(b)}</small>${dedans.length ? `<span><b data-etat="${etat}"></b>${etat === "identique" ? "Avec vous" : "Contre vous"}</span><ul>${dedans.slice(0, RAISONS).map((l) => `<li>${titreDe(l.e)}</li>`).join("")}${reste > 0 ? `<li>et ${prononcer(reste, "autre", "autres")}</li>` : ""}</ul>` : ""}</button>`;
+  return `<article class="pole">${teteDe(b.id)}<h3><button data-ouvrir="tete:${b.id}">${nomDe(b.id)}</button></h3><p class="compte">${MARQUES.map(([e, un, plusieurs]) => `<span><b data-etat="${e}"></b>${b.nombre(e)}<span class="lu"> ${b.nombre(e) > 1 ? plusieurs : un}</span></span>`).join("")}</p>${dedans.length ? `<h4><b data-etat="${etat}"></b>${etat === "identique" ? "Avec vous" : "Contre vous"}</h4><ul>${dedans.slice(0, RAISONS).map((l) => `<li>${titreDe(l.e)}</li>`).join("")}${reste > 0 ? `<li>et ${prononcer(reste, "autre", "autres")}</li>` : ""}</ul>` : ""}</article>`;
+}
+
+function colonnePoles(titre: string, bilans: Bilan[], etat: "identique" | "different") {
+  const [premier, ...autres] = bilans.map((b) => pole(b, etat));
+  return `<section><h2>${titre}</h2>${premier}${autres.length ? `<div class="ex-aequo">${autres.join("")}</div>` : ""}</section>`;
+}
+
+const PILE = 72;
+function pile(b: Bilan) {
+  const total = comparees(b);
+  let y = 0;
+  return `<svg class="pile" viewBox="0 0 24 ${PILE}" aria-hidden="true">${[...MARQUES].reverse().map(([e]) => {
+    const h = (PILE * b.nombre(e)) / total;
+    const milieu = y + h / 2;
+    y += h;
+    return h ? `<rect y="${y - h}" width="24" height="${h}" fill="${marques[e].fond}"/>${h > 15 ? `<path d="${marques[e].trace}" transform="translate(12,${milieu}) scale(.6)" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>` : ""}` : "";
+  }).join("")}</svg>`;
 }
 
 function polesSecond() {
@@ -523,7 +542,7 @@ function resultatSecond() {
   enDuel ??= connus.at(-1)!.id;
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
     <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici.</p>
-    ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
+    ${proches.length ? `<div class="poles">${colonnePoles(bout, loins, "different")}<div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}${pile(b)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div>${colonnePoles(`Le ${pres}`, proches, "identique")}</div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     <button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>
     <h2 class="partie">Duel par duel</h2>
     <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous, de + (un peu) à +++ (franchement). = : presque à égalité. ? : on n’en sait pas assez.</p>
@@ -538,14 +557,19 @@ function ouvrirDuel(a: string, b: string) {
   const [x, y] = [a, b].map((id) => bilans.find((l) => l.id === id)!);
   const d = duelSecond(x, y);
   const reactions = reactionsSecond();
-  const lignes = d.ecarts.map(({ sujet, vers }) => {
+  const etats = (sujet: string) => [x, y].map((l) => l.lignes.find((k) => k.e.id === sujet)!.etat);
+  const oppose = (sujet: string) => Number(etats(sujet).includes("identique") && etats(sujet).includes("different"));
+  const rangee = (sujet: string, vers?: string) => {
     const s = sujetDe(sujet);
-    return `<details class="point"><summary><span>${s.titre}<small><b>Vous</b> ${nommer(s, reactions[`sujet:${sujet}`])}</small>${[a, b].map((id) => `<small><b>${dernier(id)}</b> ${annoncer(s, trouver(id, sujet)!)}</small>`).join("")}<small class="vers">${teteDe(vers)}Plus près de vous</small></span></summary>${[a, b].map((id) => `<p class="etat">${nomDe(id)}</p>${extrait(trouver(id, sujet)!)}`).join("")}</details>`;
-  });
-  const pareils = d.communs - d.ecarts.length;
+    const [p, q] = etats(sujet);
+    return `<details class="point croise"><summary><span class="tuile" data-teinte="${s.theme}">${icone(s.theme)}</span><span>${s.titre}<small><b>Vous</b> ${nommer(s, reactions[`sujet:${sujet}`])}</small>${vers && p === q ? `<small>${dernier(vers)} un peu plus près</small>` : ""}</span>${[p, q].map((e, i) => `<b data-etat="${e}"><span class="lu">${dernier([a, b][i])} : ${accords[e]}</span></b>`).join("")}</summary>${[a, b].map((id, i) => `<p class="etat"><b data-etat="${[p, q][i]}"></b><span>${nomDe(id)}<strong>${annoncer(s, trouver(id, sujet)!)}</strong></span></p>${extrait(trouver(id, sujet)!)}`).join("")}</details>`;
+  };
+  const separes = [...d.ecarts].sort((e, f) => oppose(f.sujet) - oppose(e.sujet));
+  const pareils = x.lignes.filter((l, i) => l.etat !== "absent" && y.lignes[i].etat !== "absent" && !d.ecarts.some((e) => e.sujet === l.e.id));
+  const groupe = (titre: string, rangees: string[]) => (rangees.length ? `<section class="resultat croises"><h3>${titre}<i>${rangees.length}</i></h3><p class="entetes" aria-hidden="true">${[a, b].map((id) => `<span>${teteDe(id)}${dernier(id)}</span>`).join("")}</p>${rangees.join("")}</section>` : "");
   montrerFeuille("", `<span class="deux">${teteDe(a)}${teteDe(b)}</span>`, `${dernier(a)} ou ${dernier(b)} ?`, `<p><strong>${direIssue(d)}</strong>${d.loin ? "<br>Les deux sont loin de vous." : ""}</p>
-    ${lignes.length ? `<div class="resultat"><h3>Ce qui les sépare par rapport à vous</h3>${lignes.join("")}</div>` : ""}
-    <p class="repere">${pareils ? `Sur ${prononcer(pareils, "autre sujet", "autres sujets")}, ils sont à la même distance de vous. ` : ""}${x.lignes.length > d.communs ? `Sur ${prononcer(x.lignes.length - d.communs, "sujet", "sujets")}, l’avis d’au moins un des deux n’a pas été trouvé.` : ""}</p>`);
+    ${groupe("Ce qui les sépare", separes.map((e) => rangee(e.sujet, e.vers)))}${groupe("À la même distance de vous", pareils.map((l) => rangee(l.e.id)))}
+    ${x.lignes.length > d.communs ? `<p class="repere">Sur ${prononcer(x.lignes.length - d.communs, "sujet", "sujets")}, l’avis d’au moins un des deux n’a pas été trouvé.</p>` : ""}`);
 }
 
 function duel(numero: number) {

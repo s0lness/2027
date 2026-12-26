@@ -20,7 +20,7 @@
 Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuancées, passage direct
 à la question suivante avec retour possible, le jeu « Qui a dit ça ? », des photos traitées de façon homogène.
 
-- Une couleur par thème, jamais par candidat ou parti. Vert et rouge : juste ou faux dans le jeu, recettes et dépenses dans le budget et, depuis le 26/12/2026 (demande de Sylve : « vert rouge gris que ce soit simple à comprendre »), accord et désaccord. Un seul code partout, site, image et texte collé : vert ✓ accord, gris ~ proche, rouge ✕ désaccord, tiret sans couleur quand rien n'est trouvé. Toujours le signe avec la couleur : vert et rouge se confondent pour un daltonien. La couleur porte sur la réponse, jamais sur un portrait ou un nom. Les violets des duels disent l'ampleur de l'écart, pas l'accord.
+- Une couleur par thème, jamais par candidat ou parti. Vert et rouge : juste ou faux dans le jeu, recettes et dépenses dans le budget et, depuis le 26/12/2026 (demande de Sylve : « vert rouge gris que ce soit simple à comprendre »), accord et désaccord. Un seul code partout, site, image et texte collé : vert ✓ accord, gris ~ proche, rouge ✕ désaccord, tiret sans couleur quand rien n'est trouvé. Toujours le signe avec la couleur : vert et rouge se confondent pour un daltonien. La couleur porte sur la réponse, jamais sur un portrait ou un nom. Les violets des duels disent l'ampleur de l'écart, pas l'accord. Au 2e tour (26/12/2026), une barre rouge, gris, vert sous chaque portrait remplace le dégradé (essayé aussi : un axe à l'échelle, où les points se chevauchent), et le détail d'un duel met d'abord les sujets qui séparent les deux candidats.
 - Une seule police, celle du système, citations comprises (25/12/2026). Dans une carte : 17 px gras pour le titre, 15 px pour tout le reste. Aucun logo de parti.
 - `src/portraits.json` : photos libres et crédits. Ne jamais corriger la luminosité d'un visage.
 - `src/icones.ts` : une icône au trait par thème (25/12/2026).
@@ -35,7 +35,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
   Aucun élément teinté `fixed` ou `sticky` au bord de l'écran : Safari en prend la couleur et peut la garder.
 - Un candidat dont l'avis est connu sur moins d'un tiers des
   réponses est montré à part, « On n'en sait pas assez », avec la raison (nouveau tri, 25/12/2026).
-- Toujours en clair, même si l'appareil est en sombre (25/12/2026). Page candidat : mesures phares et refus en cartes, la couleur du thème.
+- Toujours en clair, même si l'appareil est en sombre (25/12/2026). Certains lecteurs forcent le sombre avec leur navigateur ou une extension, qui recolore fonds et textes mais laisse ombres, dégradés et images : un signe utile passe par `currentColor` ou se lit sur blanc comme sur noir, jamais par un dégradé (26/12/2026). Page candidat : mesures phares et refus en cartes, la couleur du thème.
 - « Ce qui compte pour vous » (25/12/2026, remplace le choix sujet par sujet, jugé trop précis et trop long) : onze grandes idées à cocher,
   `grandesIdees` dans `donnees.ts`, choix gardé dans `2027:compte` (jamais `2027:idees`, la clé des réponses du quiz : la confusion a fait planter Candidats et effacé des réponses le 25/12/2026) ; tant que rien n'est coché, les thèmes du quiz servent. Sur chaque candidat, mesures puis positions liées en tête,
   pour ou contre. Aucun effet sur le quiz. Tout nouveau sujet, et toute mesure sans `sujet`, se rattache à au moins une idée.

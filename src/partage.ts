@@ -15,9 +15,9 @@ const RANGEE = 222;
 const PETIT = 46;
 const ENCRE = "#17181b";
 const DOUX = "#5c5f66";
-const marques: Record<Accord, { mot: string; fond: string; trait: string; trace: string }> = {
+export const marques: Record<Accord, { mot: string; fond: string; trait: string; trace: string }> = {
   identique: { mot: "D’accord", fond: "#2b7a4b", trait: "#fff", trace: "M-9 0l6 7 12-14" },
-  proche: { mot: "Proche", fond: "#c4c3bd", trait: ENCRE, trace: "M-9 0q4.5-7 9 0t9 0" },
+  proche: { mot: "Proche", fond: "#807d74", trait: "#fff", trace: "M-9 0q4.5-7 9 0t9 0" },
   different: { mot: "Pas d’accord", fond: "#b93a2c", trait: "#fff", trace: "M-7-7l14 14M7-7l-14 14" },
   absent: { mot: "Avis inconnu", fond: "transparent", trait: DOUX, trace: "M-5 0h10" },
 };
