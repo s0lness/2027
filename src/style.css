@@ -549,7 +549,8 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .avec { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: 8px; }
 .avec input { width: 20px; height: 20px; accent-color: var(--accent); }
 .actions-partage { position: sticky; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 0; background: var(--fond); }
-.actions-partage .bouton { margin: 0; }
+.actions-partage .bouton { margin: 0; padding-inline: 8px; }
+.actions-partage [data-envoyer] { grid-column: 1 / -1; }
 .actions-partage .bouton:disabled { opacity: .45; }
 .milieu { grid-column: span 2; order: 3; margin-top: 16px; }
 .sens { display: flex; justify-content: space-between; font-size: 14px; font-weight: 650; }

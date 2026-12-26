@@ -449,30 +449,39 @@ async function partager(quoi: string) {
     const avecTexte = { files: [image], text: `${carte.titre} https://${carte.adresse}` };
     return navigator.canShare?.(avecTexte) ? avecTexte : { files: [image] };
   };
-  let parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image] });
-  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>${parTelephone ? "Partager" : "Copier l’image"}</button><button class="bouton" data-garder>Enregistrer</button></div>`);
+  const parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image] });
+  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage">${parTelephone ? `<button class="bouton plein" data-envoyer>Partager</button>` : ""}<button class="bouton${parTelephone ? "" : " plein"}" data-copier-image>Copier l’image</button><button class="bouton" data-garder>Enregistrer</button></div>`);
   const vue = feuille.querySelector<HTMLImageElement>(".carte-partage")!;
-  const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]")!;
+  const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]");
+  const copier = feuille.querySelector<HTMLButtonElement>("[data-copier-image]")!;
   const garder = feuille.querySelector<HTMLButtonElement>("[data-garder]")!;
   const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
+  const bloquer = (oui: boolean) => [choix, ...feuille.querySelectorAll<HTMLButtonElement>(".actions-partage button")].forEach((x) => (x.disabled = oui));
   const avis = feuille.querySelector<HTMLElement>("[role=status]")!;
+  const prevenir = (message: string) => {
+    avis.textContent = message;
+    avis.scrollIntoView({ block: "center" });
+  };
   choix.addEventListener("change", async () => {
-    choix.disabled = envoyer.disabled = garder.disabled = true;
+    bloquer(true);
     image = await peindre(choix.checked);
     Object.assign(vue, { src: await enTexte(image), width: toile.width, height: toile.height });
-    if (!parTelephone) envoyer.textContent = "Copier l’image";
-    choix.disabled = envoyer.disabled = garder.disabled = false;
+    copier.textContent = "Copier l’image";
+    bloquer(false);
   });
-  envoyer.addEventListener("click", async () => {
+  envoyer?.addEventListener("click", async () => {
     try {
-      if (parTelephone) return await navigator.share(envoi());
-      await navigator.clipboard.write([new ClipboardItem({ "image/png": image })]);
-      envoyer.textContent = "Image copiée";
+      await navigator.share(envoi());
     } catch (e) {
-      if (["AbortError", "InvalidStateError"].includes((e as Error).name)) return;
-      avis.textContent = parTelephone ? "Le partage n’a pas marché. Copiez l’image, ou gardez le doigt appuyé dessus pour l’enregistrer." : "La copie n’a pas marché. Enregistrez l’image, ou gardez le doigt appuyé dessus.";
-      parTelephone = false;
-      envoyer.textContent = "Copier l’image";
+      if (!["AbortError", "InvalidStateError"].includes((e as Error).name)) prevenir("Le partage n’a pas marché. Copiez l’image ou enregistrez-la.");
+    }
+  });
+  copier.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": Promise.resolve(image) })]);
+      copier.textContent = "Image copiée";
+    } catch {
+      prevenir("La copie n’a pas marché. Enregistrez l’image, ou gardez le doigt appuyé dessus.");
     }
   });
   garder.addEventListener("click", () => {

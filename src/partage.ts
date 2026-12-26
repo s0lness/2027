@@ -96,7 +96,7 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
   const hauteurTableau = 150 + hauteurs.reduce((n, h) => n + h, 0) + 24;
   const bas = avecReponses ? hautTableau + hauteurTableau + 32 : hautTableau;
   toile.width = LARGEUR;
-  toile.height = bas + (avecReponses ? 64 : 0) + 150;
+  toile.height = bas + (avecReponses ? 64 : 0) + 190;
 
   c.fillStyle = carte.fond;
   c.fillRect(0, 0, toile.width, toile.height);
@@ -185,9 +185,9 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
       x += 52 + c.measureText(marques[a].mot).width + 34;
     }
   }
-  const pied = toile.height - 118;
-  police(34, 750);
-  ecrire([carte.adresse], MARGE, pied, 46);
+  const pied = toile.height - 160;
+  ajuster(carte.adresse, 68, 850, interieur);
+  ecrire([carte.adresse], MARGE, pied, 80);
   police(23);
-  ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 48, 30);
+  ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 88, 30);
 }
