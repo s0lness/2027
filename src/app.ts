@@ -377,25 +377,22 @@ function questionSecond(questions: string[], n: number) {
 
 const issues = { egalite: "Presque à égalité", inconnu: "On n’en sait pas assez" };
 const nettetes = ["", "un peu", "nettement", "franchement"];
-const signes = ["=", "+", "++", "+++"];
-const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `${dernier(d.moinsLoin)} est ${nettetes[d.palier]} moins loin de vous` : issues[d.issue]);
-let enDuel: string | undefined;
+const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `Vous êtes ${nettetes[d.palier]} plus proche ${/^[AEIOUÉ]/.test(nomDe(d.moinsLoin)) ? "d’" : "de "}${nomDe(d.moinsLoin)}` : issues[d.issue]);
 
-function rangDuel(d: Duel) {
-  const [moi, autre] = d.a === enDuel ? [d.a, d.b] : [d.b, d.a];
-  const gagne = d.issue === "moins-loin";
-  const [gauche, droite] = gagne && d.moinsLoin === autre ? [autre, moi] : [moi, autre];
-  const noms = `<strong>${dernier(gauche)}</strong>${gagne ? `<small>face à ${dernier(droite)}</small>` : `<strong>ou ${dernier(droite)}</strong>`}`;
-  const mot = gagne ? nettetes[d.palier] : d.issue === "egalite" ? "presque à égalité" : "on n’en sait pas assez";
-  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${teteDe(gauche)}<span>${noms}</span><em><span aria-hidden="true">${d.issue === "inconnu" ? "?" : signes[d.palier]}</span><span class="lu">${mot}</span></em>${teteDe(droite)}</button></li>`;
-}
+const SUJETS_DUEL = 4;
+let paireDuel: string[] = [];
 
 function duelsDe() {
   const bilans = calculerSecond();
-  const lui = bilans.find((b) => b.id === enDuel)!;
-  const cote = (d: Duel) => (d.issue === "inconnu" ? -2 : d.issue === "egalite" ? 0 : d.moinsLoin === enDuel ? d.force : -d.force);
-  const duels = bilans.filter((b) => b !== lui).map((b) => duelSecond(lui, b)).sort((x, y) => cote(y) - cote(x));
-  return `<div class="duels"><div class="qui-duel" role="group" aria-label="Candidat">${finalistes.candidats.map((id) => `<button data-duels-de="${id}" aria-pressed="${id === enDuel}">${teteDe(id)}<span>${dernier(id)}</span></button>`).join("")}</div><ul>${duels.map(rangDuel).join("")}</ul></div>`;
+  const [x, y] = paireDuel.map((id) => bilans.find((b) => b.id === id)!);
+  const d = duelSecond(x, y);
+  const [loin, pres] = d.moinsLoin === x.id ? [y, x] : [x, y];
+  const reactions = reactionsSecond();
+  const etat = (b: Bilan, sujet: string) => b.lignes.find((l) => l.e.id === sujet)!.etat;
+  const cote = (b: Bilan) => `<div class="camp">${teteDe(b.id)}<strong>${dernier(b.id)}</strong></div>`;
+  return `<div class="duels"><div class="qui-duel" role="group" aria-label="Candidats">${finalistes.candidats.map((id) => `<button data-duels-de="${id}" aria-pressed="${paireDuel.includes(id)}">${teteDe(id)}<span>${dernier(id)}</span></button>`).join("")}</div><div class="face-a-face">${cote(loin)}<span>ou</span>${cote(pres)}<p role="status">${direIssue(d)}${d.loin ? "<small>Les deux sont loin de vous</small>" : ""}</p>
+    <ul>${d.ecarts.slice(0, SUJETS_DUEL).map((e) => `<li><b data-etat="${etat(loin, e.sujet)}"></b><span>${sujetDe(e.sujet).titre}<small>Vous : ${nommer(sujetDe(e.sujet), reactions[`sujet:${e.sujet}`])}</small></span><b data-etat="${etat(pres, e.sujet)}"></b></li>`).join("")}</ul>
+    <button class="bouton" data-ouvrir="second:${loin.id}:${pres.id}">Voir tous les sujets</button></div></div>`;
 }
 
 const comptes = { different: ["désaccord", "désaccords"], proche: ["proche", "proches"], identique: ["accord", "accords"] } as const;
@@ -550,13 +547,14 @@ function resultatSecond() {
   const { connus, loins, proches, devant, pres, bout } = polesSecond();
   if (!connus.length) return `<section class="etroit resultat second"><h1>On n’en sait pas assez</h1><p class="repere">Il faut au moins ${ECARTS_MINIMUM} réponses comparables avec un candidat.</p><a class="bouton plein" href="#/second/1">Revoir les questions</a></section>`;
   const noms = new Intl.ListFormat("fr").format(devant.map((b) => nomDe(b.id)));
-  enDuel ??= connus.at(-1)!.id;
+  const rives = connus.length > 1 ? connus : calculerSecond();
+  if (!paireDuel.length) paireDuel = [rives[0].id, rives.at(-1)!.id];
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
     <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici.</p>
     ${proches.length ? `<div class="poles">${colonnePoles(bout, loins, "different")}<div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}${pile(b)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div>${colonnePoles(`Le ${pres}`, proches, "identique")}</div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     <button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>
     <h2 class="partie">Duel par duel</h2>
-    <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous, de + (un peu) à +++ (franchement). = : presque à égalité. ? : on n’en sait pas assez.</p>
+    <p class="repere">Touchez deux candidats.</p>
     ${duelsDe()}
     <h2 class="partie">Comment c’est calculé</h2>
     <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. L’écart compte moins quand il repose sur peu de sujets : « franchement » en demande au moins cinq. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
@@ -1217,7 +1215,7 @@ racine.addEventListener("click", (e) => {
 racine.addEventListener("click", (e) => {
   const id = (e.target as HTMLElement).closest<HTMLElement>("[data-duels-de]")?.dataset.duelsDe;
   if (!id) return;
-  enDuel = id;
+  paireDuel = [paireDuel.filter((x) => x !== id).at(-1)!, id];
   racine.querySelector(".duels")!.outerHTML = insecables(duelsDe());
   racine.querySelector<HTMLElement>(`[data-duels-de="${id}"]`)!.focus();
 });
