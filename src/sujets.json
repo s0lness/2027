@@ -72,7 +72,7 @@
  {
   "id": "fin-de-vie",
   "theme": "sante",
-  "titre": "Fin de vie",
+  "titre": "Loi sur l’aide à mourir",
   "question": "Que faire de la loi qui crée une aide à mourir ?",
   "repere": {
    "texte": "Une loi d’août 2026 crée une aide à mourir sous conditions. Application annoncée pour janvier 2027",
@@ -82,7 +82,7 @@
   "options": [
    {
     "id": "oui",
-    "texte": "Garder ce droit"
+    "texte": "Garder cette loi"
    },
    {
     "id": "referendum",
@@ -90,7 +90,7 @@
    },
    {
     "id": "non",
-    "texte": "Supprimer ce droit"
+    "texte": "L’abroger"
    }
   ],
   "proches": []
@@ -505,7 +505,7 @@
    },
    {
     "id": "rien",
-    "texte": "Rien d’urgent, ce n’est pas un problème",
+    "texte": "Ce n’est pas la priorité",
     "seule": true
    }
   ],

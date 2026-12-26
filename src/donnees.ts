@@ -55,7 +55,7 @@ export type Etude = {
 export const motsCles: Record<string, string> = {
   "medecins": "désert médical docteur généraliste santé hôpital",
   "remboursement": "sécurité sociale mutuelle assurance maladie franchise santé médicaments",
-  "fin-de-vie": "euthanasie suicide assisté mourir santé",
+  "fin-de-vie": "fin de vie euthanasie suicide assisté mourir santé",
   "prix": "inflation pouvoir d’achat tva carburant essence blocage vie chère",
   "smic": "salaire minimum pouvoir d’achat rémunération paie",
   "chomage": "assurance chômage france travail pôle emploi indemnités",
