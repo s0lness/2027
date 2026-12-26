@@ -115,8 +115,8 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
 - Une question porte sur un sens (plus, moins, comme aujourd’hui), jamais sur un montant. Le chiffre du
   candidat va dans `detail`, sous la réponse, et doit figurer dans sa citation.
 - Photos : licence et auteur vérifiés à la source le 25/12/2026 (Commons, ou l'espace presse du candidat). Sans licence claire, initiales.
-  Restent en initiales : Labib, Legrand, Markovic (rien de libre trouvé) et Durif (pas d'image libre convenable).
-- Aperçu de lien (25/12/2026) : `src/apercu.png`, 1200 × 630, titre et icônes des thèmes, jamais un candidat. `robots.txt` laisse lire le site, c’est `noindex` qui le tient hors des moteurs : bloquer `robots.txt` casserait l’aperçu.
+  Restent en initiales : Labib, Legrand, Markovic. Recherche refaite à fond le 26/12/2026 (Commons, Wikidata, Openverse et Flickr, vidéos YouTube sous Creative Commons, sites des partis) : rien de libre. Les images du NPA-R sur Commons y ont été versées par des tiers, auteur inconnu : ne pas les prendre. Durif : image d'une vidéo CC BY de chatzefratz, licence relue par Commons.
+- Aperçu de lien (25/12/2026) : `src/apercu.png`, 1200 × 630, titre et portraits des 31 candidats, tous à la même taille, dans un ordre tiré au sort, initiales sans photo ; `src/apercu-second.png` montre ceux de `finalistes.json` (choix de Sylve, 26/12/2026). Les refaire quand une photo ou une liste change. `robots.txt` laisse lire le site, c’est `noindex` qui le tient hors des moteurs : bloquer `robots.txt` casserait l’aperçu.
 - Barre du haut sous 860 px : 44 px de haut, texte 15 px, étapes du quiz à 18 px au moins de la ligne (25/12/2026, sur Android). Android affiche Roboto, plus large que la police de l’iPhone : contrôler aussi avec Arial, en 360 et 412 px.
 - Pas de bandeau « version d'essai » (25/12/2026). La date du relevé est dans la page Méthode, à changer à chaque relecture complète des sources.
 - Page des sujets (25/12/2026) : les onze `grandesIdees` en cartes, puis leurs sujets en cartes, et une recherche. Un sujet peut être dans plusieurs catégories.
