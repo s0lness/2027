@@ -366,6 +366,7 @@ function questionSecond(questions: string[], n: number) {
 
 const issues = { egalite: "Presque à égalité", inconnu: "On n’en sait pas assez" };
 const nettetes = ["", "un peu", "nettement", "franchement"];
+const signes = ["=", "+", "++", "+++"];
 const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `${dernier(d.moinsLoin)} est ${nettetes[d.palier]} moins loin de vous` : issues[d.issue]);
 let enDuel: string | undefined;
 
@@ -375,7 +376,7 @@ function rangDuel(d: Duel) {
   const [gauche, droite] = gagne && d.moinsLoin === autre ? [autre, moi] : [moi, autre];
   const noms = `<strong>${dernier(gauche)}</strong>${gagne ? `<small>face à ${dernier(droite)}</small>` : `<strong>ou ${dernier(droite)}</strong>`}`;
   const mot = gagne ? nettetes[d.palier] : d.issue === "egalite" ? "presque à égalité" : "on n’en sait pas assez";
-  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${teteDe(gauche)}<span>${noms}</span><em>${mot}</em>${teteDe(droite)}</button></li>`;
+  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${teteDe(gauche)}<span>${noms}</span><em><span aria-hidden="true">${d.issue === "inconnu" ? "?" : signes[d.palier]}</span><span class="lu">${mot}</span></em>${teteDe(droite)}</button></li>`;
 }
 
 function duelsDe() {
@@ -470,7 +471,7 @@ function resultatSecond() {
     ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
     <h2 class="partie">Duel par duel</h2>
-    <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous : plus c’est foncé, plus l’écart est franc.</p>
+    <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous, de + (un peu) à +++ (franchement). = : presque à égalité. ? : on n’en sait pas assez.</p>
     ${duelsDe()}
     <h2 class="partie">Comment c’est calculé</h2>
     <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. L’écart compte moins quand il repose sur peu de sujets : « franchement » en demande au moins cinq. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
