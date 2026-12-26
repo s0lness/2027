@@ -56,6 +56,8 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
 - Page Candidats (26/12/2026) : signatures promises visibles dans la liste, tri au choix (alphabétique, signatures), au hasard par défaut. L'ordre au hasard est tiré une fois par ouverture du site, pour ne pas bouger au retour d'une fiche.
 - « Ne répond pas à notre question » (26/12/2026) remplace « Position pas assez claire » : la phrase est souvent nette, c'est notre question qui ne la couvre pas. La question est rappelée sous la phrase.
 - Réponses neutres (26/12/2026) : « Garder cette loi / L'abroger », pas « ce droit » ; « Ce n'est pas la priorité » pour la dette. Le sujet s'appelle « Loi sur l'aide à mourir » pour que « L'abroger » se comprenne sur la fiche d'un candidat.
+- Aperçu du second tour (26/12/2026) : `/second-tour`, page produite par `build.ts` avec son titre et `src/apercu-second.png`, car une messagerie ne lit pas ce qui suit le `#`. `afficher` met l'adresse à `/second-tour` sur ces écrans et à `/` ailleurs. Au retour arrière entre les deux adresses, le navigateur n'envoie pas `hashchange` : c'est `popstate` qui redessine. Barre du haut : « 1er tour », « 2e tour ».
+- Résultat du 2e tour (26/12/2026) : le plus loin à gauche, le plus proche à droite, et le titre répond à la question de la page. Montrer seulement le plus loin prêtait à confusion.
 - « Contre » à gauche, « Pour » à droite (25/12/2026).
 - Question de précision : une question courte (« Comment ? », « Jusqu’où ? »), puis dessous le choix déjà fait dans un encadré (« Vous voulez… »).
   Les deux textes sont écrits à la main dans `versions.json` (`choix`, `suite`).
