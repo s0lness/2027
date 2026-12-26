@@ -322,25 +322,27 @@ dialog h3 { font-size: 17px; font-weight: 700; }
   .accueil h1 { font-size: 56px; margin-bottom: 14px; }
   .promesse { max-width: none; font-size: 16px; }
   .promesse + .portes { margin-top: 24px; }
-  .portes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .porte, .quiz-porte { display: flex; flex-flow: row wrap; align-content: flex-start; justify-content: flex-start; gap: 0 12px; min-height: 340px; margin: 0; padding: 28px; border: 0; border-radius: 20px; background: var(--fond); font-weight: 400; }
+  .portes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .porte, .quiz-porte { display: flex; flex-flow: row wrap; align-content: flex-start; justify-content: flex-start; gap: 0 12px; min-height: 230px; margin: 0; padding: 22px; border: 0; border-radius: 20px; background: var(--fond); font-weight: 400; }
   .quiz-porte { flex-flow: column; align-items: stretch; background: var(--accent); }
-  .porte strong, .quiz-porte strong { display: block; font-size: 26px; line-height: 1.2; font-weight: 700; }
+  .porte strong, .quiz-porte strong { display: block; font-size: 22px; line-height: 1.2; font-weight: 700; }
   .porte > .icone { width: 30px; height: 30px; }
   .porte i { font-size: 17px; }
   .porte:not(.quiz-porte)::after { content: none; }
-  .porte > span { display: block; flex: 0 0 100%; margin-top: 12px; font-size: 17px; line-height: 1.45; }
+  .porte > span { display: block; flex: 0 0 100%; margin-top: 12px; font-size: 16px; line-height: 1.4; }
   .quiz-porte > strong, .porte.quiz-porte > span { flex: 0 0 auto; }
   .porte em { width: 100%; margin-top: auto; padding: 16px; border-radius: 12px; background: var(--fond); color: var(--texte); text-align: center; font-weight: 650; }
   .porte .foule { display: flex; flex: 0 0 100%; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
-  .foule .portrait { width: 34px; height: 34px; font-size: 12px; }
-  .foule .tuile { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--teinte); color: #17181b; }
+  .foule .portrait { width: 28px; height: 28px; font-size: 10px; }
+  .finale .portrait { width: 44px; height: 44px; font-size: 14px; }
+  .foule .tuile { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--teinte); color: #17181b; }
   .bas { display: flex; align-items: center; gap: 28px; margin: 12px 0 auto; }
   .entrees { display: flex; gap: 24px; margin: 0; }
   .entrees .ligne { gap: 8px; min-height: 44px; border: 0; font-size: 14px; }
   .entrees .icone { width: 20px; height: 20px; }
   .entrees .ligne b { display: none; }
 }
+@media (min-width: 1100px) { .portes { grid-template-columns: repeat(4, 1fr); } .porte, .quiz-porte { min-height: 340px; } .foule .portrait { width: 24px; height: 24px; font-size: 9px; } .finale .portrait { width: 36px; height: 36px; font-size: 12px; } }
 main:has(.pose) { padding-bottom: 24px; }
 .pose { --vignette: 44px; --enonce: 240px; --titre: 21px; --bouton: 52px; }
 body:has(.pose) { height: 100dvh; }

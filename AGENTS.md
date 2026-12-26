@@ -45,7 +45,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
   fois `POIDS_DEPARTAGE` (0,5), ajoutée au score du quiz. Simulé sur 350 profils : celui qu'on préfère nettement passe devant 91 à 98 fois sur 100, contre 17 à 72 avec l'ancien calcul. Vraie égalité : « Vous hésitez entre… ».
 - 500 signatures (26/12/2026) : `src/signatures.json`, page `#/signatures` et une ligne par candidat. Avant la collecte officielle (fin janvier 2027), seulement des promesses annoncées, datées et sourcées, jamais présentées comme validées.
   Dès la première publication du Conseil constitutionnel, ses chiffres remplacent les promesses. 2022 : compté dans son fichier `parrainagestotal.csv`.
-- Accueil sur ordinateur : le jeu, « Recommencer » et la méthode tiennent sur une seule ligne sous les cartes (26/12/2026).
+- Accueil sur ordinateur : le jeu, « Recommencer » et la méthode tiennent sur une seule ligne sous les cartes (26/12/2026). Quatre cartes : quiz, second tour, candidats, sujets (26/12/2026) ; tout tient en 1280 × 720.
 - Cloudflare fait garder `app.js` et `style.css` 4 h aux navigateurs malgré `_headers` : `build.ts` leur ajoute `?v=`.
 - « Recommencer le quiz » (25/12/2026) : sous les boutons du résultat, et sur l’accueil dès qu’une réponse existe. Demande une confirmation, puis efface réponses, sujets et budget.
 - Double toucher (26/12/2026) : dans le quiz et le départage, un toucher est ignoré pendant `TEMPS_DE_LIRE` (0,5 s) après chaque nouvel écran, sinon il répond à une question pas encore lue.

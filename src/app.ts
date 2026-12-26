@@ -146,10 +146,11 @@ function accueil() {
     <p class="promesse">Répondez au quiz sans voir les noms : à la fin, vous voyez quels candidats sont les plus proches de vos réponses. Ce n’est pas un conseil de vote.</p>
     <nav class="portes">
       <a class="porte quiz-porte" href="${commence ? reprise() : "#/themes"}"><strong>Le quiz</strong><span>Une vingtaine de questions sur les sujets que vous choisissez. Puis les mesures des candidats les plus proches de vous, pour les départager.</span><em>${commence ? (parcours(mien).complet ? "Voir mon résultat" : "Reprendre le quiz") : "Commencer le quiz"}</em></a>
+      <a class="porte" href="#/second">${icone("second")}<strong>Le second tour</strong><span>Dix questions au plus. Puis, pour chaque duel possible, le candidat le moins loin de vous.</span><div class="foule finale">${finalistes.candidats.map(teteDe).join("")}</div></a>
       <a class="porte" href="#/candidats">${icone("candidats")}<strong>Candidats</strong><i>${candidats.length}</i><span>Pour chacun : ses mesures phares, ses refus et ses positions.</span><div class="foule">${candidats.map(portrait).join("")}</div></a>
       <a class="porte" href="#/sujets">${icone("sujets")}<strong>Par sujet</strong><i>${sujets.length}</i><span>Pour chacun : la règle actuelle, qui veut quoi, et ce que disent les études.</span><div class="foule">${themes.map((t) => `<span class="tuile" data-teinte="${t.id}">${icone(t.id)}</span>`).join("")}</div></a>
     </nav>
-    <div class="bas"><nav class="entrees"><a class="ligne" href="#/jeu/1">${icone("jeu")}<span>Qui a dit ça ?<small>Un jeu pour reconnaître les candidats à leurs phrases</small></span><b>›</b></a><a class="ligne" href="#/second">${icone("second")}<span>Et au second tour ?<small>Duel par duel, lequel est le moins loin de vous</small></span><b>›</b></a></nav>
+    <div class="bas"><nav class="entrees"><a class="ligne" href="#/jeu/1">${icone("jeu")}<span>Qui a dit ça ?<small>Un jeu pour reconnaître les candidats à leurs phrases</small></span><b>›</b></a></nav>
     ${commence ? `<button class="credit" data-effacer>Recommencer le quiz</button>` : ""}
     <a class="credit" href="#/methode">Méthode et limites</a></div>
   </section>`;
