@@ -7,6 +7,7 @@ import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, t
 import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
 import { bilansSecond, comparable, type Duel, duelSecond, duelsSecond, ECARTS_MINIMUM, finalistes, questionsSecond } from "./second";
+import { type Accord, type Carte, dessiner } from "./partage";
 import citations from "./jeu.json";
 import controle from "./controle.json";
 import fichier from "./portraits.json";
@@ -16,6 +17,7 @@ const CLE = "2027:idees";
 const CLE_ORDRE = "2027:ordre";
 const CLE_SUIVIS = "2027:compte";
 const THEMES_MINIMUM = 2;
+const PARTAGES = 3;
 const THEMES_MAXIMUM = 3;
 declare const VERSION: string;
 const essai = new URLSearchParams(location.search).has("test");
@@ -310,6 +312,7 @@ function montrerFeuille(teinte: string, dessin: string, titre: string, corps: st
 }
 
 function ouvrir(quoi: string) {
+  if (quoi.startsWith("partager:")) return void partager(quoi.split(":")[1]);
   if (quoi.startsWith("tete:")) {
     const b = calculerSecond().find((x) => x.id === quoi.split(":")[1])!;
     return montrerFeuille("", teteDe(b.id), nomDe(b.id), `<p class="repere">Comparé sur ${comparees(b)} de vos ${couverture(b).sur} réponses.</p><div class="resultat">${rangees(b, reactionsSecond())}</div><a class="bouton" href="#/candidat/${b.id}">Toutes ses positions</a>`);
@@ -371,21 +374,79 @@ function pole(b: Bilan, etat: "identique" | "different") {
   return `<button class="pole" data-ouvrir="tete:${b.id}">${teteDe(b.id)}<strong>${nomDe(b.id)}</strong><small>${bilanCourt(b)}</small>${dedans.length ? `<span><b data-etat="${etat}"></b>${etat === "identique" ? "Avec vous" : "Contre vous"}</span><ul>${dedans.slice(0, RAISONS).map((l) => `<li>${titreDe(l.e)}</li>`).join("")}${reste > 0 ? `<li>et ${prononcer(reste, "autre", "autres")}</li>` : ""}</ul>` : ""}</button>`;
 }
 
-function resultatSecond() {
-  const bilans = calculerSecond();
-  const connus = bilans.filter(comparable).sort((a, b) => a.score - b.score);
-  if (!connus.length) return `<section class="etroit resultat second"><h1>On n’en sait pas assez</h1><p class="repere">Il faut au moins ${ECARTS_MINIMUM} réponses comparables avec un candidat.</p><a class="bouton plein" href="#/second/1">Revoir les questions</a></section>`;
+function polesSecond() {
+  const connus = calculerSecond().filter(comparable).sort((a, b) => a.score - b.score);
   const loins = connus.filter((b) => b.score - connus[0].score < 1e-9);
   const proches = connus.filter((b) => connus.at(-1)!.score - b.score < 1e-9 && !loins.includes(b));
   const devant = proches.length ? proches : loins;
+  const pres = devant[0]?.score > 0 ? "plus proche" : "moins loin";
+  return { connus, loins, proches, devant, pres, bout: loins[0]?.score < 0 ? "Le plus loin" : "Le moins proche" };
+}
+
+function preparerCarte(quoi: string): Carte {
+  const deuxieme = quoi === "second";
+  const { loins, proches, pres, bout } = polesSecond();
+  const calcul = deuxieme ? undefined : calculer();
+  const bilans = calcul ? calcul.retenus.slice(0, PARTAGES) : [...loins, ...proches];
+  const reactions = calcul ? calcul.reactions : reactionsSecond();
+  const questions = [...new Map(bilans.flatMap((b) => b.lignes).filter((l) => l.e.type === "sujet").map((l) => [cle(l.e), l.e])).values()];
+  const rangs = questions.map((e) => ({ sujet: titreDe(e), reponse: maReaction(e, reactions), accords: bilans.map((b) => (b.lignes.find((l) => cle(l.e) === cle(e))?.etat ?? "absent") as Accord) }));
+  return {
+    fond: deuxieme ? "#beacff" : "#ff9d85",
+    question: deuxieme ? "Présidentielle 2027, second tour" : "Présidentielle 2027",
+    titre: deuxieme ? "Qui est le moins loin de mes\u00a0idées ?" : "Qui porte mes idées ?",
+    adresse: deuxieme ? "2027.sylve.org/second-tour" : "2027.sylve.org",
+    tetes: bilans.map((b) => {
+      const c = candidats.find((x) => x.id === b.id)!;
+      return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, titre: deuxieme && proches.length ? (loins.includes(b) ? bout : `Le ${pres}`) : undefined, bilan: bilanCourt(b) };
+    }),
+    rangs: rangs.filter((r) => r.accords.some((a) => a !== "absent")),
+  };
+}
+
+async function partager(quoi: string) {
+  const carte = preparerCarte(quoi);
+  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox" checked>Montrer aussi mes réponses</label><canvas class="carte-partage" role="img" aria-label="Image de votre résultat"></canvas><p class="repere">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>Partager</button><button class="bouton" data-garder>Enregistrer</button></div>`);
+  const toile = feuille.querySelector("canvas")!;
+  const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]")!;
+  const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
+  let image: File;
+  const refaire = async () => {
+    await dessiner(toile, carte, choix.checked);
+    image = new File([await new Promise<Blob>((ok) => toile.toBlob((b) => ok(b!), "image/png"))], "mon-resultat-2027.png", { type: "image/png" });
+  };
+  await refaire();
+  const parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image!] });
+  if (!parTelephone) envoyer.textContent = "Copier l’image";
+  choix.addEventListener("change", refaire);
+  envoyer.addEventListener("click", async () => {
+    try {
+      if (parTelephone) return await navigator.share({ files: [image], text: `${carte.titre} https://${carte.adresse}` });
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": image })]);
+      envoyer.textContent = "Image copiée";
+    } catch (e) {
+      if ((e as Error).name !== "AbortError") envoyer.textContent = "Impossible ici";
+    }
+  });
+  feuille.querySelector("[data-garder]")!.addEventListener("click", () => {
+    const lien = Object.assign(document.createElement("a"), { href: URL.createObjectURL(image), download: image.name });
+    lien.click();
+    setTimeout(() => URL.revokeObjectURL(lien.href), 10_000);
+  });
+}
+
+function resultatSecond() {
+  const bilans = calculerSecond();
+  const { connus, loins, proches, devant, pres, bout } = polesSecond();
+  if (!connus.length) return `<section class="etroit resultat second"><h1>On n’en sait pas assez</h1><p class="repere">Il faut au moins ${ECARTS_MINIMUM} réponses comparables avec un candidat.</p><a class="bouton plein" href="#/second/1">Revoir les questions</a></section>`;
   const noms = new Intl.ListFormat("fr").format(devant.map((b) => nomDe(b.id)));
-  const pres = devant[0].score > 0 ? "plus proche" : "moins loin";
   const duels = duelsSecond(bilans);
   const trouverDuel = (a: string, b: string) => duels.find((d) => (d.a === a && d.b === b) || (d.a === b && d.b === a))!;
   const ordre = [...bilans].sort((a, b) => b.score - a.score).map((b) => b.id);
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
     <p class="repere">Parmi les cinq candidats comparés ici. Ce n’est pas un conseil de vote.</p>
-    ${proches.length ? `<div class="poles"><section><h2>${loins[0].score < 0 ? "Le plus loin" : "Le moins proche"}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
+    ${proches.length ? `<ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol><div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
+    ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
     <h2 class="partie">Duel par duel</h2>
     <p class="repere">Le candidat affiché est le moins loin de vos réponses. Touchez un duel pour voir ce qui les sépare, avec leurs phrases exactes.</p>
     <table class="croisee"><thead><tr><td></td>${ordre.map((id) => `<th scope="col">${dernier(id)}</th>`).join("")}</tr></thead><tbody>${ordre.map((a) => `<tr><th scope="row">${dernier(a)}</th>${ordre.map((b) => (a === b ? `<td class="soi"></td>` : `<td>${caseDuel(trouverDuel(a, b))}</td>`)).join("")}</tr>`).join("")}</tbody></table>
@@ -480,7 +541,7 @@ function resultat() {
     <h1>${retenus.length ? (retenus.length > 1 ? "Ils portent le plus vos idées" : "Un seul porte vraiment vos idées") : "Personne ne porte vraiment ces idées"}</h1>
     <p class="repere">${retenus.length ? "Touchez un nom pour voir ses phrases exactes et vos désaccords. " : "Aucun candidat assez connu ne partage au moins deux de vos réponses avec plus d’accords que de désaccords. "}Ce n’est pas un conseil de vote.</p>
     ${retenus.map((b) => carte(b, reactions)).join("")}
-    ${retenus.length ? `<a class="bouton plein" href="#/departager/${reste || questions.length + 1}">${reste ? "Voir ce qu’ils veulent faire" : "Voir le départage"}</a><a class="bouton" href="#/budget">Combien coûtent mes réponses ?</a><a class="bouton" href="#/second">Et au second tour ?</a><a class="bouton" href="#/aucun">Aucun ne me convient</a>`.replace("ce qu’ils veulent", retenus.length > 1 ? "ce qu’ils veulent" : "ce que ce candidat veut") : autrement(calcul)}
+    ${retenus.length ? `<a class="bouton plein" href="#/departager/${reste || questions.length + 1}">${reste ? "Voir ce qu’ils veulent faire" : "Voir le départage"}</a>${essai ? `<button class="bouton" data-ouvrir="partager:quiz">Partager mon résultat</button>` : ""}<a class="bouton" href="#/budget">Combien coûtent mes réponses ?</a><a class="bouton" href="#/second">Et au second tour ?</a><a class="bouton" href="#/aucun">Aucun ne me convient</a>`.replace("ce qu’ils veulent", retenus.length > 1 ? "ce qu’ils veulent" : "ce que ce candidat veut") : autrement(calcul)}
     <button class="bouton" data-effacer>Recommencer le quiz</button>
     ${flous.length ? `<h2 class="partie">On n’en sait pas assez</h2><p class="repere">Ce que nous avons trouvé va plutôt dans votre sens. Mais leur avis n’est connu que sur moins d’un tiers de vos réponses : impossible de les comparer aux autres.</p><ul>${flous.map((b) => rangFace(b, `Avis connu sur ${comparees(b)} de vos ${couverture(b).sur} réponses : ${bilanCourt(b)}`)).join("")}</ul>` : ""}
     <h2 class="partie">Un candidat vous attire quand même ?</h2>
