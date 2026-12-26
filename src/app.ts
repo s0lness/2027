@@ -373,7 +373,7 @@ function resultatSecond() {
     ${loin.map((b) => carte(b, reactionsSecond())).join("")}
     <h2 class="partie">Duel par duel</h2>
     <p class="repere">Le candidat affiché est le moins loin de vos réponses. Touchez un duel pour voir ce qui les sépare, avec leurs phrases exactes.</p>
-    <table class="grille"><thead><tr><td></td>${ordre.map((id) => `<th scope="col">${dernier(id)}</th>`).join("")}</tr></thead><tbody>${ordre.map((a) => `<tr><th scope="row">${dernier(a)}</th>${ordre.map((b) => (a === b ? `<td class="soi"></td>` : `<td>${caseDuel(trouverDuel(a, b))}</td>`)).join("")}</tr>`).join("")}</tbody></table>
+    <table class="croisee"><thead><tr><td></td>${ordre.map((id) => `<th scope="col">${dernier(id)}</th>`).join("")}</tr></thead><tbody>${ordre.map((a) => `<tr><th scope="row">${dernier(a)}</th>${ordre.map((b) => (a === b ? `<td class="soi"></td>` : `<td>${caseDuel(trouverDuel(a, b))}</td>`)).join("")}</tr>`).join("")}</tbody></table>
     <ul class="duels">${duels.map((d) => `<li><button class="ligne haute" data-ouvrir="second:${d.a}:${d.b}">${d.issue === "moins-loin" ? teteDe(d.moinsLoin) : `<span class="deux">${teteDe(d.a)}${teteDe(d.b)}</span>`}<span>${dernier(d.a)} ou ${dernier(d.b)} ?<small>${direIssue(d)}${d.loin ? ". Les deux sont loin" : ""}</small></span><b>›</b></button></li>`).join("")}</ul>
     <h2 class="partie">Comment c’est calculé</h2>
     <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
@@ -629,10 +629,33 @@ const publie = { "Complet": "Programme publié en entier.", "En construction": "
 
 const boutonCompte = (depuis = "", texte = "Ce qui compte pour moi") => `<a class="bouton choisir" href="#/mes-sujets${depuis && `/${depuis}`}">${icone("compte")}${texte}</a>`;
 
+const promis = (id: string) => signatures.annonces.find((a) => a.candidat === id)?.nombre ?? 0;
+function promises(id: string) {
+  if (!promis(id)) return "";
+  const texte = signatures.annonces.find((a) => a.candidat === id)!.texte.replace(/ promesses$/, " signatures promises").replace(/ promesse$/, " signature promise");
+  return `<small class="parrains">${texte}<progress max="${SIGNATURES}" value="${promis(id)}" aria-hidden="true"></progress></small>`;
+}
+
+const auHasard = melanger(candidats);
+const alphabetique = [...candidats].sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+const tris: Record<string, { nom: string; liste: Candidat[] }> = {
+  hasard: { nom: "Au hasard", liste: auHasard },
+  alphabet: { nom: "Alphabétique", liste: alphabetique },
+  signatures: { nom: "Signatures", liste: [...alphabetique].sort((a, b) => promis(b.id) - promis(a.id)) },
+};
+let tri = "hasard";
+
+function trier(choix: string) {
+  tri = choix;
+  racine.querySelectorAll<HTMLElement>("[data-tri]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tri === tri)));
+  racine.querySelector(".candidats")!.append(...tris[tri].liste.map((c) => racine.querySelector(`[data-qui="${c.id}"]`)!));
+}
+
 function liste() {
-  return `<section><h1>Candidats</h1><p class="repere">Liste provisoire, avant la liste officielle de mars. À droite, le nombre de sujets sur lesquels une position claire a été trouvée.</p>
+  return `<section><h1>Candidats</h1><p class="repere">Liste provisoire, avant la liste officielle de mars. Les signatures sont celles que chaque camp annonce, sur les ${SIGNATURES} nécessaires : rien n’est encore validé. Sans mention, aucun chiffre trouvé. À droite, le nombre de sujets sur lesquels une position claire a été trouvée.</p>
     <div class="actions">${boutonCompte()}<a class="bouton choisir" href="#/chiffres">${icone("chiffres")}Les candidats en quelques chiffres</a><a class="bouton choisir" href="#/signatures">${icone("signature")}Les 500 signatures</a></div>
-    <ul class="grille">${candidats.map((c) => `<li><a class="ligne haute" href="#/candidat/${c.id}">${portrait(c)}<span>${nomComplet(c)}<small>${c.parti}</small></span><i>${prononcer(prises(c), "position", "positions")}</i><b>›</b></a></li>`).join("")}</ul>
+    <div class="tris" role="group" aria-label="Trier les candidats"><span>Trier</span>${Object.entries(tris).map(([id, { nom }]) => `<button data-tri="${id}" aria-pressed="${id === tri}">${nom}</button>`).join("")}</div>
+    <ul class="candidats">${tris[tri].liste.map((c) => `<li data-qui="${c.id}"><a class="ligne haute" href="#/candidat/${c.id}">${portrait(c)}<span class="qui"><span>${nomComplet(c)}<small>${c.parti}</small></span>${promises(c.id)}</span><i>${prononcer(prises(c), "position", "positions")}</i><b>›</b></a></li>`).join("")}</ul>
     <a class="credit-photo" href="#/credits">Crédits photo</a>
   </section>`;
 }
@@ -938,6 +961,7 @@ racine.addEventListener("click", (e) => {
   const bouton = (e.target as HTMLElement).closest<HTMLButtonElement>("button");
   if (!bouton || (bouton.closest("[data-etape], [data-duel]") && performance.now() - afficheA < TEMPS_DE_LIRE)) return;
   const { theme, reaction, tranche } = bouton.dataset;
+  if (bouton.dataset.tri) trier(bouton.dataset.tri);
   if (bouton.dataset.suivre) suivre(bouton.dataset.suivre);
   if (theme) {
     mien.themes = mien.themes.includes(theme as Theme) ? mien.themes.filter((t) => t !== theme) : [...mien.themes, theme as Theme];

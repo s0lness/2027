@@ -483,7 +483,7 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 
 .finalistes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 24px 0 16px; }
 .finalistes li { display: grid; justify-items: center; gap: 6px; font-size: 12px; text-align: center; white-space: nowrap; }
-.second .grille { display: none; }
+.second .croisee { display: none; }
 .duels .ligne { width: 100%; padding: 0; border: 0; border-bottom: 1px solid var(--trait); background: none; text-align: left; }
 .deux { flex: none; display: flex; }
 .ligne > .deux { flex: none; }
@@ -493,14 +493,28 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .vers .portrait { width: 24px; height: 24px; font-size: 9px; }
 @media (min-width: 860px) {
   .second .duels { display: none; }
-  .second .grille { display: table; width: 100%; table-layout: fixed; border-spacing: 6px; border-collapse: separate; }
-  .grille th { font-size: 14px; font-weight: 650; }
-  .grille th[scope="row"] { text-align: right; padding-right: 6px; }
-  .grille tbody td { height: 92px; padding: 0; }
-  .grille thead td, .grille thead th { height: auto; padding: 4px 0; }
-  .grille button { display: grid; align-content: center; justify-items: center; gap: 4px; width: 100%; height: 100%; padding: 6px; border: 1px solid var(--trait); border-radius: 12px; background: var(--carte); font-size: 13px; line-height: 1.2; text-align: center; }
-  .grille button:hover { border-color: var(--accent); }
-  .grille .portrait { width: 40px; height: 40px; }
-  .grille small { font-size: 12px; }
-  .grille .soi { border-radius: 12px; background: var(--trait); opacity: .4; }
+  .second .croisee { display: table; width: 100%; table-layout: fixed; border-spacing: 6px; border-collapse: separate; }
+  .croisee th { font-size: 14px; font-weight: 650; }
+  .croisee th[scope="row"] { text-align: right; padding-right: 6px; }
+  .croisee tbody td { height: 92px; padding: 0; }
+  .croisee thead td, .croisee thead th { height: auto; padding: 4px 0; }
+  .croisee button { display: grid; align-content: center; justify-items: center; gap: 4px; width: 100%; height: 100%; padding: 6px; border: 1px solid var(--trait); border-radius: 12px; background: var(--carte); font-size: 13px; line-height: 1.2; text-align: center; }
+  .croisee button:hover { border-color: var(--accent); }
+  .croisee .portrait { width: 40px; height: 40px; }
+  .croisee small { font-size: 12px; }
+  .croisee .soi { border-radius: 12px; background: var(--trait); opacity: .4; }
 }
+.qui .parrains { display: block; margin-top: 2px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.parrains progress { display: block; width: 120px; margin-top: 4px; }
+@media (min-width: 700px) {
+  .qui { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .qui .parrains { flex: none; width: 210px; margin: 0; font-size: 14px; }
+  .parrains progress { width: 100%; }
+  .candidats .haute > i { width: 96px; text-align: right; }
+}
+.candidats .ligne { padding: 8px 0; }
+.tris { display: flex; align-items: center; gap: 6px; margin: 8px 0; font-size: 14px; }
+.tris span { margin-right: 4px; color: var(--doux); }
+.tris button { min-height: 40px; padding: 0 12px; border: 1px solid var(--trait); border-radius: 20px; background: none; white-space: nowrap; }
+.tris button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--sur); }
+@media (max-width: 343px) { .tris span { display: none; } }
