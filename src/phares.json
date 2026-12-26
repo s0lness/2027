@@ -1,0 +1,3044 @@
+[
+ {
+  "id": "m0",
+  "theme": "travail",
+  "texte": "Porter le salaire minimum à 2 200 euros par mois",
+  "cout": "À prendre sur les profits, selon son auteur",
+  "sujet": "smic",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "arthaud",
+    "rang": 1,
+    "citation": [
+     "2200 euros, un minimum !",
+     "Exigeons L’AUGMENTATION des salaires, des retraites et des pensions, le SMIC à 2 200 €"
+    ],
+    "source": "Page « Programme » du site de campagne",
+    "url": "https://www.nathalie-arthaud.info/presidentielle/rubrique/presidentielle-notre-programme-de-lutte.html",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m1",
+  "theme": "travail",
+  "texte": "Répartir le travail entre tous",
+  "cout": "Sans perte de salaire, à prendre sur les profits, selon son auteur",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "arthaud",
+    "rang": 2,
+    "citation": [
+     "Répartition du travail entre tous !"
+    ],
+    "source": "Page « Programme » du site de campagne",
+    "url": "https://www.nathalie-arthaud.info/presidentielle/rubrique/presidentielle-notre-programme-de-lutte.html",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m2",
+  "theme": "travail",
+  "texte": "Contrôler les comptes des entreprises",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "arthaud",
+    "rang": 3,
+    "citation": [
+     "Contrôle des comptes des entreprises !"
+    ],
+    "source": "Page « Programme » du site de campagne",
+    "url": "https://www.nathalie-arthaud.info/presidentielle/rubrique/presidentielle-notre-programme-de-lutte.html",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m3",
+  "theme": "travail",
+  "texte": "Supprimer le secret commercial des entreprises et le secret bancaire",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "arthaud",
+    "rang": 4,
+    "citation": [
+     "Il faut supprimer le secret commercial et bancaire !"
+    ],
+    "source": "Dépliant de campagne",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+    "date": "3 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m4",
+  "theme": "travail",
+  "texte": "Indexer les salaires, les retraites et les pensions sur l’inflation",
+  "cout": "À prendre sur les profits, selon son auteur",
+  "sujet": "pensions",
+  "option": "toutes",
+  "candidats": [
+   {
+    "id": "arthaud",
+    "rang": 5,
+    "citation": [
+     "Exigeons L’AUGMENTATION des salaires, des retraites et des pensions, le SMIC à 2 200 € et leur INDEXATION sur l’inflation."
+    ],
+    "source": "Dépliant de campagne",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+    "date": "3 novembre 2026"
+   },
+   {
+    "id": "labib",
+    "citation": [
+     "les salaires des pensions qui suivent l'inflation"
+    ],
+    "source": "Meeting (vidéo YouTube), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=Fl77xjGibHI&t=1451s",
+    "date": "30 août 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m5",
+  "theme": "monde",
+  "texte": "Faire sortir la France de l’Union européenne",
+  "cout": "De 13 à 15 milliards d’euros par an récupérés, selon deux des candidats qui la proposent",
+  "sujet": "europe",
+  "option": "sortir",
+  "candidats": [
+   {
+    "id": "asselineau",
+    "rang": 1,
+    "citation": [
+     "Libérons-nous de l'UE, de l'€, de l'OTAN"
+    ],
+    "source": "Page d’accueil upr.fr, bloc « Nos engagements »",
+    "url": "https://upr.fr/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "dupont-aignan",
+    "rang": 1,
+    "citation": [
+     "Sortir de l’Union européenne pour rendre à la France son indépendance"
+    ],
+    "source": "Page du discours de rentrée, « quatre ruptures majeures »",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+    "date": "19 septembre 2026"
+   },
+   {
+    "id": "lalanne",
+    "rang": 1,
+    "citation": [
+     "Frexit organisé : Sortie de l'Union Européenne pour retrouver la maîtrise de nos lois et de nos frontières."
+    ],
+    "source": "Page « Le Projet 2027 », propositions numérotées",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "philippot",
+    "citation": [
+     "La France doit retrouver sa souveraineté nationale en quittant toutes les instances supranationales : UE, Euro, Schengen, CEDH, OTAN, OMS."
+    ],
+    "source": "Projet pour la France",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "durif",
+    "citation": [
+     "il faut que la France s'extirpe de cette union-là, comme de l'OTAN, d'ailleurs."
+    ],
+    "source": "Entretien, Géopolitique Profonde, sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=h8X2FRjqFcs&t=5022s",
+    "date": "17 octobre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m6",
+  "theme": "monde",
+  "texte": "Faire sortir la France de l’euro, la monnaie commune à plusieurs pays européens",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "asselineau",
+    "rang": 2,
+    "citation": [
+     "Libérons-nous de l'UE, de l'€, de l'OTAN"
+    ],
+    "source": "Page d’accueil upr.fr, bloc « Nos engagements »",
+    "url": "https://upr.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m7",
+  "theme": "monde",
+  "texte": "Faire sortir la France de l’Otan, l’alliance militaire dont elle est membre",
+  "cout": "Économie de 600 millions d’euros, selon l’un des candidats qui la proposent",
+  "sujet": "otan",
+  "option": "sortir",
+  "candidats": [
+   {
+    "id": "asselineau",
+    "rang": 3,
+    "citation": [
+     "Libérons-nous de l'UE, de l'€, de l'OTAN"
+    ],
+    "source": "Page d’accueil upr.fr, bloc « Nos engagements »",
+    "url": "https://upr.fr/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "lalanne",
+    "rang": 2,
+    "citation": [
+     "Sortie de l'OTAN : Retrouver notre indépendance militaire et diplomatique, refuser de participer aux guerres impérialistes."
+    ],
+    "source": "Page « Le Projet 2027 », propositions numérotées",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "branco",
+    "citation": [
+     "je pense qu'il faut sortir de l'OTAN"
+    ],
+    "source": "Entretien vidéo, J’suis pas content TV, sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=_siyn3ayZQY&t=5306s",
+    "date": "13 juillet 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "durif",
+    "citation": [
+     "est urgent pour la France de sortir de l'OTAN."
+    ],
+    "source": "Débat avec Francis Lalanne, GPTV, sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=bHHan7lxPVo&t=3832s",
+    "date": "11 novembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "melenchon",
+    "citation": [
+     "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même"
+    ],
+    "source": "L’Avenir en commun",
+    "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "philippot",
+    "citation": [
+     "Quitter l’OTAN est l’une des conditions de notre indépendance sur la scène internationale."
+    ],
+    "source": "Projet pour la France",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "roussel",
+    "citation": [
+     "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009."
+    ],
+    "source": "Page de la mesure",
+    "url": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+    "date": "2 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m8",
+  "theme": "immigration",
+  "texte": "Rétablir des contrôles aux frontières de la France",
+  "cout": "Aucun coût donné",
+  "sujet": "controle-frontieres",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "asselineau",
+    "rang": 4,
+    "citation": [
+     "je déciderais également de rétablir des contrôles aux frontières"
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=74T1q4xYc3w&t=484s",
+    "date": "30 septembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "dupont-aignan",
+    "rang": 5,
+    "citation": [
+     "Contrôler aux frontières nationales les arrivées d’étrangers ?"
+    ],
+    "source": "Discours de rentrée",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+    "date": "19 septembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "retailleau",
+    "citation": [
+     "Cette maîtrise de l'entrée sur le territoire s'accompagnera de contrôles aux frontières intérieures sans limitation de temps"
+    ],
+    "source": "Programme, mesure quotas migratoires",
+    "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+    "date": "24 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m9",
+  "theme": "institutions",
+  "texte": "Soumettre à référendum une forte réduction du nombre de sénateurs",
+  "cout": "Au moins 2 milliards d’euros d’économie sur le Parlement, selon son auteur",
+  "candidats": [
+   {
+    "id": "asselineau",
+    "rang": 5,
+    "citation": [
+     "Je proposerai aux Français donc un référendum avec des éléments fondamentaux de réforme de la France en diminuant de façon drastique le nombre de sénateurs"
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=74T1q4xYc3w&t=681s",
+    "date": "30 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m10",
+  "theme": "ecole",
+  "texte": "Inscrire la maîtrise de l’intelligence artificielle parmi les savoirs fondamentaux à l’école",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "attal",
+    "rang": 1,
+    "citation": [
+     "Intégrer la maîtrise de l'IA aux savoirs fondamentaux"
+    ],
+    "source": "Mes priorités, 1.1 Refonder l'école",
+    "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m11",
+  "theme": "ecole",
+  "texte": "Généraliser en maths la méthode de Singapour, qui part du concret avant l’abstrait",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "attal",
+    "rang": 2,
+    "citation": [
+     "Généraliser à l'enseignement des mathématiques la méthode de Singapour"
+    ],
+    "source": "Mes priorités, 1.1 Refonder l'école",
+    "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m12",
+  "theme": "ecole",
+  "texte": "Consacrer chaque jour à l’école trente minutes à l’esprit critique",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "attal",
+    "rang": 3,
+    "citation": [
+     "Plan Voltaire : trente minutes d'esprit critique par jour"
+    ],
+    "source": "Mes priorités, 1.1 Refonder l'école",
+    "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m13",
+  "theme": "ecole",
+  "texte": "Fournir à chaque élève un tuteur d’intelligence artificielle gratuit et validé par l’État",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "attal",
+    "rang": 4,
+    "citation": [
+     "Un tuteur d'intelligence artificielle gratuit, sécurisé, souverain et validé par l'Éducation nationale pour chaque élève."
+    ],
+    "source": "Mes priorités, 1.1 Refonder l'école",
+    "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m14",
+  "theme": "ecole",
+  "texte": "Réduire les classes du primaire à moins de vingt élèves d’ici cinq ans",
+  "cout": "Financé, selon son auteur, par les moyens libérés par la baisse du nombre d’élèves",
+  "candidats": [
+   {
+    "id": "attal",
+    "rang": 5,
+    "citation": [
+     "Moins de vingt élèves par classe en primaire d'ici cinq ans"
+    ],
+    "source": "Mes priorités, 1.1 Refonder l'école",
+    "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m15",
+  "theme": "ecologie",
+  "texte": "Interdire sans délai les pesticides cancérigènes, mutagènes, nocifs à la fertilité ou aux hormones",
+  "cout": "Aucun coût donné",
+  "sujet": "pesticides",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "batho",
+    "rang": 1,
+    "citation": [
+     "Les autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens seront retirées immédiatement."
+    ],
+    "source": "Page Priorités, priorité 01 « La pleine santé », Premières propositions",
+    "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+    "date": "12 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m16",
+  "theme": "ecologie",
+  "texte": "Créer des conseils de citoyens chargés de veiller sur la sécurité de l’eau potable",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "batho",
+    "rang": 2,
+    "citation": [
+     "Déployer tambour battant un plan d’urgence pour l’eau",
+     "créer dans les territoires des conseils citoyens de l’eau pour veiller sur la sécurité de l’eau potable"
+    ],
+    "source": "Page Priorités, priorité 01 « La pleine santé », Premières propositions",
+    "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+    "date": "12 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m17",
+  "theme": "ecologie",
+  "texte": "Rendre obligatoire le Nutri-Score, la note de A à E sur les aliments",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "batho",
+    "rang": 3,
+    "citation": [
+     "Le Nutriscore doit devenir obligatoire et la publicité interdite pour les produits nocifs."
+    ],
+    "source": "Page Priorités, priorité 01 « La pleine santé », Premières propositions",
+    "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+    "date": "12 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m18",
+  "theme": "sante",
+  "texte": "Réguler le lieu d’installation des médecins",
+  "cout": "Aucun coût donné",
+  "sujet": "medecins",
+  "option": "regle",
+  "candidats": [
+   {
+    "id": "batho",
+    "rang": 4,
+    "citation": [
+     "pour réguler l’installation des médecins et créer des centres de santé"
+    ],
+    "source": "Page Priorités, priorité 01 « La pleine santé », Premières propositions",
+    "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+    "date": "12 novembre 2026"
+   },
+   {
+    "id": "melenchon",
+    "citation": [
+     "Recruter des médecins publics Réguler l’installation des médecins, généraliser les guichets uniques pour les démarches d’installation des soignants"
+    ],
+    "source": "L’Avenir en commun",
+    "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "mikolajczak",
+    "citation": [
+     "les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes"
+    ],
+    "source": "Programme 2027",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "5 novembre 2026"
+   },
+   {
+    "id": "retailleau",
+    "citation": [
+     "Le projet mise sur la régulation de l'installation là où l'offre manque"
+    ],
+    "source": "Projet, questions fréquentes",
+    "url": "https://www.avecretailleau.fr/projet/faq",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m19",
+  "theme": "sante",
+  "texte": "Créer un Défenseur de la santé humaine et animale, doté de pouvoirs d’enquête",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "batho",
+    "rang": 5,
+    "citation": [
+     "Nous créerons une ou un Défenseur de la santé humaine et animale, doté de pouvoirs d’enquête",
+     "La pleine santé et le principe d’habitabilité seront inscrits dans la Constitution"
+    ],
+    "source": "Page Priorités, priorité 01 « La pleine santé », Premières propositions",
+    "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+    "date": "12 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m20",
+  "theme": "institutions",
+  "texte": "Transformer l’organisation de la France en un État de type fédéral",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "becht",
+    "rang": 1,
+    "citation": [
+     "Une France fédérale"
+    ],
+    "source": "Page d’accueil, bloc « Pacte démocratique et territorial »",
+    "url": "https://becht2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m21",
+  "theme": "travail",
+  "texte": "Garantir à chacun un CDI (contrat à durée indéterminée) pour la vie",
+  "cout": "Remplace chômage, revenu de solidarité, aides au logement ; plus de 20 milliards d’économies, selon son auteur",
+  "candidats": [
+   {
+    "id": "becht",
+    "rang": 2,
+    "citation": [
+     "Un CDI pour la vie !"
+    ],
+    "source": "Page d’accueil, bloc « Social »",
+    "url": "https://becht2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m22",
+  "theme": "institutions",
+  "texte": "Adopter une programmation de l’action publique sur vingt ans, au-delà d’un seul quinquennat",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "becht",
+    "rang": 3,
+    "citation": [
+     "je propose de raisonner non pas sur un quinquennat, mais sur une génération : une programmation sur vingt ans"
+    ],
+    "source": "Livre « Le Projet France », chapitre 3",
+    "url": "https://becht2027.fr/chapitre/partie-3/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m23",
+  "theme": "travail",
+  "texte": "Confier aux entreprises elles-mêmes la charge de la formation professionnelle",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "becht",
+    "rang": 4,
+    "citation": [
+     "d’une révolution de l’éducation et de la formation professionnelle confiée à l’entreprise"
+    ],
+    "source": "Livre « Le Projet France », chapitre 3",
+    "url": "https://becht2027.fr/chapitre/partie-3/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m24",
+  "theme": "travail",
+  "texte": "Créer un fonds d’investissement de l’État, 100 % français, alimenté par l’épargne",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "becht",
+    "rang": 5,
+    "citation": [
+     "d’un fonds souverain 100 % français alimenté par l’épargne"
+    ],
+    "source": "Livre « Le Projet France », chapitre 3",
+    "url": "https://becht2027.fr/chapitre/partie-3/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m25",
+  "theme": "institutions",
+  "texte": "Créer un « défenseur des peuples »",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "branco",
+    "rang": 1,
+    "citation": [
+     "Création d’un défenseur des peuples"
+    ],
+    "source": "Projet « La Voie », page « Nos priorités »",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date": "27 mai 2026"
+   }
+  ]
+ },
+ {
+  "id": "m26",
+  "theme": "travail",
+  "texte": "Verser automatiquement les aides minimales, comme le RSA, sans avoir à les demander",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "branco",
+    "rang": 2,
+    "citation": [
+     "Automaticité des minima sociaux"
+    ],
+    "source": "Projet « La Voie », page « Nos priorités »",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date": "27 mai 2026"
+   }
+  ]
+ },
+ {
+  "id": "m27",
+  "theme": "impots",
+  "texte": "Supprimer plus de 300 taxes, cotisations et impôts actuellement prélevés",
+  "cout": "3 à 4 milliards d’euros pour supprimer les taxes à faible rendement, selon le projet",
+  "candidats": [
+   {
+    "id": "branco",
+    "rang": 3,
+    "citation": [
+     "Suppression de 3plus de 00 taxes, cotisations et impôts"
+    ],
+    "source": "Projet « La Voie », page « Nos priorités »",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date": "27 mai 2026"
+   }
+  ]
+ },
+ {
+  "id": "m28",
+  "theme": "institutions",
+  "texte": "Supprimer les régions",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "branco",
+    "rang": 4,
+    "citation": [
+     "Suppression des régions et déconcentration des services de l’État"
+    ],
+    "source": "Projet « La Voie », page « Nos priorités »",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date": "27 mai 2026"
+   }
+  ]
+ },
+ {
+  "id": "m29",
+  "theme": "institutions",
+  "texte": "Fusionner plus de 100 organismes administratifs et 500 agences publiques (opérateurs de l’État)",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "branco",
+    "rang": 5,
+    "citation": [
+     "Fusion de plus de 100 organismes administratifs et 500 opérateurs d’État"
+    ],
+    "source": "Projet « La Voie », page « Nos priorités »",
+    "url": "https://ruches.org/projet-1784217879253.pdf",
+    "date": "27 mai 2026"
+   }
+  ]
+ },
+ {
+  "id": "m30",
+  "theme": "monde",
+  "texte": "Freiner les importations par des mesures protectionnistes",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "dupont-aignan",
+    "rang": 2,
+    "citation": [
+     "Instaurer un protectionnisme intelligent pour relocaliser la production et les emplois"
+    ],
+    "source": "Page du discours de rentrée, « quatre ruptures majeures »",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+    "date": "19 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m31",
+  "theme": "institutions",
+  "texte": "Instaurer une démocratie directe inspirée du modèle en vigueur en Suisse",
+  "cout": "Aucun coût donné",
+  "sujet": "ric",
+  "option": "tout",
+  "candidats": [
+   {
+    "id": "dupont-aignan",
+    "rang": 3,
+    "citation": [
+     "Instaurer une démocratie directe inspirée du modèle suisse pour redonner le pouvoir au peuple."
+    ],
+    "source": "Page du discours de rentrée, « quatre ruptures majeures »",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+    "date": "19 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m32",
+  "theme": "ecologie",
+  "texte": "Bloquer les importations de viandes aux hormones et antibiotiques interdits en Europe",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "dupont-aignan",
+    "rang": 4,
+    "citation": [
+     "Protéger nos éleveurs d’importations de viandes bourrées d’hormones et d’antibiotiques interdits pourtant en Europe ?"
+    ],
+    "source": "Discours de rentrée",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/",
+    "date": "19 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m33",
+  "theme": "sante",
+  "texte": "Instaurer une santé gratuite et naturelle pour tous",
+  "cout": "Aucun coût donné",
+  "sujet": "remboursement",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "durif",
+    "rang": 1,
+    "citation": [
+     "Zero Bobo Sante naturelle et gratuite"
+    ],
+    "source": "Programme 2027 « Zéro Défaut » (PDF déposé par le candidat, OCR)",
+    "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
+    "date": "15 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m34",
+  "theme": "impots",
+  "texte": "Supprimer la fiscalité, c’est-à-dire les impôts aujourd’hui prélevés",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "durif",
+    "rang": 2,
+    "citation": [
+     "Zero Impot Fiscalite supprimee"
+    ],
+    "source": "Programme 2027 « Zéro Défaut » (PDF déposé par le candidat, OCR)",
+    "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
+    "date": "15 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m35",
+  "theme": "impots",
+  "texte": "Effacer les dettes",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "durif",
+    "rang": 3,
+    "citation": [
+     "Zero Agio Dettes effacees"
+    ],
+    "source": "Programme 2027 « Zéro Défaut » (PDF déposé par le candidat, OCR)",
+    "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
+    "date": "15 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m36",
+  "theme": "securite",
+  "texte": "Retirer toute immunité aux personnes liées à des organisations de type mafieux",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "durif",
+    "rang": 4,
+    "citation": [
+     "Zero Mafioso Immunite retiree"
+    ],
+    "source": "Programme 2027 « Zéro Défaut » (PDF déposé par le candidat, OCR)",
+    "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
+    "date": "15 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m37",
+  "theme": "securite",
+  "texte": "Faire disparaître les drogues de la circulation",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "durif",
+    "rang": 5,
+    "citation": [
+     "Zero Bedo Stupefiants retires"
+    ],
+    "source": "Programme 2027 « Zéro Défaut » (PDF déposé par le candidat, OCR)",
+    "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
+    "date": "15 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m38",
+  "theme": "institutions",
+  "texte": "Permettre à 700 000 citoyens, en 18 mois, de déclencher un référendum sur la Constitution",
+  "cout": "Aucun coût donné",
+  "sujet": "ric",
+  "option": "tout",
+  "candidats": [
+   {
+    "id": "egger",
+    "rang": 1,
+    "citation": [
+     "référendum d’initiative citoyenne constituant",
+     "un seuil de signatures de 700 000 citoyens en 18 mois",
+     "un référendum obligatoire sur les révisions constitutionnelles"
+    ],
+    "source": "Programme présidentiel 2027 (PDF)",
+    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+    "date": "4 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m39",
+  "theme": "institutions",
+  "texte": "S’opposer, comme président, au 49.3, qui permet d’adopter une loi sans vote des députés",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "egger",
+    "rang": 2,
+    "citation": [
+     "Le président refusera de signer les ordonnances qui priveraient le Parlement d’un débat qui lui revient (article 13) et s’opposera en Conseil des ministres au recours au 49.3"
+    ],
+    "source": "Programme présidentiel 2027 (PDF)",
+    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+    "date": "4 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m40",
+  "theme": "institutions",
+  "texte": "Limiter la dissolution de l’Assemblée à deux cas : aucun gouvernement possible ou demande citoyenne",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "egger",
+    "rang": 3,
+    "citation": [
+     "Ne dissoudre l’Assemblée nationale que dans deux cas : lorsque le Parlement se révèle incapable de former ou de soutenir un gouvernement, ou lorsque les citoyens le demandent"
+    ],
+    "source": "Programme présidentiel 2027 (PDF)",
+    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+    "date": "4 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m41",
+  "theme": "institutions",
+  "texte": "Soumettre à référendum toute loi qui affecte le fonctionnement de la justice",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "egger",
+    "rang": 4,
+    "citation": [
+     "en soumettant ainsi à référendum toute loi qui affecte le fonctionnement du pouvoir judiciaire"
+    ],
+    "source": "Programme présidentiel 2027 (PDF)",
+    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+    "date": "4 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m42",
+  "theme": "institutions",
+  "texte": "Nommer les juges constitutionnels sur critères publics et avec l’accord des forces politiques",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "egger",
+    "rang": 5,
+    "citation": [
+     "Nommer les membres du Conseil constitutionnel de manière transparente, selon des critères publics et avec l’accord des différentes forces politiques."
+    ],
+    "source": "Programme présidentiel 2027 (PDF)",
+    "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+    "date": "4 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m43",
+  "theme": "ecologie",
+  "texte": "Déclarer l’état d’urgence écologique et l’inscrire dans la Constitution",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "glucksmann",
+    "rang": 1,
+    "citation": [
+     "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+    ],
+    "source": "Livret « Les premiers 100 jours » (révolution écologique)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date": "9 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m44",
+  "theme": "ecologie",
+  "texte": "Voter une loi de programmation écologique fixant les moyens sur la durée",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "glucksmann",
+    "rang": 2,
+    "citation": [
+     "C’est aussi adopter une loi de programmation écologique"
+    ],
+    "source": "Livret « Les premiers 100 jours » (révolution écologique)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date": "9 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m45",
+  "theme": "ecologie",
+  "texte": "Investir 200 milliards d’euros d’argent public dans l’écologie sur le quinquennat",
+  "cout": "200 milliards d’euros d’argent public sur cinq ans, selon son auteur",
+  "candidats": [
+   {
+    "id": "glucksmann",
+    "rang": 3,
+    "citation": [
+     "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public."
+    ],
+    "source": "Livret « Les premiers 100 jours » (révolution écologique)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date": "9 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m46",
+  "theme": "impots",
+  "texte": "Créer une contribution exceptionnelle sur les plus hauts patrimoines pour le climat",
+  "cout": "Recette annoncée de 50 milliards d’euros, une seule année, selon son auteur",
+  "sujet": "fortune",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "glucksmann",
+    "rang": 4,
+    "citation": [
+     "contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines",
+     "rapportera 50 milliards d’euros"
+    ],
+    "source": "Livret « Les premiers 100 jours » (révolution écologique)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date": "9 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m47",
+  "theme": "impots",
+  "texte": "Défendre une taxe européenne sur les superprofits des compagnies pétrolières et gazières",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "glucksmann",
+    "rang": 5,
+    "citation": [
+     "nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+    ],
+    "source": "Livret « Les premiers 100 jours » (révolution écologique)",
+    "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+    "date": "9 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m48",
+  "theme": "travail",
+  "texte": "Porter le salaire minimum (Smic) à 2 000 € net",
+  "cout": "Aucun coût donné",
+  "sujet": "smic",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "kazib",
+    "rang": 1,
+    "citation": [
+     "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l’inflation."
+    ],
+    "source": "Page Programme 2027, « Nos propositions »",
+    "url": "https://anasse2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "labib",
+    "citation": [
+     "Il faut augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes. Il ne faut pas un seul revenu sous les 2000 euros net."
+    ],
+    "source": "Intervention à la Fête de l'Humanité (site NPA-R)",
+    "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+    "date": "15 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m49",
+  "theme": "ecole",
+  "texte": "Créer un revenu étudiant égal au Smic, payé par les employeurs",
+  "cout": "Pas de montant ; à la charge du patronat, selon son auteur",
+  "candidats": [
+   {
+    "id": "kazib",
+    "rang": 2,
+    "citation": [
+     "Revenu étudiant à hauteur du SMIC, financé par le patronat."
+    ],
+    "source": "Page Programme 2027, « Nos propositions »",
+    "url": "https://anasse2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m50",
+  "theme": "retraites",
+  "texte": "Fixer la retraite à 60 ans, 55 pour les métiers pénibles, sans durée minimale de cotisation",
+  "cout": "Aucun coût donné",
+  "sujet": "retraites",
+  "option": "avant",
+  "candidats": [
+   {
+    "id": "kazib",
+    "rang": 3,
+    "citation": [
+     "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité."
+    ],
+    "source": "Page Programme 2027, « Nos propositions »",
+    "url": "https://anasse2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m51",
+  "theme": "institutions",
+  "texte": "Placer les services publics sous le contrôle de leurs salariés",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "kazib",
+    "rang": 4,
+    "citation": [
+     "Investissements massifs dans les services publics, qui doivent être placés sous le contrôle des travailleur·ses."
+    ],
+    "source": "Page Programme 2027, « Nos propositions »",
+    "url": "https://anasse2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m52",
+  "theme": "logement",
+  "texte": "Exproprier les logements vides",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "kazib",
+    "rang": 5,
+    "citation": [
+     "Expropriation des logements vides, plafonnement et gel des loyers."
+    ],
+    "source": "Page Programme 2027, « Nos propositions »",
+    "url": "https://anasse2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m53",
+  "theme": "immigration",
+  "texte": "Instaurer l’égalité des droits entre les Français et les étrangers",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "labib",
+    "rang": 1,
+    "citation": [
+     "L’unité de notre classe c’est l’égalité des droits entre Français et étrangers."
+    ],
+    "source": "Discours de lancement de campagne",
+    "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+    "date": "28 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m54",
+  "theme": "immigration",
+  "texte": "Ouvrir les frontières et garantir la liberté de circulation et d’installation",
+  "cout": "Aucun coût donné",
+  "sujet": "immigration-nombre",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "labib",
+    "rang": 2,
+    "citation": [
+     "la liberté de circulation et d’installation",
+     "ouvrons les frontières"
+    ],
+    "source": "Discours de lancement de campagne",
+    "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+    "date": "28 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m55",
+  "theme": "travail",
+  "texte": "Exproprier les grands groupes privés, sans indemnité ni rachat",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "labib",
+    "rang": 3,
+    "citation": [
+     "l’expropriation des grands groupes capitalistes, sans indemnité ni rachat"
+    ],
+    "source": "Discours de lancement de campagne",
+    "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+    "date": "28 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m56",
+  "theme": "travail",
+  "texte": "Interdire tous les licenciements, dans toutes les entreprises",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "labib",
+    "rang": 4,
+    "citation": [
+     "l’interdiction de tous les licenciements"
+    ],
+    "source": "Discours de lancement de campagne",
+    "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+    "date": "28 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m57",
+  "theme": "travail",
+  "texte": "Partager le temps de travail entre tous, sans baisse de salaire",
+  "cout": "Aucun coût donné",
+  "sujet": "temps-travail",
+  "option": "moins",
+  "candidats": [
+   {
+    "id": "labib",
+    "rang": 5,
+    "citation": [
+     "le partage du temps de travail sans perte de salaire"
+    ],
+    "source": "Discours de lancement de campagne",
+    "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+    "date": "28 novembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "kazib",
+    "citation": [
+     "Répartition du travail pour une semaine de 28h sans baisse de salaire."
+    ],
+    "source": "Dépliant de campagne 2027",
+    "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m58",
+  "theme": "securite",
+  "texte": "Rétablir les peines planchers, des peines minimales que le juge doit en principe prononcer",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "le-pen",
+    "rang": 1,
+    "citation": [
+     "Rétablissement des peines plancher"
+    ],
+    "source": "Tract « Défendons la République », Nos mesures pour protéger les Français",
+    "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+    "date": "22 octobre 2026"
+   },
+   {
+    "id": "philippe",
+    "rang": 4,
+    "citation": [
+     "Le rétablissement des peines planchers"
+    ],
+    "source": "Page « Le programme », propositions affichées par thématique",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date": "21 décembre 2026"
+   },
+   {
+    "id": "zemmour",
+    "rang": 5,
+    "citation": [
+     "Peines plancher et loi anti-casseurs"
+    ],
+    "source": "Page « Nos priorités pour les Français »",
+    "url": "https://ericzemmour.fr/priorites",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "dupont-aignan",
+    "citation": [
+     "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants."
+    ],
+    "source": "Projet Debout la France, Justice",
+    "url": "https://www.debout-la-france.fr/projet/justice/",
+    "date": "15 décembre 2026"
+   },
+   {
+    "id": "lisnard",
+    "citation": [
+     "rétablir les peines planchers pour les récidivistes"
+    ],
+    "source": "Programme Nouvelle Énergie, sécurité",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "philippot",
+    "citation": [
+     "Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction."
+    ],
+    "source": "Projet pour la France 2026",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "polony",
+    "citation": [
+     "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic"
+    ],
+    "source": "Programme, 15 mesures, mesure 10",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "retailleau",
+    "citation": [
+     "les peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves"
+    ],
+    "source": "Programme, mesure droit à la sécurité dans la Constitution",
+    "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+    "date": "24 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m59",
+  "theme": "securite",
+  "texte": "Faire exécuter sans délai les peines prononcées par les tribunaux",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "le-pen",
+    "rang": 2,
+    "citation": [
+     "Exécution sans délai des peines prononcées"
+    ],
+    "source": "Tract « Défendons la République », Nos mesures pour protéger les Français",
+    "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+    "date": "22 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m60",
+  "theme": "securite",
+  "texte": "Abaisser à 16 ans l’âge à partir duquel on est jugé pénalement comme un adulte",
+  "cout": "Aucun coût donné",
+  "sujet": "mineurs",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "le-pen",
+    "rang": 3,
+    "citation": [
+     "Abaissement de la majorité pénale à 16 ans"
+    ],
+    "source": "Tract « Défendons la République », Nos mesures pour protéger les Français",
+    "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+    "date": "22 octobre 2026"
+   },
+   {
+    "id": "dupont-aignan",
+    "citation": [
+     "Abroger l’ordonnance de 1945 concernant la justice d es mineurs. Baisser la majorité pénale à 16 ans."
+    ],
+    "source": "Projet, justice",
+    "url": "https://www.debout-la-france.fr/projet/justice/",
+    "date": "15 décembre 2026"
+   },
+   {
+    "id": "lisnard",
+    "citation": [
+     "Nous voulons abaisser la majorité pénale à 16 ans, inverser le principe de l’excuse de minorité dès 13 ans"
+    ],
+    "source": "Programme, securite",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m61",
+  "theme": "securite",
+  "texte": "Réformer l’excuse de minorité, qui réduit la peine encourue par les mineurs",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "le-pen",
+    "rang": 4,
+    "citation": [
+     "Réforme de l’excuse de minorité"
+    ],
+    "source": "Tract « Défendons la République », Nos mesures pour protéger les Français",
+    "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+    "date": "22 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m62",
+  "theme": "securite",
+  "texte": "Instaurer des peines courtes et immédiates en centre éducatif fermé pour les mineurs violents",
+  "cout": "Aucun coût donné",
+  "sujet": "mineurs",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "le-pen",
+    "rang": 5,
+    "citation": [
+     "Instauration de peines courtes et immédiates pour les mineurs violents dans des centres éducatifs fermés"
+    ],
+    "source": "Tract « Défendons la République », Nos mesures pour protéger les Français",
+    "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger",
+    "date": "22 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m63",
+  "theme": "impots",
+  "texte": "Baisser de 9,2 % à 6,2 % la CSG, un prélèvement social, sur les revenus du travail",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "lisnard",
+    "rang": 1,
+    "citation": [
+     "Une baisse de trois points de la CSG sur les revenus du travail, de 9,2 % à 6,2 %"
+    ],
+    "source": "« Parmi les principales mesures économiques présentées à Lyon »",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m64",
+  "theme": "energie",
+  "texte": "Supprimer la part de l’État dans la taxe (accise) sur l’électricité",
+  "cout": "Environ 5 milliards d’euros de fiscalité en moins par an, selon son auteur",
+  "sujet": "prix-electricite",
+  "option": "taxes",
+  "candidats": [
+   {
+    "id": "lisnard",
+    "rang": 2,
+    "citation": [
+     "La suppression de la part de l’État dans l’accise sur l’électricité"
+    ],
+    "source": "« Parmi les principales mesures économiques présentées à Lyon »",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m65",
+  "theme": "impots",
+  "texte": "Exonérer de cotisations sociales les jeunes entrepreneurs pendant douze mois",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "lisnard",
+    "rang": 3,
+    "citation": [
+     "Une exonération de cotisations sociales pendant douze mois pour les jeunes entrepreneurs."
+    ],
+    "source": "« Parmi les principales mesures économiques présentées à Lyon »",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m66",
+  "theme": "impots",
+  "texte": "Diviser par deux les impôts de production, payés par les entreprises avant tout bénéfice",
+  "cout": "40 milliards d’euros de baisse, selon son auteur, le 20 janvier 2026",
+  "candidats": [
+   {
+    "id": "lisnard",
+    "rang": 4,
+    "citation": [
+     "La division par deux des impôts de production, notamment par la suppression de la C3S et de la CVAE."
+    ],
+    "source": "« Parmi les principales mesures économiques présentées à Lyon »",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m67",
+  "theme": "travail",
+  "texte": "Instaurer un contrat de travail unique",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "lisnard",
+    "rang": 5,
+    "citation": [
+     "La sortie du cadre rigide des 35 heures et l’instauration d’un contrat de travail unique."
+    ],
+    "source": "« Parmi les principales mesures économiques présentées à Lyon »",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m68",
+  "theme": "ecologie",
+  "texte": "Inscrire la protection des animaux au plus haut niveau du droit et dans la Constitution",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "markovic",
+    "rang": 1,
+    "citation": [
+     "Voilà pourquoi nous voulons inscrire leur protection au plus haut niveau de notre droit et dans notre constitution."
+    ],
+    "source": "Congrès du Parti animaliste, discours de candidature (sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1158s",
+    "date": "14 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m69",
+  "theme": "ecologie",
+  "texte": "Créer un ministère indépendant de la condition animale, doté de moyens propres",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "markovic",
+    "rang": 2,
+    "citation": [
+     "Nous proposons aussi de créer un ministère indépendant de la condition animale, doté de moyens propres et d'une véritable capacité d'action."
+    ],
+    "source": "Congrès du Parti animaliste, discours de candidature (sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1168s",
+    "date": "14 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m70",
+  "theme": "ecologie",
+  "texte": "Réorienter les aides publiques vers les cultures végétales destinées directement à l’alimentation humaine",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "markovic",
+    "rang": 3,
+    "citation": [
+     "Nous voulons réorienter les aides publiques vers les productions végétales destinées directement à l'alimentation humaine."
+    ],
+    "source": "Congrès du Parti animaliste, discours de candidature (sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1337s",
+    "date": "14 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m71",
+  "theme": "ecologie",
+  "texte": "Interdire la corrida",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "markovic",
+    "rang": 4,
+    "citation": [
+     "Alors je dis stop. Stop à la corrida, stop à la chasse"
+    ],
+    "source": "Congrès du Parti animaliste, discours de candidature (sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1412s",
+    "date": "14 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m72",
+  "theme": "ecologie",
+  "texte": "Interdire la chasse",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "markovic",
+    "rang": 5,
+    "citation": [
+     "Alors je dis stop. Stop à la corrida, stop à la chasse"
+    ],
+    "source": "Congrès du Parti animaliste, discours de candidature (sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1412s",
+    "date": "14 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m73",
+  "theme": "institutions",
+  "texte": "Ouvrir des boîtes à idées dans toutes les mairies et organiser des rencontres ouvertes à chacun",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mathieu",
+    "rang": 1,
+    "citation": [
+     "Nous ouvrons des boîtes à idées dans toutes les mairies et organisons des rencontres pour que chacun ait son mot à dire."
+    ],
+    "source": "Page « Le programme », « Cinq étapes pour redonner le pouvoir au peuple français »",
+    "url": "https://benoitmathieu2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m74",
+  "theme": "institutions",
+  "texte": "Confier la rédaction d’une nouvelle Constitution à des citoyens tirés au sort",
+  "cout": "De quelques millions à 33 millions d’euros, selon les candidats qui la proposent",
+  "sujet": "mandat",
+  "option": "nouvelle",
+  "candidats": [
+   {
+    "id": "mathieu",
+    "rang": 2,
+    "citation": [
+     "Confier à 500 citoyens tirés au sort la rédaction de la nouvelle Constitution."
+    ],
+    "source": "Page « Le programme », « Cinq étapes pour redonner le pouvoir au peuple français »",
+    "url": "https://benoitmathieu2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "mlekuz",
+    "rang": 1,
+    "citation": [
+     "une assemblée constituante tirée au sort"
+    ],
+    "source": "Page d’accueil",
+    "url": "https://trajectoire2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m75",
+  "theme": "institutions",
+  "texte": "Laisser neuf mois, en douze sessions de trois jours, aux citoyens qui écrivent la Constitution",
+  "cout": "Convention : 17 à 33 millions d’euros, selon son auteur",
+  "sujet": "mandat",
+  "option": "nouvelle",
+  "candidats": [
+   {
+    "id": "mathieu",
+    "rang": 3,
+    "citation": [
+     "Leur donner neuf mois de délibération, dans douze sessions de trois jours"
+    ],
+    "source": "Page « Le programme », « Cinq étapes pour redonner le pouvoir au peuple français »",
+    "url": "https://benoitmathieu2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m76",
+  "theme": "institutions",
+  "texte": "Faire voter par référendum le lancement d’une réforme de la Constitution, puis le texte final",
+  "cout": "Référendum national : 150 à 220 millions d’euros, selon son auteur",
+  "candidats": [
+   {
+    "id": "mathieu",
+    "rang": 4,
+    "citation": [
+     "Engager la procédure constitutionnelle de référendum prévue par l’article 11 pour que les Français valident le processus dès le début et se prononcent sur le texte issu des travaux à la fin."
+    ],
+    "source": "Page « Le programme », « Cinq étapes pour redonner le pouvoir au peuple français »",
+    "url": "https://benoitmathieu2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m77",
+  "theme": "institutions",
+  "texte": "Gouverner seulement le temps de la transition vers de nouvelles règles approuvées",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mathieu",
+    "rang": 5,
+    "citation": [
+     "Assurer le fonctionnement de l’État, puis transmettre les responsabilités selon les nouvelles règles approuvées."
+    ],
+    "source": "Page « Le programme », « Cinq étapes pour redonner le pouvoir au peuple français »",
+    "url": "https://benoitmathieu2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m78",
+  "theme": "travail",
+  "texte": "Augmenter de 10 % la rémunération de l’ensemble des agents de la fonction publique",
+  "cout": "17 milliards d’euros, selon son auteur",
+  "candidats": [
+   {
+    "id": "melenchon",
+    "rang": 1,
+    "citation": [
+     "en augmentant de 10% les fonctionnaires"
+    ],
+    "source": "Comment nous allons remettre de l'ordre dans les comptes publics, « 1. Répondre aux urgences »",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m79",
+  "theme": "retraites",
+  "texte": "Relever de 10 % les pensions, allocations familiales et aides au logement",
+  "cout": "8 milliards d’euros, selon son auteur",
+  "candidats": [
+   {
+    "id": "melenchon",
+    "rang": 2,
+    "citation": [
+     "nous indexerons toutes les pensions, allocations familiales et APL, qui seront rehaussées de 10 %"
+    ],
+    "source": "Comment nous allons remettre de l'ordre dans les comptes publics, « 1. Répondre aux urgences »",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m80",
+  "theme": "logement",
+  "texte": "Lancer un plan d’investissement pour construire des logements publics",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "melenchon",
+    "rang": 3,
+    "citation": [
+     "il faut relancer la construction de logements publics via un plan d’investissement."
+    ],
+    "source": "Comment nous allons remettre de l'ordre dans les comptes publics, « 1. Répondre aux urgences »",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m81",
+  "theme": "logement",
+  "texte": "Consacrer 3 milliards d’euros aux logements d’urgence et à la réquisition de logements vides",
+  "cout": "3 milliards d’euros, selon son auteur",
+  "candidats": [
+   {
+    "id": "melenchon",
+    "rang": 4,
+    "citation": [
+     "en budgétant 3 milliards d’euros dans la création de logements d’urgence et la réquisition de logements vacants."
+    ],
+    "source": "Comment nous allons remettre de l'ordre dans les comptes publics, « 1. Répondre aux urgences »",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m82",
+  "theme": "travail",
+  "texte": "Mettre en place une garantie d’autonomie pour les jeunes",
+  "cout": "9,5 milliards d’euros, selon son auteur",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "melenchon",
+    "rang": 5,
+    "citation": [
+     "Nous proposons d’avancer immédiatement vers la garantie d’autonomie pour les jeunes"
+    ],
+    "source": "Comment nous allons remettre de l'ordre dans les comptes publics, « 1. Répondre aux urgences »",
+    "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m83",
+  "theme": "institutions",
+  "texte": "Élire les députés à la proportionnelle, selon la part des voix de chaque liste",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mikolajczak",
+    "rang": 1,
+    "citation": [
+     "Sortir du présidentialisme : députés élus à la proportionnelle, un Sénat tiré au sort parmi les élus locaux, un vote blanc qui compte."
+    ],
+    "source": "Page Programme 2027, douze mesures phares",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m84",
+  "theme": "institutions",
+  "texte": "Remplacer le découpage local actuel par 350 « pays » dessinés en commun",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mikolajczak",
+    "rang": 2,
+    "citation": [
+     "un seul responsable par compétence, 350 pays de France dessinés en commun, une taxe Territoire unique et progressive."
+    ],
+    "source": "Page Programme 2027, douze mesures phares",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m85",
+  "theme": "institutions",
+  "texte": "Rendre inéligibles à vie les auteurs d’atteintes graves à la probité (honnêteté publique)",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mikolajczak",
+    "rang": 3,
+    "citation": [
+     "mandats limités, inéligibilité définitive pour les atteintes graves à la probité, parquet indépendant du ministère de la Justice."
+    ],
+    "source": "Page Programme 2027, douze mesures phares",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m86",
+  "theme": "institutions",
+  "texte": "Confier la gestion de toutes les aides sociales à un seul organisme",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mikolajczak",
+    "rang": 4,
+    "citation": [
+     "codes simplifiés, démarches préremplies, aides sociales gérées par un organisme unique."
+    ],
+    "source": "Page Programme 2027, douze mesures phares",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "18 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m87",
+  "theme": "travail",
+  "texte": "N’accorder les aides publiques aux entreprises que sous conditions",
+  "cout": "Aucun coût donné",
+  "sujet": "aides-entreprises",
+  "option": "conditions",
+  "candidats": [
+   {
+    "id": "mikolajczak",
+    "rang": 5,
+    "citation": [
+     "commande publique tournée vers la souveraineté, aides aux entreprises sous conditions, usines installées en accord avec les élus."
+    ],
+    "source": "Page Programme 2027, douze mesures phares",
+    "url": "https://parti-equinoxe.fr/programme-2027/",
+    "date": "18 décembre 2026"
+   },
+   {
+    "id": "glucksmann",
+    "citation": [
+     "Quand on aide à hauteur de 850 millions d’euros un grand groupe international, derrière, il ne peut pas y avoir de délocalisation ou de trahison des promesses qui sont faites. Ou alors il faut rendre l’argent."
+    ],
+    "source": "Déclaration à Florange, Tout-Metz",
+    "url": "https://tout-metz.com/raphael-glucksmann-florange-arcelormittal-cfdt-loi-florange-2-2026-451152",
+    "date": "17 décembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "melenchon",
+    "citation": [
+     "Conditionner les aides publiques versées aux entreprises à l’adoption des objectifs écologiques et sociaux définis par le Plan ; exiger le remboursement des aides en cas de non-respect des contreparties"
+    ],
+    "source": "L’Avenir en commun",
+    "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "polony",
+    "citation": [
+     "Pas un euro d’aide publique sans contrepartie productive"
+    ],
+    "source": "Projet, produire",
+    "url": "https://www.npolony.fr/projet/produire",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "roussel",
+    "citation": [
+     "en conditionnant les aides publiques aux entreprises à l’emploi, aux salaires et à l’écologie"
+    ],
+    "source": "Tract du PCF",
+    "url": "https://www.fabienroussel2027.fr/resources/6KNwdaoqbnmAW9DfXFY92V/files/sboTHhHUqslOK4Bfgnj62",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "villepin",
+    "citation": [
+     "Nouer des Contrats d’Intérêt Général avec les entreprises de plus de 1 000 salariés , intégrant l’ensemble des aides à l’entreprise et les conditionnant à des engagements sociaux, économiques et environnementaux"
+    ],
+    "source": "Programme, chapitre 23",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m88",
+  "theme": "institutions",
+  "texte": "Soumettre à référendum la nouvelle Constitution rédigée par l’assemblée",
+  "cout": "Aucun coût donné",
+  "sujet": "mandat",
+  "option": "nouvelle",
+  "candidats": [
+   {
+    "id": "mlekuz",
+    "rang": 2,
+    "citation": [
+     "Une fois cette Constitution rédigée, elle sera soumise à un référendum."
+    ],
+    "source": "Page d’accueil",
+    "url": "https://trajectoire2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m89",
+  "theme": "institutions",
+  "texte": "Tenir en juin ou juillet 2027 un double référendum pour lancer une nouvelle Constitution",
+  "cout": "Aucun coût donné",
+  "sujet": "mandat",
+  "option": "nouvelle",
+  "candidats": [
+   {
+    "id": "mlekuz",
+    "rang": 3,
+    "citation": [
+     "Juin ou juillet 2027",
+     "Référendum d'initiative constituante",
+     "organisation du double référendum déclenchant et institutionnalisant le processus constituant."
+    ],
+    "source": "Page Programme, calendrier",
+    "url": "https://trajectoire2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m90",
+  "theme": "institutions",
+  "texte": "Nommer un comité et des garants pour encadrer l’écriture d’une nouvelle Constitution",
+  "cout": "Aucun coût donné",
+  "sujet": "mandat",
+  "option": "nouvelle",
+  "candidats": [
+   {
+    "id": "mlekuz",
+    "rang": 4,
+    "citation": [
+     "Nomination du comité de pilotage et des garants"
+    ],
+    "source": "Page Programme, calendrier",
+    "url": "https://trajectoire2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m91",
+  "theme": "institutions",
+  "texte": "Organiser dans tout le pays un débat public sur un nouveau système politique",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "mlekuz",
+    "rang": 5,
+    "citation": [
+     "Débat de société pour un nouveau système politique",
+     "Débat public depuis les territoires, dans les médias et sur les réseaux sociaux."
+    ],
+    "source": "Page Programme, calendrier",
+    "url": "https://trajectoire2027.fr/programme",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m92",
+  "theme": "securite",
+  "texte": "Instaurer un régime d’état d’urgence pour lutter contre le trafic de stupéfiants",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippe",
+    "rang": 1,
+    "citation": [
+     "État d’urgence contre le narcotrafic"
+    ],
+    "source": "Page « Le programme », propositions affichées par thématique",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date": "21 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m93",
+  "theme": "securite",
+  "texte": "Renforcer les pouvoirs de police dont disposent les maires dans leur commune",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippe",
+    "rang": 2,
+    "citation": [
+     "Pouvoir de police renforcé des maires"
+    ],
+    "source": "Page « Le programme », propositions affichées par thématique",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date": "21 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m94",
+  "theme": "securite",
+  "texte": "Prélever directement le montant des amendes sur les prestations sociales des personnes sanctionnées",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippe",
+    "rang": 3,
+    "citation": [
+     "Amendes prélevées directement sur les prestations sociales"
+    ],
+    "source": "Page « Le programme », propositions affichées par thématique",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date": "21 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m95",
+  "theme": "securite",
+  "texte": "Prononcer des peines de prison courtes dès la première infraction commise",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippe",
+    "rang": 5,
+    "citation": [
+     "Des peines de prison courtes, dès la première infraction"
+    ],
+    "source": "Page « Le programme », propositions affichées par thématique",
+    "url": "https://www.edouardphilippe.fr/programme",
+    "date": "21 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m96",
+  "theme": "monde",
+  "texte": "Quitter à la fois l’UE, l’euro et l’Otan, et d’autres accords et organismes internationaux",
+  "cout": "20 milliards d’euros par an économisés, selon son auteur",
+  "sujet": "europe",
+  "option": "sortir",
+  "candidats": [
+   {
+    "id": "philippot",
+    "rang": 1,
+    "citation": [
+     "quitte l'Union européenne, l'euro, Schengen, le marché européen électricité, la CEDH, l'OMS et l'OTAN."
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=42SMexUXT5k",
+    "date": "21 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m97",
+  "theme": "monde",
+  "texte": "Interdire le drapeau européen",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippot",
+    "rang": 2,
+    "citation": [
+     "le torchon bleu à étoile sera interdit"
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=42SMexUXT5k",
+    "date": "21 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m98",
+  "theme": "institutions",
+  "texte": "Abroger toutes les lois considérées comme des lois de censure de l’expression",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippot",
+    "rang": 3,
+    "citation": [
+     "La deuxième semaine, nous abrogerons",
+     "toutes les lois de censure."
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=42SMexUXT5k",
+    "date": "21 septembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "lalanne",
+    "citation": [
+     "Liberté d'expression totale : Abrogation des lois liberticides qui musèlent le débat public."
+    ],
+    "source": "Programme",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m99",
+  "theme": "institutions",
+  "texte": "Supprimer définitivement le passe numérique",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippot",
+    "rang": 4,
+    "citation": [
+     "Nous abrogerons définitivement le passe numérique."
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=42SMexUXT5k",
+    "date": "21 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m100",
+  "theme": "institutions",
+  "texte": "Supprimer l’Arcom, l’autorité de régulation de l’audiovisuel et du numérique",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "philippot",
+    "rang": 5,
+    "citation": [
+     "Nous libérerons les médias en supprimant l'arrcom."
+    ],
+    "source": "Discours de lancement de campagne (vidéo, sous-titres automatiques), sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=42SMexUXT5k",
+    "date": "21 septembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m101",
+  "theme": "securite",
+  "texte": "Interdire les Frères musulmans, les mouvements islamistes et leurs soutiens d’extrême gauche",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "platret",
+    "rang": 1,
+    "citation": [
+     "interdiction en France des Frères Musulmans, des mouvements islamistes et de leurs soutiens d'ultra-gauche"
+    ],
+    "source": "Communiqué d’annonce de candidature, « chevaux de bataille » (reproduit par CNEWS)",
+    "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+    "date": "9 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m102",
+  "theme": "immigration",
+  "texte": "Voter une loi d’assimilation qui interdit notamment le voile dans l’espace public",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "platret",
+    "rang": 2,
+    "citation": [
+     "Une grande loi d'assimilation portant notamment interdiction du voile dans l'espace public"
+    ],
+    "source": "Communiqué d’annonce de candidature, « chevaux de bataille » (reproduit par CNEWS)",
+    "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+    "date": "9 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m103",
+  "theme": "immigration",
+  "texte": "Réduire fortement le nombre de titres de séjour délivrés aux étrangers",
+  "cout": "Aucun coût donné",
+  "sujet": "immigration-nombre",
+  "option": "moins",
+  "candidats": [
+   {
+    "id": "platret",
+    "rang": 3,
+    "citation": [
+     "rétablissement des frontières pour juguler l'immigration irrégulière et politique de réduction drastique de la délivrance des titres de séjour"
+    ],
+    "source": "Communiqué d’annonce de candidature, « chevaux de bataille » (reproduit par CNEWS)",
+    "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+    "date": "9 octobre 2026"
+   },
+   {
+    "id": "lisnard",
+    "citation": [
+     "Diviser par huit la délivrance de titres de séjour Fixer des quotas de main-d’œuvre qualifiée"
+    ],
+    "source": "Programme, immigration",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "philippe",
+    "citation": [
+     "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans. Des quotas pour choisir l’immigration de travail."
+    ],
+    "source": "Programme, immigration",
+    "url": "https://www.edouardphilippe.fr/programme/immigration",
+    "date": "18 novembre 2026"
+   },
+   {
+    "id": "le-pen",
+    "citation": [
+     "METTRE FIN À L’IMMIGRATION MASSIVE Fin des 500 000 entrées légales par an et lutte contre la clandestinité"
+    ],
+    "source": "Tract de campagne",
+    "url": "https://marinelepen.com/materiel-de-campagne/defendons-la-republique/01a21885-6629-7f9d-8970-2f05047d2396",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "zemmour",
+    "citation": [
+     "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières"
+    ],
+    "source": "Site de campagne",
+    "url": "https://www.ericzemmour.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m104",
+  "theme": "travail",
+  "texte": "Abroger la loi des 35 heures et revenir à une durée de travail de 39 heures par semaine",
+  "cout": "Aucun coût donné",
+  "sujet": "temps-travail",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "platret",
+    "rang": 4,
+    "citation": [
+     "abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires de travail"
+    ],
+    "source": "Communiqué d’annonce de candidature, « chevaux de bataille » (reproduit par CNEWS)",
+    "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+    "date": "9 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m105",
+  "theme": "impots",
+  "texte": "Ramener la dette publique sous 100 % du PIB (la richesse produite en un an)",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "platret",
+    "rang": 5,
+    "citation": [
+     "rétablissement des comptes publics avec une réduction de la dette en-dessous de 100% du PIB"
+    ],
+    "source": "Communiqué d’annonce de candidature, « chevaux de bataille » (reproduit par CNEWS)",
+    "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+    "date": "9 octobre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m106",
+  "theme": "travail",
+  "texte": "Augmenter de 250 € le salaire net mensuel des personnes gagnant jusqu’à 4 500 € brut",
+  "cout": "Une partie des cotisations sociales serait remplacée par une CSG plus large, un prélèvement sur les revenus",
+  "candidats": [
+   {
+    "id": "polony",
+    "rang": 1,
+    "citation": [
+     "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut"
+    ],
+    "source": "« 15 mesures pour changer la France »",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m107",
+  "theme": "travail",
+  "texte": "Créer un fonds d’au moins 400 milliards d’euros pour un million d’emplois industriels d’ici 2040",
+  "cout": "Au moins 400 milliards d’euros, tirés notamment de l’épargne avec des incitations fiscales",
+  "candidats": [
+   {
+    "id": "polony",
+    "rang": 2,
+    "citation": [
+     "Un fonds souverain doté d’au moins 400 milliards d’euros",
+     "avec l’objectif de créer un million d’emplois industriels directs d’ici 2040"
+    ],
+    "source": "« 15 mesures pour changer la France »",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m108",
+  "theme": "monde",
+  "texte": "Donner la priorité à la production française, puis européenne, dans les achats publics",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "polony",
+    "rang": 3,
+    "citation": [
+     "Je souhaite instaurer une priorité à la production française, puis européenne, dans les achats publics"
+    ],
+    "source": "« 15 mesures pour changer la France »",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m109",
+  "theme": "logement",
+  "texte": "Plafonner les loyers selon un système national de points et les geler cinq ans",
+  "cout": "Aucun coût donné",
+  "sujet": "loyers",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "polony",
+    "rang": 4,
+    "citation": [
+     "un système national de points permettra de déterminer le loyer maximal des logements",
+     "Les loyers nouvellement plafonnés seront gelés pendant cinq ans"
+    ],
+    "source": "« 15 mesures pour changer la France »",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m110",
+  "theme": "impots",
+  "texte": "Créer une contribution sur les gains de l’automatisation versés en dividendes",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "polony",
+    "rang": 5,
+    "citation": [
+     "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes"
+    ],
+    "source": "« 15 mesures pour changer la France »",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m111",
+  "theme": "institutions",
+  "texte": "Ouvrir le référendum sur les lois à tous les sujets, sans exception",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "retailleau",
+    "rang": 1,
+    "citation": [
+     "Ouvrir le référendum législatif à tout sujet, sans exception."
+    ],
+    "source": "Projet, liste numérotée des 150 mesures",
+    "url": "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et",
+    "date": "11 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m112",
+  "theme": "institutions",
+  "texte": "Permettre au président de faire annuler, par référendum ou Congrès, un rejet de loi par les juges",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "retailleau",
+    "rang": 2,
+    "citation": [
+     "lorsque le Conseil constitutionnel censurera une loi, le Président de la République pourra en appeler au peuple, ou au Congrès, pour désavouer cette décision"
+    ],
+    "source": "Projet, liste numérotée des 150 mesures",
+    "url": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+    "date": "11 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m113",
+  "theme": "institutions",
+  "texte": "Permettre par référendum ou au Parlement de faire primer la loi sur un traité interprété par un juge",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "retailleau",
+    "rang": 3,
+    "citation": [
+     "le peuple par référendum, ou le Parlement par une loi organique, pourra faire primer la loi française sur cette interprétation"
+    ],
+    "source": "Projet, liste numérotée des 150 mesures",
+    "url": "https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde",
+    "date": "11 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m114",
+  "theme": "monde",
+  "texte": "Interdire d’appliquer le droit européen contraire à la Constitution ou hors des compétences de l’UE",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "retailleau",
+    "rang": 4,
+    "citation": [
+     "d'appliquer les règlements, les directives et les jurisprudences de la Cour de justice de l'Union",
+     "lorsqu'ils sont contraires à la Constitution",
+     "sortent du champ de compétences que les traités reconnaissent à l'Union"
+    ],
+    "source": "Projet, liste numérotée des 150 mesures",
+    "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du",
+    "date": "11 septembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m115",
+  "theme": "immigration",
+  "texte": "Ne plus devenir français par naissance en France, mais par un parent ou une assimilation vérifiée",
+  "cout": "Aucun coût donné",
+  "sujet": "droit-sol",
+  "option": "non",
+  "candidats": [
+   {
+    "id": "retailleau",
+    "rang": 5,
+    "citation": [
+     "suppression du droit du sol simple",
+     "On ne deviendra français que par filiation ou par assimilation vérifiée"
+    ],
+    "source": "Projet, liste numérotée des 150 mesures",
+    "url": "https://www.avecretailleau.fr/projet/mesure/charte-republicaine",
+    "date": "11 septembre 2026"
+   },
+   {
+    "id": "dupont-aignan",
+    "citation": [
+     "Supprimer le droit du sol via un référendum , tout en maintenant la possibilité de devenir Français par naturalisation."
+    ],
+    "source": "Projet, immigration et assimilation",
+    "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+    "date": "15 décembre 2026"
+   },
+   {
+    "id": "le-pen",
+    "citation": [
+     "Le programme prévoit l'abrogation du droit du sol, le rétablissement des contrôles aux frontières"
+    ],
+    "source": "Présentation publiée par la campagne",
+    "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+    "date": "27 novembre 2026"
+   },
+   {
+    "id": "zemmour",
+    "citation": [
+     "il faut élaborer un texte de loi qui récapitule tout ce que je vous ai dit plus la suppression du droit du sol."
+    ],
+    "source": "Grand entretien VA Plus, sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=pJE5bN2UeFY&t=1324s",
+    "date": "20 novembre 2026",
+    "origine": "parole"
+   }
+  ]
+ },
+ {
+  "id": "m116",
+  "theme": "sante",
+  "texte": "Réinvestir dans les hôpitaux et donner davantage de moyens aux soignants",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "riner",
+    "rang": 1,
+    "citation": [
+     "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants."
+    ],
+    "source": "Page d'accueil, « Nos engagements prioritaires »",
+    "url": "https://www.riner2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m117",
+  "theme": "impots",
+  "texte": "Baisser les cotisations et prélèvements qui pèsent sur les salaires",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "riner",
+    "rang": 2,
+    "citation": [
+     "Récompenser l’effort, baisser les charges sur les salaires et protéger le pouvoir de vivre de tous les Français"
+    ],
+    "source": "Page d'accueil, « Nos engagements prioritaires »",
+    "url": "https://www.riner2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m118",
+  "theme": "ecole",
+  "texte": "Réinvestir dans l’enseignement, ses bâtiments et ses professeurs",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "riner",
+    "rang": 3,
+    "citation": [
+     "Réinvestir dans l’Enseignement et ses infrastructures, valoriser les professeurs et préparer nos jeunes aux défis et aux métiers de demain."
+    ],
+    "source": "Page d'accueil, « Nos engagements prioritaires »",
+    "url": "https://www.riner2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m119",
+  "theme": "impots",
+  "texte": "Stabiliser puis réduire la dette publique en dépensant moins et en investissant mieux",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "riner",
+    "rang": 4,
+    "citation": [
+     "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux, simplifier et rendre efficace l’action administrative."
+    ],
+    "source": "Page d'accueil, « Nos engagements prioritaires »",
+    "url": "https://www.riner2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m120",
+  "theme": "institutions",
+  "texte": "Réduire les règles qui s’imposent à l’État et aux entreprises",
+  "cout": "Aucun coût donné",
+  "objectif": true,
+  "candidats": [
+   {
+    "id": "riner",
+    "rang": 5,
+    "citation": [
+     "Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises."
+    ],
+    "source": "Page d'accueil, « Nos engagements prioritaires »",
+    "url": "https://www.riner2027.fr/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m121",
+  "theme": "travail",
+  "texte": "Augmenter automatiquement les salaires au rythme de la hausse des prix (échelle mobile)",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "roussel",
+    "rang": 1,
+    "citation": [
+     "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix."
+    ],
+    "source": "Site de campagne, « Nos propositions » (20 mesures)",
+    "url": "https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation",
+    "date": "20 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m122",
+  "theme": "energie",
+  "texte": "Nationaliser TotalEnergies, groupe privé qui produit et vend du carburant, du gaz et de l’électricité",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "roussel",
+    "rang": 2,
+    "citation": [
+     "Fabien Roussel défend la nationalisation de TotalEnergies"
+    ],
+    "source": "Site de campagne, « Nos propositions » (20 mesures)",
+    "url": "https://www.fabienroussel2027.fr/pages/JgoLaLrCL6n086RbfUetD/nationalisation-de-totalenergies",
+    "date": "20 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m123",
+  "theme": "energie",
+  "texte": "Plafonner le prix du litre de gazole et d’essence sans plomb à 1,60 € à la pompe",
+  "cout": "Aucun coût donné",
+  "sujet": "prix",
+  "option": "plafond",
+  "candidats": [
+   {
+    "id": "roussel",
+    "rang": 3,
+    "citation": [
+     "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre."
+    ],
+    "source": "Site de campagne, « Nos propositions » (20 mesures)",
+    "url": "https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant",
+    "date": "20 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m124",
+  "theme": "travail",
+  "texte": "Porter le salaire minimum (Smic) à 2 200 € brut par mois pour un temps plein",
+  "cout": "Aucun coût donné",
+  "sujet": "smic",
+  "option": "plus",
+  "candidats": [
+   {
+    "id": "roussel",
+    "rang": 4,
+    "citation": [
+     "Porter le SMIC à 2 200€ brut"
+    ],
+    "source": "Site de campagne, « Nos propositions » (20 mesures)",
+    "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+    "date": "20 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m125",
+  "theme": "retraites",
+  "texte": "Rétablir la retraite à 60 ans à taux plein",
+  "cout": "Pas de montant ; financement annoncé : cotisation des revenus financiers, fin des exonérations",
+  "sujet": "retraites",
+  "option": "avant",
+  "candidats": [
+   {
+    "id": "roussel",
+    "rang": 5,
+    "citation": [
+     "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein."
+    ],
+    "source": "Site de campagne, « Nos propositions » (20 mesures)",
+    "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+    "date": "20 novembre 2026"
+   },
+   {
+    "id": "kazib",
+    "citation": [
+     "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité."
+    ],
+    "source": "Dépliant de campagne",
+    "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "melenchon",
+    "citation": [
+     "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans, puis abaisser l’âge de départ jusqu’à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations"
+    ],
+    "source": "L’Avenir en commun",
+    "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m126",
+  "theme": "institutions",
+  "texte": "Nommer un gouvernement provisoire de la République resserré à 12 ministères",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "villepin",
+    "rang": 1,
+    "citation": [
+     "Nomination d’un gouvernement provisoire de la République",
+     "Un gouvernement resserré de 12 ministères de plein exercice."
+    ],
+    "source": "« Un projet, une méthode : 20 propositions »",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m127",
+  "theme": "retraites",
+  "texte": "Négocier une réforme des retraites selon un calendrier public, avec référendum d’ici juin 2028",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "villepin",
+    "rang": 2,
+    "citation": [
+     "Publication du calendrier de négociation de la réforme des retraites",
+     "processus référendaire au plus tard en juin 2028."
+    ],
+    "source": "« Un projet, une méthode : 20 propositions »",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m128",
+  "theme": "institutions",
+  "texte": "Réunir députés et sénateurs à Versailles pour leur proposer un programme de lois",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "villepin",
+    "rang": 3,
+    "citation": [
+     "Convocation du Congrès à Versailles pour une adresse présidentielle",
+     "Proposition d’un pacte législatif."
+    ],
+    "source": "« Un projet, une méthode : 20 propositions »",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m129",
+  "theme": "institutions",
+  "texte": "Nommer une commission de juristes chargée de simplifier les codes en un an",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "villepin",
+    "rang": 4,
+    "citation": [
+     "Nomination d’une commission juridique de simplification",
+     "Délai d’un an."
+    ],
+    "source": "« Un projet, une méthode : 20 propositions »",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m130",
+  "theme": "travail",
+  "texte": "Confier à une conférence sociale permanente la hausse annuelle du Smic, dans une fourchette",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "villepin",
+    "rang": 5,
+    "citation": [
+     "Convocation d’une conférence sociale permanente au palais d’Iéna",
+     "Autonomie de fixation annuelle de la revalorisation du SMIC dans une bande de fluctuation."
+    ],
+    "source": "« Un projet, une méthode : 20 propositions »",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m131",
+  "theme": "immigration",
+  "texte": "Arrêter l’immigration, légale comme illégale, en reprenant le contrôle des frontières",
+  "cout": "Aucun coût donné",
+  "sujet": "immigration-nombre",
+  "option": "moins",
+  "candidats": [
+   {
+    "id": "zemmour",
+    "rang": 1,
+    "citation": [
+     "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières"
+    ],
+    "source": "Page « Nos priorités pour les Français »",
+    "url": "https://ericzemmour.fr/priorites",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m132",
+  "theme": "immigration",
+  "texte": "Renvoyer les étrangers sans papiers, ou délinquants, ou au chômage depuis longtemps",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "zemmour",
+    "rang": 2,
+    "citation": [
+     "Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée."
+    ],
+    "source": "Page « Nos priorités pour les Français »",
+    "url": "https://ericzemmour.fr/priorites",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m133",
+  "theme": "immigration",
+  "texte": "Réserver aux Français les aides sans cotisation préalable, les allocations familiales et le logement social",
+  "cout": "19 milliards d’euros d’économies, selon un plan que son auteur reprend",
+  "candidats": [
+   {
+    "id": "zemmour",
+    "rang": 3,
+    "citation": [
+     "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français."
+    ],
+    "source": "Page « Nos priorités pour les Français »",
+    "url": "https://ericzemmour.fr/priorites",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m134",
+  "theme": "immigration",
+  "texte": "Supprimer l’aide médicale d’État (AME), qui couvre les soins des étrangers sans papiers",
+  "cout": "Aucun coût donné",
+  "sujet": "ame",
+  "option": "non",
+  "candidats": [
+   {
+    "id": "zemmour",
+    "rang": 4,
+    "citation": [
+     "Supprimer l’AME qui soigne les clandestins avec votre argent."
+    ],
+    "source": "Page « Nos priorités pour les Français »",
+    "url": "https://ericzemmour.fr/priorites",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "retailleau",
+    "citation": [
+     "généraliser la condition de quinze ans de cotisation pour les retraités à l'étranger, fermer les droits au départ durable, supprimer l'AME"
+    ],
+    "source": "Projet, page de la mesure",
+    "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+    "date": "30 novembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m135",
+  "theme": "monde",
+  "texte": "Revenir au franc comme monnaie",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "lalanne",
+    "rang": 3,
+    "citation": [
+     "Souveraineté monétaire : Retour au Franc et reprise en main de la Banque de France."
+    ],
+    "source": "Page « Le Projet 2027 », propositions numérotées",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m136",
+  "theme": "monde",
+  "texte": "Retirer les troupes françaises qui interviennent à l’étranger sur des territoires en guerre",
+  "cout": "Aucun coût donné",
+  "candidats": [
+   {
+    "id": "lalanne",
+    "rang": 4,
+    "citation": [
+     "Retrait des troupes françaises intervenant à l’étranger sur des territoires en guerre."
+    ],
+    "source": "Page « Le Projet 2027 », propositions numérotées",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ },
+ {
+  "id": "m137",
+  "theme": "monde",
+  "texte": "Cesser de financer des pays en guerre pour soutenir un pays contre un autre",
+  "cout": "Aucun coût donné",
+  "sujet": "ukraine",
+  "option": "arreter",
+  "candidats": [
+   {
+    "id": "lalanne",
+    "rang": 5,
+    "citation": [
+     "Fin des subventions allouées à des pays en guerre pour soutenir un pays contre un autre."
+    ],
+    "source": "Page « Le Projet 2027 », propositions numérotées",
+    "url": "https://dieudolalanne2027.com/programme/",
+    "date": "lu le 25 décembre 2026"
+   },
+   {
+    "id": "asselineau",
+    "citation": [
+     "dès ma prise de fonction, j'arrêterai sur le champ tout versement à l'Ukraine."
+    ],
+    "source": "Discours de lancement de campagne, sous-titres automatiques",
+    "url": "https://www.youtube.com/watch?v=74T1q4xYc3w&t=949s",
+    "date": "30 septembre 2026",
+    "origine": "parole"
+   },
+   {
+    "id": "dupont-aignan",
+    "citation": [
+     "Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an"
+    ],
+    "source": "Projet, economie travail",
+    "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+    "date": "15 décembre 2026"
+   },
+   {
+    "id": "philippot",
+    "citation": [
+     "Couper les financements de la guerre en Ukraine, qui disparaissent dans la corruption."
+    ],
+    "source": "Projet pour la France",
+    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+    "date": "lu le 25 décembre 2026"
+   }
+  ]
+ }
+]

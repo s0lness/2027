@@ -1,0 +1,68 @@
+{
+ "r23": {
+  "nom": "Abroger la réforme des retraites de 2023",
+  "nature": "dépenses",
+  "effet": 10.4,
+  "url": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici"
+ },
+ "age": {
+  "nom": "Retraite à 65 ans",
+  "nature": "dépenses",
+  "effet": -10,
+  "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Retraites.pdf"
+ },
+ "def": {
+  "nom": "Augmenter le budget de la défense",
+  "nature": "dépenses",
+  "effet": 6.4,
+  "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_post-commission_Defense_PLF_2027.pdf"
+ },
+ "fonc": {
+  "nom": "Remplacer un départ de fonctionnaire d’État sur deux",
+  "nature": "dépenses",
+  "effet": -0.7,
+  "url": "https://acteurspublics.fr/articles/non-remplacement-de-fonctionnaires-jours-de-carence-temps-partiel-therapeutique-le-senat-adopte-trois-mesures-deconomies-mises-en-difficulte-par-les-chiffres/"
+ },
+ "isf": {
+  "nom": "Rétablir l’impôt sur la fortune",
+  "nature": "recettes",
+  "effet": -3.5,
+  "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0768/CION_FIN/CF9.pdf"
+ },
+ "ifi": {
+  "nom": "Supprimer l’impôt sur la fortune immobilière",
+  "nature": "recettes",
+  "effet": 2.3,
+  "url": "https://www.toutsurmesfinances.com/patrimoine/a/impot-sur-la-fortune"
+ },
+ "succ": {
+  "nom": "Alléger l’impôt sur les héritages et les donations",
+  "nature": "recettes",
+  "effet": 3,
+  "url": "https://www.institutmontaigne.org/legislatives-2024/ensemble-majorite-presidentielle/relever-labattement-sur-les-droits-de-succession-a-150-000-e-en-ligne-directe-enfants-et-100-000-e-en-ligne-indirecte"
+ },
+ "ener": {
+  "nom": "TVA à 5,5 % sur l’énergie et les carburants",
+  "nature": "recettes",
+  "effet": 16.8,
+  "url": "https://www.publicsenat.fr/actualites/politique/baisse-de-la-tva-sur-lenergie-proposee-par-le-rn-une-mesure-chiffree-a-17-milliards"
+ },
+ "tele": {
+  "nom": "Supprimer l’argent de l’audiovisuel public",
+  "nature": "dépenses",
+  "effet": -3.9,
+  "url": "https://www.senat.fr/rap/l25-139-318/l25-139-318-syn.pdf"
+ },
+ "ame": {
+  "nom": "Limiter l’aide médicale d’État aux urgences",
+  "nature": "dépenses",
+  "effet": -0.4,
+  "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2247/CION_FIN/CF1816.pdf"
+ },
+ "dev": {
+  "nom": "Réduire l’aide aux pays pauvres",
+  "nature": "dépenses",
+  "effet": -2,
+  "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/CION_FIN/CF280.pdf"
+ }
+}

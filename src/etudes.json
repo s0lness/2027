@@ -1,0 +1,1114 @@
+[
+ {
+  "sujet": "retraites",
+  "bloc": "mesure",
+  "titre": "Davantage de personnes en emploi, davantage au chômage",
+  "texte": "Réforme de 2010, âge légal de 60 à 62 ans. Entre ces deux âges, hors carrières longues : emploi en hausse de 20 à 25 points, chômage indemnisé en hausse de 12 à 15 points.",
+  "auteur": "Institut des politiques publiques, novembre 2025",
+  "financement": "Partenariat de recherche avec l’Unédic",
+  "url": "https://www.ipp.eu/wp-content/uploads/2025/11/Synthese_rapport61.pdf"
+ },
+ {
+  "sujet": "retraites",
+  "bloc": "mesure",
+  "titre": "Même réforme, à 60 ans",
+  "texte": "Emploi : +17 points pour les hommes, +16 pour les femmes. Chômage : +7 et +6.",
+  "auteur": "Insee, janvier 2017",
+  "financement": "Statistique publique",
+  "url": "https://www.insee.fr/en/statistiques/2648638"
+ },
+ {
+  "sujet": "retraites",
+  "bloc": "projection",
+  "titre": "Un déficit qui se creuse sans nouvelle mesure",
+  "texte": "0,2 % du PIB en 2025, 0,9 % en 2045, 2,4 % en 2070, dans le scénario de référence.",
+  "auteur": "Conseil d’orientation des retraites, juin 2026",
+  "financement": "Projections avec les modèles de la Drees",
+  "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf"
+ },
+ {
+  "sujet": "retraites",
+  "bloc": "ecart",
+  "titre": "L’ampleur du chômage",
+  "texte": "L’IPP trouve une hausse plus forte que l’Insee, avec une autre population et un autre indicateur. Pour le COR, l’effet d’un an de plus est temporaire et « d’ampleur variable selon les modèles »."
+ },
+ {
+  "sujet": "retraites",
+  "bloc": "choix",
+  "titre": "Qui fait l’effort",
+  "texte": "Âge, cotisations ou pensions : le COR renvoie aux « arbitrages retenus en matière d’équité, de compétitivité économique et de niveau de vie des retraités »."
+ },
+ {
+  "sujet": "medecins",
+  "bloc": "mesure",
+  "titre": "Les aides seules attirent peu de médecins",
+  "texte": "Revue des expériences étrangères : les aides financières seules ne suffisent pas à attirer des médecins dans les zones peu dotées. En France, des tarifs majorés depuis 2007 ont apporté une soixantaine de médecins en trois ans, pour 20 millions d’euros par an.",
+  "limite": "Peu d’évaluations précises, surtout sur la limitation des lieux d’installation.",
+  "auteur": "Drees (Polton, Chaput, Portela et al.), décembre 2021",
+  "financement": "Public (ministère de la Santé)",
+  "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2021-12/DD89.pdf"
+ },
+ {
+  "sujet": "medecins",
+  "bloc": "mesure",
+  "titre": "Peu de preuves solides sur ce qui marche",
+  "texte": "Sur 125 études examinées en entier, une seule répondait aux critères de rigueur. Elle porte sur Taïwan et son assurance maladie de 1995. Les auteurs jugent la preuve disponible limitée, qu’il s’agisse d’aides, de formation ou de règles.",
+  "limite": "Recherche arrêtée en 2014. L’absence de preuve ne prouve pas l’absence d’effet.",
+  "auteur": "Grobler, Marais, Mabunda (Cochrane), juin 2015",
+  "financement": "Université de Stellenbosch ; aucun conflit d’intérêts déclaré",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26123126/"
+ },
+ {
+  "sujet": "remboursement",
+  "bloc": "mesure",
+  "titre": "Ce que la santé pèse dans les revenus",
+  "texte": "En 2019, primes de mutuelle, restes à charge et prélèvements maladie représentent en moyenne 15 % du revenu des ménages. Ce poids monte avec le niveau de vie chez les actifs en emploi et baisse chez les retraités.",
+  "limite": "Données de 2019, issues d’une simulation sur un modèle statistique.",
+  "auteur": "Drees (Bonnet, Fauchon), juillet 2025",
+  "financement": "Public (ministère de la Santé)",
+  "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-08/ER1345-MEL_0.pdf"
+ },
+ {
+  "sujet": "remboursement",
+  "bloc": "mesure",
+  "titre": "Quand le patient paie plus, il consomme moins",
+  "texte": "Une entreprise américaine est passée de soins gratuits à une forte franchise. Les dépenses de santé ont baissé d’environ 12 à 14 %. Les salariés ont réduit des soins peut-être utiles, comme la prévention, et d’autres peut-être inutiles.",
+  "limite": "Une seule entreprise aux États-Unis, système très différent du français.",
+  "auteur": "Brot-Goldberg, Chandra, Handel, Kolstad (NBER), octobre 2015",
+  "financement": "Recherche universitaire",
+  "url": "https://www.nber.org/papers/w21632"
+ },
+ {
+  "sujet": "smic",
+  "bloc": "mesure",
+  "titre": "Un Smic à 62,5 % du salaire médian",
+  "texte": "En 2024, le Smic vaut 62,5 % du salaire médian, un des ratios les plus élevés d’Europe. Selon le groupe d’experts, les études internationales montrent que les risques pour l’emploi peu qualifié augmentent quand le minimum approche le salaire médian.",
+  "limite": "Risque tiré d’études d’autres pays. Aucun seuil précis n’est établi.",
+  "auteur": "Groupe d’experts sur le Smic, novembre 2025",
+  "financement": "Public (nommé par le gouvernement)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/301429_0.pdf"
+ },
+ {
+  "sujet": "smic",
+  "bloc": "ecart",
+  "titre": "Aux États-Unis, des hausses sans perte d’emplois",
+  "texte": "138 hausses de salaire minimum entre 1979 et 2016 : le nombre d’emplois à bas salaire est resté à peu près stable sur cinq ans. Une baisse apparaît dans les secteurs exposés à la concurrence internationale. Diverge sur le risque pour l’emploi.",
+  "limite": "Autre pays : marché du travail et salaires minimums différents.",
+  "auteur": "Cengiz, Dube, Lindner, Zipperer (NBER), janvier 2019",
+  "financement": "Recherche universitaire",
+  "url": "https://www.nber.org/papers/w25434"
+ },
+ {
+  "sujet": "chomage",
+  "bloc": "mesure",
+  "titre": "Allocation plus basse, reprise d’emploi plus rapide",
+  "texte": "Après la réforme de 2019-2021, une allocation plus faible a accéléré le retour à l’emploi : 10 % de salaire de référence en moins réduisent la durée sans emploi de 1,4 à 5 %. Surtout des contrats de moins de six mois.",
+  "limite": "Porte sur le montant de l’allocation, pas sur la durée maximale.",
+  "auteur": "Comité d’évaluation de la réforme (Dares), avril 2025",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/298088.pdf"
+ },
+ {
+  "sujet": "chomage",
+  "bloc": "mesure",
+  "titre": "En Autriche, indemniser plus longtemps relève les salaires",
+  "texte": "Des chômeurs ayant droit à une indemnisation plus longue, selon leur âge, retrouvent un emploi mieux payé, dans de meilleures entreprises. Les auteurs soulignent que des études précédentes ne trouvaient pas cet effet positif sur les salaires.",
+  "limite": "Autriche, ancienne période. L’allongement peut aussi retarder le retour à l’emploi.",
+  "auteur": "Nekoei et Weber (American Economic Review), février 2017",
+  "financement": "Revue scientifique",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20150528"
+ },
+ {
+  "sujet": "pensions",
+  "bloc": "mesure",
+  "titre": "L’indexation sur les prix a freiné les dépenses",
+  "texte": "Depuis 35 ans, indexer sur les prix a freiné la dépense de retraite. Contrepartie : le niveau de vie relatif des retraités baisse, surtout si la croissance est forte. En cas de stagnation, le pouvoir d’achat est protégé mais les comptes se dégradent.",
+  "limite": "Les chiffres à long terme sont des projections sensibles aux hypothèses.",
+  "auteur": "Conseil d’orientation des retraites, octobre 2025",
+  "financement": "Public",
+  "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/2025_10_16_Brief.pdf"
+ },
+ {
+  "sujet": "pensions",
+  "bloc": "projection",
+  "titre": "Indexer sur les salaires : une dépense plus élevée",
+  "texte": "Indexer sur les salaires rendrait les dépenses moins dépendantes de la croissance et ferait partager les aléas entre actifs et retraités. Mais ce retour serait très coûteux. Sans hausse des cotisations, il faudrait une correction démographique.",
+  "limite": "Simulations à long terme, qui dépendent des hypothèses économiques et démographiques.",
+  "auteur": "Insee, Analyses n° 109, avril 2025",
+  "financement": "Public",
+  "url": "https://www.insee.fr/fr/statistiques/8563753"
+ },
+ {
+  "sujet": "succession",
+  "bloc": "mesure",
+  "titre": "L’héritage pèse de plus en plus",
+  "texte": "La part héritée du patrimoine est passée de 35 % au début des années 1970 à 60 %. Du fait des exonérations, le 0,1 % des plus gros héritiers paie à peine 10 % de droits, contre un taux maximal affiché de 45 %.",
+  "limite": "Estimations par simulation, à partir de données fiscales incomplètes.",
+  "auteur": "Conseil d’analyse économique (Dherbécourt, Fack, Landais, Stantcheva), décembre 2021",
+  "financement": "Public (auprès du Premier ministre)",
+  "url": "https://cae-eco.fr/static/pdf/cae-note069.pdf"
+ },
+ {
+  "sujet": "succession",
+  "bloc": "mesure",
+  "titre": "L’impôt modifie peu l’épargne avant le décès",
+  "texte": "Les chercheurs observent comment les Français épargnent de leur vivant face aux droits de succession. Les réactions mesurées sont faibles. L’envie de garder le contrôle de son patrimoine ne les explique pas.",
+  "limite": "Le résumé de l’étude ne chiffre pas l’ampleur des réactions.",
+  "auteur": "Goupille-Lebret et Infante (Journal of Public Economics), 2018",
+  "financement": "Recherche universitaire",
+  "url": "https://ideas.repec.org/a/eee/pubeco/v168y2018icp21-34.html"
+ },
+ {
+  "sujet": "fortune",
+  "bloc": "mesure",
+  "titre": "Fin de l’ISF : moins de départs, investissement inchangé",
+  "texte": "Après le passage à l’IFI en 2018, les retours de foyers imposés dépassent les départs : 380 contre 260 par an. Aucun effet n’est mesuré sur l’investissement des entreprises concernées. Les dividendes versés ont un peu augmenté.",
+  "limite": "Petits effectifs, recul court, réforme menée en même temps que d’autres.",
+  "auteur": "Comité d’évaluation des réformes de la fiscalité du capital (France Stratégie), octobre 2023",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/292639.pdf"
+ },
+ {
+  "sujet": "fortune",
+  "bloc": "mesure",
+  "titre": "Au sommet, le taux d’imposition redescend",
+  "texte": "En 2016, le taux d’imposition direct, impôt sur les sociétés compris, atteint 46 % pour les 0,1 % les plus riches, puis tombe à 26 % pour les 0,0002 % les plus riches.",
+  "limite": "Une seule année, et le résultat dépend des revenus d’entreprise ajoutés.",
+  "auteur": "Institut des politiques publiques (Bach, Bozio, Guillouzouic, Malgouyres), juin 2023",
+  "financement": "IPP (PSE et Groupe ENSAE-ENSAI)",
+  "url": "https://ideas.repec.org/p/hal/ipppap/halshs-04164899.html"
+ },
+ {
+  "sujet": "fortune",
+  "bloc": "mesure",
+  "titre": "Au Danemark, l’impôt freine le patrimoine accumulé",
+  "texte": "Le Danemark a fortement réduit puis supprimé son impôt sur la fortune entre 1989 et 1997. L’impôt avait un effet net sur l’accumulation de patrimoine, plus fort chez les très riches.",
+  "limite": "Autre pays, impôt beaucoup plus lourd, effet à long terme simulé.",
+  "auteur": "Jakobsen, Jakobsen, Kleven, Zucman (NBER), mars 2018",
+  "financement": "Recherche universitaire",
+  "url": "https://www.nber.org/papers/w24371"
+ },
+ {
+  "sujet": "aides-entreprises",
+  "bloc": "mesure",
+  "titre": "Le total des aides varie du simple au double",
+  "texte": "Il n’existe pas de définition commune des aides aux entreprises. Pour 2023, une estimation donne 211 milliards d’euros, allégements de cotisations compris, une autre 108 milliards sur un champ plus étroit.",
+  "limite": "Compte les montants, sans mesurer leurs effets.",
+  "auteur": "Haut-Commissariat à la Stratégie et au Plan, juillet 2025",
+  "financement": "Public",
+  "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-17juillet-11h.pdf"
+ },
+ {
+  "sujet": "aides-entreprises",
+  "bloc": "mesure",
+  "titre": "CICE : environ 100 000 emplois",
+  "texte": "Le CICE, crédit d’impôt sur les salaires, aurait créé ou sauvé environ 100 000 emplois, pour un coût d’environ 18 milliards d’euros en 2016. L’effet vient d’un quart des entreprises bénéficiaires. Un effet sur l’investissement reste difficile à établir.",
+  "limite": "Un seul dispositif, aujourd’hui transformé, évalué sur ses premières années.",
+  "auteur": "France Stratégie (Naboulet, Baïz, Tabarly), septembre 2020",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/276212.pdf"
+ },
+ {
+  "sujet": "aides-entreprises",
+  "bloc": "projection",
+  "titre": "Supprimer tous les allégements : des emplois perdus",
+  "texte": "Selon les simulations, supprimer tous les allégements de cotisations patronales détruirait 1,3 à 1,9 million d’emplois et économiserait 33 à 47 milliards d’euros.",
+  "limite": "Simulation qui dépend d’hypothèses sur la réaction des employeurs.",
+  "auteur": "Groupe d’experts sur le Smic, novembre 2025",
+  "financement": "Public (nommé par le gouvernement)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/301429_0.pdf"
+ },
+ {
+  "sujet": "logements-sociaux",
+  "bloc": "mesure",
+  "titre": "Le parc social mêle, mais de façon limitée",
+  "texte": "Le parc social apporte de la mixité, surtout dans les quartiers aisés. Mais il reste concentré, et les locataires les plus pauvres vivent dans les quartiers modestes. Une répartition homogène selon les revenus réduirait la ségrégation de 14 %.",
+  "limite": "Grandes agglomérations seulement ; les 14 % viennent d’un scénario théorique.",
+  "auteur": "Insee, Analyses n° 121, juin 2026",
+  "financement": "Public",
+  "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997500/ia121.pdf"
+ },
+ {
+  "sujet": "logements-sociaux",
+  "bloc": "mesure",
+  "titre": "Qui vit en HLM et à quel prix",
+  "texte": "En 2022, 16 % des ménages sont en logement social et 34 % d’entre eux sont pauvres. Le loyer y est en moyenne inférieur de 225 euros par mois au privé, à logement et date d’entrée comparables (chiffre de 2020).",
+  "limite": "Photographie descriptive ; ne dit pas l’effet de construire davantage.",
+  "auteur": "Insee Première n° 2047, avril 2025",
+  "financement": "Public",
+  "url": "https://www.insee.fr/fr/statistiques/fichier/8392029/IP2047.pdf"
+ },
+ {
+  "sujet": "mineurs",
+  "bloc": "mesure",
+  "titre": "Jugés comme des adultes : plus de violences ensuite",
+  "texte": "Aux États-Unis, une revue d’études conclut que les mineurs renvoyés devant la justice des adultes commettent ensuite typiquement plus de violences, et non moins, que ceux jugés comme mineurs.",
+  "limite": "États-Unis. Effet sur l’ensemble des mineurs non établi.",
+  "auteur": "CDC, groupe d’experts en prévention, novembre 2007",
+  "financement": "Public (États-Unis)",
+  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5609a1.htm"
+ },
+ {
+  "sujet": "mineurs",
+  "bloc": "mesure",
+  "titre": "Plus d’un mineur condamné sur deux récidive",
+  "texte": "En France, plus d’un mineur sur deux condamné pour la première fois entre 2005 et 2012 a été de nouveau condamné pour une infraction commise dans les cinq ans.",
+  "limite": "Ne compare pas les effets d’une peine réduite et d’une peine d’adulte.",
+  "auteur": "Ministère de la Justice, Infostat 186, juin 2022",
+  "financement": "Public",
+  "url": "https://www.justice.gouv.fr/2000-2020-apercu-statistique-du-traitement-penal-mineurs"
+ },
+ {
+  "sujet": "immigration-nombre",
+  "bloc": "mesure",
+  "titre": "Effets à court terme généralement modestes",
+  "texte": "La recherche trouve des effets de l’immigration généralement modestes à court terme sur l’emploi et les finances publiques, en France aussi. Sur les salaires, des études américaines et françaises obtiennent des résultats opposés.",
+  "limite": "Synthèse d’études. Ne chiffre pas l’effet d’une baisse ou d’un quota.",
+  "auteur": "Conseil d’analyse économique, novembre 2021",
+  "financement": "Public",
+  "url": "https://cae-eco.fr/static/pdf/cae-note067.pdf"
+ },
+ {
+  "sujet": "immigration-nombre",
+  "bloc": "mesure",
+  "titre": "La famille, premier motif d’entrée en France",
+  "texte": "De 2007 à 2016, 43,7 % des immigrés sont venus au titre familial, 31 % pour études, 10 % à titre humanitaire et 9 % pour le travail. En 2019, les entrées permanentes représentaient 0,41 % de la population.",
+  "limite": "Période ancienne. Les flux ont changé depuis.",
+  "auteur": "Conseil d’analyse économique, novembre 2021",
+  "financement": "Public",
+  "url": "https://cae-eco.fr/static/pdf/cae-note067.pdf"
+ },
+ {
+  "sujet": "regularisation",
+  "bloc": "mesure",
+  "titre": "Espagne : plus de cotisations après régularisation",
+  "texte": "En 2005, l’Espagne a régularisé 600 000 étrangers. Les recettes de cotisations ont augmenté d’environ 4 000 euros par an et par personne régularisée. Les auteurs ne trouvent pas d’effet d’appel.",
+  "limite": "Espagne, 2005, régularisation massive et ponctuelle. Document de travail.",
+  "auteur": "Elias, Monras, Vázquez-Grenno, décembre 2020",
+  "financement": "Universitaire",
+  "url": "https://econ-papers.upf.edu/papers/1762.pdf"
+ },
+ {
+  "sujet": "parcoursup",
+  "bloc": "mesure",
+  "titre": "Parcoursup : des résultats proches de l’ancien système",
+  "texte": "La Cour juge que la plateforme unique est un progrès pour l’information et l’affectation. Sa performance était alors globalement identique à celle d’APB, le système précédent, et elle manquait de transparence.",
+  "limite": "Premier bilan, après deux ans seulement. La plateforme a évolué depuis.",
+  "auteur": "Cour des comptes, février 2020",
+  "financement": "Public",
+  "url": "https://www.ccomptes.fr/system/files/2020-03/20200227-rapport-premier-bilan-loi-ORE-3.pdf"
+ },
+ {
+  "sujet": "prix-electricite",
+  "bloc": "mesure",
+  "titre": "Le marché européen : des gains à redistribuer",
+  "texte": "Les échanges entre pays apportent des gains à chacun. Mais, le parc français étant compétitif, sans intervention publique ces gains iraient surtout aux producteurs, notamment par des hausses de prix.",
+  "limite": "Rapport de 2022, en pleine crise. Les règles ont changé depuis.",
+  "auteur": "Cour des comptes, juillet 2022",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/285602.pdf"
+ },
+ {
+  "sujet": "pesticides",
+  "bloc": "mesure",
+  "titre": "Maladies liées à l’exposition professionnelle aux pesticides",
+  "texte": "L’expertise retient une présomption forte de lien entre exposition professionnelle et lymphomes non hodgkiniens, myélome, cancer de la prostate, maladie de Parkinson, troubles cognitifs et maladies respiratoires chroniques.",
+  "limite": "Surtout les personnes exposées au travail. Liens plus faibles pour les riverains.",
+  "auteur": "Inserm, expertise collective, juin 2021",
+  "financement": "Public",
+  "url": "https://presse.inserm.fr/en/inserm-publishes-its-latest-collective-expert-review-on-the-health-effects-of-pesticides/60325/"
+ },
+ {
+  "sujet": "pesticides",
+  "bloc": "mesure",
+  "titre": "Plans Ecophyto : objectifs de baisse non atteints",
+  "texte": "La Cour constate que, malgré des fonds publics importants, les plans de réduction des pesticides n’ont pas atteint leurs objectifs.",
+  "limite": "Constat arrêté en 2019. L’indicateur et les objectifs ont changé depuis.",
+  "auteur": "Cour des comptes, novembre 2019",
+  "financement": "Public",
+  "url": "https://www.ccomptes.fr/fr/publications/le-bilan-des-plans-ecophyto"
+ },
+ {
+  "sujet": "europe",
+  "bloc": "projection",
+  "titre": "Marché unique : un gain estimé à 4,4 %",
+  "texte": "Grâce à l’intégration commerciale européenne, le pays européen moyen gagnerait 4,4 %, en pondérant par la taille des économies. Les petites économies ouvertes gagnent le plus.",
+  "limite": "Simulation. Compte le commerce seul, pas le budget ni la monnaie.",
+  "auteur": "CEPII (Mayer, Vicard, Zignago), avril 2018",
+  "financement": "Public",
+  "url": "https://www.cepii.fr/PDF_PUB/wp/2018/wp2018-06.pdf"
+ },
+ {
+  "sujet": "europe",
+  "bloc": "mesure",
+  "titre": "Brexit : un PIB britannique plus bas",
+  "texte": "En 2025, le Brexit aurait réduit le PIB du Royaume-Uni de 6 % à 8 %, et l’investissement de 12 % à 18 %. L’effet s’est accumulé peu à peu.",
+  "limite": "Royaume-Uni, hors zone euro. Estimation contre un scénario reconstruit.",
+  "auteur": "Bloom, Bunn, Mizen et al., NBER, novembre 2025",
+  "financement": "Universités et Banque d’Angleterre",
+  "url": "https://siepr.stanford.edu/publications/working-paper/economic-impact-brexit"
+ },
+ {
+  "sujet": "libre-echange",
+  "bloc": "projection",
+  "titre": "Mercosur : un bilan qui dépend de la déforestation",
+  "texte": "Sans déforestation, les gains économiques dépassent le coût climatique calculé. Si le risque de déforestation se réalisait, le bilan entre gains et coût climatique deviendrait négatif, selon la commission.",
+  "limite": "Porte sur le projet de 2019. Résultat très sensible aux hypothèses.",
+  "auteur": "Commission Ambec, rapport au Premier ministre, septembre 2020",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/276279_0.pdf"
+ },
+ {
+  "sujet": "libre-echange",
+  "bloc": "projection",
+  "titre": "Dix accords : agriculture gagnante au total, bœuf exposé",
+  "texte": "Avec dix accords, dont le Mercosur, la balance agroalimentaire de l’Union s’améliorerait légèrement. Les importations de bœuf pourraient monter de 24 % et ses prix à la production baisser d’environ 2,4 %.",
+  "limite": "Projection à 2032 pour dix accords réunis, pas le Mercosur seul.",
+  "auteur": "Centre commun de recherche (Commission européenne), février 2024",
+  "financement": "Union européenne",
+  "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/new-trade-agreements-result-positive-cumulative-impact-eu-agri-food-trade-balance-2024-02-22_en"
+ },
+ {
+  "sujet": "ukraine",
+  "bloc": "mesure",
+  "titre": "6,5 milliards d’aide militaire française",
+  "texte": "Du 24 février 2022 à fin 2025, le soutien militaire de la France est estimé à 6,5 milliards d’euros, y compris ses engagements dans le fonds européen d’aide militaire.",
+  "limite": "Chiffre du gouvernement, valeur estimée du matériel. D’autres méthodes diffèrent.",
+  "auteur": "Gouvernement, rapport au Parlement sur les armements, juillet 2026",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/304339_0.pdf"
+ },
+ {
+  "sujet": "ukraine",
+  "bloc": "mesure",
+  "titre": "L’Europe, premier donateur d’aide militaire",
+  "texte": "L’Europe reste le premier donateur d’aide militaire à l’Ukraine. Au premier semestre 2026, ses montants ont presque atteint ceux de 2025. Elle achète une part importante de cette aide à des industriels américains.",
+  "limite": "Annonces et engagements recensés, pas livraisons vérifiées.",
+  "auteur": "Institut de Kiel, août 2026",
+  "financement": "Institut de recherche allemand, fonds publics",
+  "url": "https://nachrichten.idw-online.de/2026/08/13/ukraine-support-tracker-europe-leads-on-aid-us-weapons-remain-key"
+ },
+ {
+  "sujet": "ric",
+  "bloc": "mesure",
+  "titre": "Suisse : une initiative populaire sur dix acceptée",
+  "texte": "En Suisse, 10 % des 215 initiatives populaires soumises au vote ont été acceptées. La participation aux votations était de 47,4 % en moyenne sur cinq ans.",
+  "limite": "Suisse, chiffres arrêtés en 2018, longue tradition de vote.",
+  "auteur": "Office fédéral de la statistique (Suisse), 2019",
+  "financement": "Public (Suisse)",
+  "url": "https://www.bfs.admin.ch/bfsstatic/dam/assets/7866825/master"
+ },
+ {
+  "sujet": "mandat",
+  "bloc": "mesure",
+  "titre": "La Constitution révisée 25 fois depuis 1958",
+  "texte": "La Constitution de 1958 a été révisée 25 fois, surtout depuis les années 1990. La dernière révision, en mars 2024, porte sur la liberté de recourir à l’IVG.",
+  "limite": "Compte les révisions, sans juger leurs effets.",
+  "auteur": "Vie-publique (DILA), mars 2025",
+  "financement": "Public",
+  "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
+ },
+ {
+  "sujet": "prix",
+  "bloc": "mesure",
+  "titre": "Le bouclier tarifaire a réduit l’inflation de moitié",
+  "texte": "Entre le printemps 2021 et le printemps 2022, l’énergie a ajouté 3,1 points à la hausse des prix. Sans le plafonnement du gaz et de l’électricité et la remise sur les carburants, elle aurait ajouté 6,2 points.",
+  "limite": "Porte sur l’énergie et un an ; le coût pour l’État n’est pas compté.",
+  "auteur": "Bourgeois et Lafrogne-Joussier, Insee, septembre 2022",
+  "financement": "Statistique publique",
+  "url": "https://www.insee.fr/fr/statistiques/6524161"
+ },
+ {
+  "sujet": "prix",
+  "bloc": "mesure",
+  "titre": "TVA : les prix baissent moins qu’ils ne montent",
+  "texte": "Dans deux cas étudiés, les prix réagissent deux fois plus à une hausse de TVA qu’à une baisse. L’écart dure plusieurs années. Il est proche pour l’Union européenne entre 1996 et 2015.",
+  "limite": "Moyenne de plusieurs pays et produits ; l’effet varie selon les entreprises.",
+  "auteur": "Benzarti, Carloni, Harju et Kosonen, NBER, 2017, révisé en novembre 2018",
+  "financement": "Fondation pour l’éducation économique (un auteur)",
+  "url": "https://www.nber.org/papers/w23849"
+ },
+ {
+  "sujet": "capitalisation",
+  "bloc": "projection",
+  "titre": "Changer de système : il faut financer la transition",
+  "texte": "La répartition paie les retraites actuelles avec les cotisations du moment. La remplacer, même en partie, demande une double cotisation des actifs, un effort des retraités ou de l’argent de l’État.",
+  "limite": "Analyse générale : le coût n’est pas chiffré dans ce document.",
+  "auteur": "Secrétariat général du COR, décembre 2025",
+  "financement": "Organisme public",
+  "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Dossier%20en%20bref_18.12.2025.pdf"
+ },
+ {
+  "sujet": "capitalisation",
+  "bloc": "mesure",
+  "titre": "Les placements rapportent plus en moyenne, avec des risques",
+  "texte": "Dans seize pays, de 1950 à 2015, les placements ont rapporté en moyenne plus que la croissance. Ce gain varie beaucoup selon les périodes et les pays.",
+  "limite": "Moyenne passée, qui ne garantit pas l’avenir ; elle ne décrit pas un fonds de retraite.",
+  "auteur": "Anne Lavigne, université d’Orléans, pour le COR, décembre 2025",
+  "financement": "Présentation à un organisme public",
+  "url": "https://www.cor-retraites.fr/sites/default/files/2026-01/1.2025_12_11_GT_COR_Lavigne.pdf"
+ },
+ {
+  "sujet": "prisons",
+  "bloc": "mesure",
+  "titre": "France : des peines réduites, plus de récidive",
+  "texte": "En juillet 1996, une grâce collective a raccourci des peines de prison. Cinq ans après leur sortie, les détenus qui ont eu les plus fortes réductions ont davantage récidivé.",
+  "limite": "Mesure des remises de peine collectives en 1996, pas la construction de places.",
+  "auteur": "Maurin et Ouss, IZA, février 2009",
+  "financement": "Non précisé dans le résumé",
+  "url": "https://docs.iza.org/dp3990.pdf"
+ },
+ {
+  "sujet": "prisons",
+  "bloc": "ecart",
+  "titre": "France : moins de récidive avec le bracelet électronique",
+  "texte": "Au début des années 2000, des peines de prison sont remplacées par un bracelet électronique. Cinq ans après, le risque de nouvelle condamnation baisse de 6 à 7 points. Ici moins de prison réduit la récidive, à l’inverse de la grâce de 1996.",
+  "limite": "Peines courtes, premières années du bracelet ; ne mesure pas l’effet de nouvelles places.",
+  "auteur": "Henneguelle, Monnery et Kensey, Journal of Law and Economics, 2016",
+  "financement": "Non précisé dans le résumé",
+  "url": "https://chicagounbound.uchicago.edu/jle/vol59/iss3/6/"
+ },
+ {
+  "sujet": "prisons",
+  "bloc": "mesure",
+  "titre": "Italie : des sorties massives, plus de délits",
+  "texte": "En août 2006, l’Italie a libéré un tiers de ses détenus. Les vols ont augmenté. L’étude estime que la prison évite moins de délits quand le nombre de détenus est déjà élevé.",
+  "limite": "Italie, libération soudaine et massive ; ne mesure pas la construction de places.",
+  "auteur": "Buonanno et Raphael, American Economic Review, octobre 2013",
+  "financement": "Université de Bergame, National Science Foundation (États-Unis)",
+  "url": "https://static1.squarespace.com/static/57a3c0fcd482e9189b09e101/t/58224203d2b85731cb6da3b4/1478640135999/Buonanno_Raphael.pdf"
+ },
+ {
+  "sujet": "droit-sol",
+  "bloc": "mesure",
+  "titre": "Allemagne : des enfants plus souvent en filière générale",
+  "texte": "Depuis 2000, des enfants d’étrangers naissent allemands. Leur préscolarisation augmente de 3,2 points. Leur accès à la filière générale du secondaire augmente de 5,1 points (22 % avant).",
+  "limite": "Allemagne ; nationalité donnée dès la naissance, alors que la France la donne plus tard.",
+  "auteur": "Felfe et Saurer, document de travail, avril 2015",
+  "financement": "Société Leibniz (Allemagne)",
+  "url": "https://globalmigration.ucdavis.edu/sites/g/files/dgvnsk821/files/inline-files/saurer-felfe.pdf"
+ },
+ {
+  "sujet": "droit-sol",
+  "bloc": "ecart",
+  "titre": "Allemagne : un bien-être plus bas chez des filles",
+  "texte": "Même réforme, autre mesure : les filles d’immigrés devenues allemandes à la naissance se disent moins satisfaites de leur vie. Les filles musulmanes ont aussi de moins bonnes notes. Cela diverge des progrès scolaires moyens.",
+  "limite": "Enquête dans 57 écoles allemandes ; réponses déclarées par les élèves.",
+  "auteur": "Dahl, Felfe, Frijters et Rainer, septembre 2021",
+  "financement": "Non précisé dans le document",
+  "url": "https://econweb.ucsd.edu/~gdahl/papers/immigrant-girls.pdf"
+ },
+ {
+  "sujet": "ame",
+  "bloc": "mesure",
+  "titre": "France : la moitié des personnes éligibles a l’aide",
+  "texte": "En 2019, 51 % des étrangers sans papiers qui y ont droit bénéficient de l’aide médicale. Après cinq ans ou plus en France, 35 % des sans-papiers ne l’ont toujours pas.",
+  "limite": "Enquête de 2019 ; ne mesure pas l’effet d’un changement de règle.",
+  "auteur": "Irdes, novembre 2019",
+  "financement": "Agence nationale de la recherche notamment",
+  "url": "https://www.irdes.fr/recherche/questions-d-economie-de-la-sante/245-le-recours-a-l-aide-medicale-de-l-etat-des-personnes-en-situation-irreguliere-en-france-enquete-premiers-pas.pdf"
+ },
+ {
+  "sujet": "ame",
+  "bloc": "mesure",
+  "titre": "Espagne : accès aux soins réduit, plus de décès",
+  "texte": "En 2012, l’Espagne limite l’accès aux soins des sans-papiers. Pendant les trois premières années, l’étude estime 82 décès de plus par an parmi eux.",
+  "limite": "Espagne ; la règle et l’accès aux urgences diffèrent de la France.",
+  "auteur": "Juanmartí Mestres, López i Casasnovas et Vall Castelló, European Economic Review, 2021",
+  "financement": "Non précisé dans le résumé",
+  "url": "https://diposit.ub.edu/dspace/handle/2445/176492"
+ },
+ {
+  "sujet": "ame",
+  "bloc": "ecart",
+  "titre": "Espagne : la santé déclarée ne baisse pas",
+  "texte": "Même réforme : les soins programmés reculent. Les urgences ne semblent pas compenser entièrement. Mais les personnes ne déclarent pas une moins bonne santé en trois ans. L’écart porte sur la mesure : santé déclarée ou décès.",
+  "limite": "Espagne ; santé déclarée par les personnes, suivie trois ans seulement.",
+  "auteur": "Jiménez-Rubio et Vall Castelló, université Pompeu Fabra, mars 2018",
+  "financement": "Ministère espagnol de l’Économie, Union européenne, Obra Social La Caixa",
+  "url": "https://www.ugr.es/~dolores/JimenezVall.pdf"
+ },
+ {
+  "sujet": "loyers",
+  "bloc": "mesure",
+  "titre": "Paris : des loyers 5,2 % plus bas",
+  "texte": "De juillet 2019 à juin 2024, les loyers parisiens sont inférieurs de 5 à 5,2 % à ce qu’ils auraient été sans plafond. L’étude ne voit pas d’effet durable sur l’offre à Paris.",
+  "limite": "Loyers des annonces, pas des baux signés ; étude commandée par la Ville de Paris.",
+  "auteur": "Breuillé, Grivault, Morin et Regnaud, pour l’Apur, juin 2025",
+  "financement": "Ville de Paris, données du groupe SeLoger",
+  "url": "https://www.apur.org/sites/default/files/2025-06/rapport-impact_encadrement_loyers_paris.pdf"
+ },
+ {
+  "sujet": "loyers",
+  "bloc": "ecart",
+  "titre": "Hors Paris : loyers plus bas, moins d’annonces",
+  "texte": "Hors Paris, les loyers baissent de 2 à 4 %. Hors Île-de-France, les nouvelles annonces reculent d’environ 8 %. L’écart avec l’étude parisienne porte sur l’offre.",
+  "limite": "Moins d’annonces peut aussi venir de locataires qui restent plus longtemps.",
+  "auteur": "Chapelle et Fack, rapport au Premier ministre, mai 2026",
+  "financement": "Commande de l’État",
+  "url": "https://www.clcv.org/storage/app/media/RAPPORT%20FACK%20CHAPELLE.pdf"
+ },
+ {
+  "sujet": "ecole-privee",
+  "bloc": "mesure",
+  "titre": "Financement surtout public, élèves plus favorisés",
+  "texte": "L’État apporte 55 % du financement des écoles privées sous contrat, et 68 % pour les collèges et lycées. En 2021, 55,4 % de leurs élèves du secondaire viennent de milieux favorisés, contre 32,3 % dans le public.",
+  "limite": "Moyennes nationales. N’évalue pas l’effet d’une baisse du financement.",
+  "auteur": "Cour des comptes, juin 2023",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/289657.pdf"
+ },
+ {
+  "sujet": "ecole-privee",
+  "bloc": "mesure",
+  "titre": "Plus de mixité au collège, notes inchangées",
+  "texte": "Des collèges pilotes ont mélangé davantage les milieux sociaux à partir de 2015. Les départs vers le privé n’ont pas augmenté. Les résultats scolaires n’ont pas changé. Le bien-être des élèves s’est amélioré, dans tous les milieux.",
+  "limite": "Expérience sur des collèges publics, sans changer le financement du privé.",
+  "auteur": "Conseil scientifique de l’éducation nationale (Grenet, Huillery, Souidi), avril 2023",
+  "financement": "Public, dont ministère et Conseil européen de la recherche",
+  "url": "https://www.csen.education.gouv.fr/wp-content/uploads/2026/06/32dcd604-96aa-4af8-a63f-74dc4c104261-Note9CSENENG.pdf"
+ },
+ {
+  "sujet": "nucleaire",
+  "bloc": "projection",
+  "titre": "Avec ou sans nouveaux réacteurs : le coût comparé",
+  "texte": "Pour 2060, RTE estime qu’un système avec nouveaux réacteurs coûterait environ 10 milliards d’euros de moins par an qu’un système 100 % renouvelable à grands parcs. L’écart se réduit ou disparaît si les réacteurs sont chers à financer.",
+  "limite": "Projection de 2021, avant la hausse du devis des réacteurs. Mise à jour en préparation.",
+  "auteur": "RTE, Futurs énergétiques 2050, octobre 2021",
+  "financement": "Public (gestionnaire du réseau électrique)",
+  "url": "https://vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf"
+ },
+ {
+  "sujet": "nucleaire",
+  "bloc": "mesure",
+  "titre": "Nouveaux réacteurs : des coûts et délais dépassés",
+  "texte": "Le réacteur de Flamanville a démarré avec 12 ans de retard, pour un coût total de 23,7 milliards d’euros. Le coût de construction prévu pour six nouveaux réacteurs a augmenté de 30 % entre 2022 et 2023, hors inflation.",
+  "limite": "Flamanville est une tête de série. EDF a publié un nouveau devis depuis.",
+  "auteur": "Cour des comptes, janvier 2025",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/296839.pdf"
+ },
+ {
+  "sujet": "eolien",
+  "bloc": "projection",
+  "titre": "Neutralité carbone : le nucléaire seul ne suffirait pas",
+  "texte": "RTE a comparé plusieurs façons d’atteindre la neutralité carbone en 2050. Même avec des réacteurs prolongés et beaucoup de nouveaux, la production ne suffirait pas à couvrir la consommation prévue. Tous les scénarios développent les énergies renouvelables.",
+  "limite": "Projection de 2021. Dépend de la hausse prévue de la consommation d’électricité.",
+  "auteur": "RTE, Futurs énergétiques 2050, octobre 2021",
+  "financement": "Public (gestionnaire du réseau électrique)",
+  "url": "https://vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf"
+ },
+ {
+  "sujet": "eolien",
+  "bloc": "mesure",
+  "titre": "Le soutien public : 26,3 milliards en neuf ans",
+  "texte": "De 2016 à 2024, le soutien à l’électricité renouvelable et au biométhane a coûté 26,3 milliards d’euros à l’État, soit 2,9 milliards par an. Il a rapporté de l’argent en 2022 et 2023, quand les prix de l’énergie étaient hauts.",
+  "limite": "Inclut d’autres énergies que l’éolien et le solaire. France métropolitaine.",
+  "auteur": "Cour des comptes, mars 2026",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260318-synthese-Soutien-energies-renouvelables-a-travers-charges-service-public-energie_0.pdf"
+ },
+ {
+  "sujet": "otan",
+  "bloc": "projection",
+  "titre": "La contribution française à l’Otan pourrait quadrupler",
+  "texte": "La France a versé 203 millions d’euros à l’Otan en 2022. Ce montant pourrait atteindre environ 830 millions en 2030, hors inflation. En 2022, 932 militaires français étaient affectés à l’Otan.",
+  "limite": "Projection de 2023. Ne mesure pas l’effet de l’Otan sur la sécurité.",
+  "auteur": "Cour des comptes, octobre 2023",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.ccomptes.fr/fr/publications/la-participation-de-la-france-lotan-une-contribution-croissante"
+ },
+ {
+  "sujet": "otan",
+  "bloc": "mesure",
+  "titre": "Le retour dans le commandement : 61 millions en 2011",
+  "texte": "La France a réintégré le commandement militaire de l’Otan en 2009. Ce retour a coûté 61 millions d’euros de plus en 2011, moins que les 79 millions prévus. La participation totale a coûté 325,86 millions cette année-là.",
+  "limite": "Chiffres de 2011. La Cour n’évalue pas les effets politiques et militaires.",
+  "auteur": "Cour des comptes, septembre 2012",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/124000631.pdf"
+ },
+ {
+  "sujet": "budget-defense",
+  "bloc": "projection",
+  "titre": "Dépenser plus pour l’armée : quel effet sur l’activité ?",
+  "texte": "Pour 2026, l’OFCE suppose qu’un euro de plus pour la défense ajoute 0,80 euro d’activité, s’il est pris sur d’autres dépenses publiques. En général, les estimations vont de 0,3 à 2 euros. À long terme, l’effet n’est pas garanti.",
+  "limite": "Hypothèse de prévision d’avril 2025. Ne dit rien de l’effet sur la sécurité.",
+  "auteur": "OFCE (Sciences Po), avril 2025",
+  "financement": "Principalement public",
+  "url": "https://ofce.sciences-po.fr/prev/prev2503/france/synthese.html"
+ },
+ {
+  "sujet": "budget-defense",
+  "bloc": "projection",
+  "titre": "Qui paie la hausse durable du budget militaire ?",
+  "texte": "Des économistes simulent une hausse durable, selon l’impôt choisi pour la payer. Certains choix limitent la baisse totale de la consommation des ménages. D’autres limitent les écarts de consommation entre ménages. Il faut arbitrer entre les deux.",
+  "limite": "Modèle théorique. Le résumé consulté ne donne pas de chiffres.",
+  "auteur": "Banque de France (Boullot, Cahn, Challe, Matheron), avril 2026",
+  "financement": "Public (banque centrale)",
+  "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/implications-agregees-et-distributionnelles-dun-accroissement-des-depenses-militaires"
+ },
+ {
+  "sujet": "service",
+  "bloc": "mesure",
+  "titre": "Ancien service militaire : un gain de salaire pour certains",
+  "texte": "Des chercheurs ont utilisé la fin du service obligatoire pour mesurer son effet. Le service augmentait le salaire des jeunes sans diplôme et des bacheliers. Aucun effet net n’apparaît pour les autres niveaux d’études.",
+  "limite": "Ancien service militaire, hommes seulement. Seul le résumé a été consulté.",
+  "auteur": "Granier, Joseph et Joutard, Revue économique, 2011",
+  "financement": "Non précisé sur la page consultée",
+  "url": "https://ideas.repec.org/a/cai/recosp/reco_624_0651.html"
+ },
+ {
+  "sujet": "service",
+  "bloc": "projection",
+  "titre": "Service pour tous : 3,5 à 5 milliards par an",
+  "texte": "La Cour estime qu’étendre le service national universel à toute une classe d’âge coûterait 3,5 à 5 milliards d’euros par an, hors investissements. Avec des volontaires, les objectifs de mixité sociale et d’engagement n’ont pas été atteints.",
+  "limite": "Porte sur un séjour civil court, différent d’un service militaire long.",
+  "auteur": "Cour des comptes, septembre 2024",
+  "financement": "Public (Cour des comptes)",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/295374.pdf"
+ },
+ {
+  "sujet": "controle-frontieres",
+  "bloc": "mesure",
+  "titre": "Beaucoup de refus d’entrée, des entrées irrégulières en hausse",
+  "texte": "Entre 2018 et 2022, près de 240 000 refus d’entrée aux frontières intérieures. Malgré cela, les entrées irrégulières augmentent depuis 2015. La Cour juge l’efficacité de ces contrôles incertaine et leur coût élevé en agents.",
+  "limite": "On ne sait pas combien d’entrées auraient eu lieu sans contrôles. En 2023, la justice européenne a limité l’usage de ces refus d’entrée.",
+  "auteur": "Cour des comptes, janvier 2024",
+  "financement": "Juridiction financière publique",
+  "url": "https://www.vie-publique.fr/files/rapport/pdf/292560.pdf"
+ },
+ {
+  "sujet": "controle-frontieres",
+  "bloc": "projection",
+  "titre": "Des contrôles permanents freineraient le commerce",
+  "texte": "Des contrôles permanents dans tout l’espace Schengen pèseraient comme une taxe de 3 % sur les échanges, qui baisseraient de 10 % à 20 %. Pour la France : au moins un demi-point de PIB en moins à long terme, une dizaine de milliards d’euros.",
+  "limite": "Étude de 2016. Scénario de contrôles permanents et généralisés, plus lourd que les contrôles temporaires actuels. Ne chiffre pas les effets sur la sécurité ou l’immigration.",
+  "auteur": "France Stratégie (Aussilloux, Le Hir), février 2016",
+  "financement": "Public (organisme rattaché au Premier ministre)",
+  "url": "https://www.strategie-plan.gouv.fr/publications/consequences-economiques-dun-abandon-accords-de-schengen"
+ },
+ {
+  "sujet": "controle-frontieres",
+  "bloc": "choix",
+  "titre": "Sécurité et libre passage",
+  "texte": "Les contrôles donnent aux agents plus de pouvoirs pour vérifier et refuser l’entrée. Ils mobilisent des effectifs et, s’ils deviennent lourds et permanents, gênent les échanges."
+ },
+ {
+  "sujet": "temps-travail",
+  "bloc": "mesure",
+  "titre": "Près de 350 000 emplois créés",
+  "texte": "De 1998 à 2002, la réduction du temps de travail aurait créé près de 350 000 emplois, semble-t-il sans grand déséquilibre financier pour les entreprises.",
+  "limite": "L’effet mêle les 35 heures, la modération des salaires, les gains de productivité et les aides de l’État. La durée travaillée a moins baissé que prévu.",
+  "auteur": "Gubian, Jugnot, Lerais, Passeron, Économie et Statistique (Insee), juin 2005",
+  "financement": "Revue de l’Insee ; évaluations à l’initiative de la Dares (ministère du Travail)",
+  "url": "https://www.insee.fr/fr/statistiques/1376464"
+ },
+ {
+  "sujet": "temps-travail",
+  "bloc": "mesure",
+  "titre": "En Alsace-Moselle, pas d’écart d’emploi visible",
+  "texte": "Pour des raisons historiques, les 35 heures y ont été appliquées moins strictement. L’emploi n’y montre pas de différence significative avec le reste de la France, ce qui met en doute l’efficacité de la mesure.",
+  "limite": "Une seule région comparée. Seul le résumé a été lu, pas l’article.",
+  "auteur": "Chemin et Wasmer, Journal of Labor Economics, 2009",
+  "financement": "Non précisé sur la page lue",
+  "url": "https://ideas.repec.org/p/hal/journl/hal-03461753.html"
+ },
+ {
+  "sujet": "temps-travail",
+  "bloc": "ecart",
+  "titre": "Les 35 heures ont-elles créé des emplois ?",
+  "texte": "Le bilan publié par l’Insee compte près de 350 000 emplois, avec les aides et la modération des salaires. La comparaison avec l’Alsace-Moselle ne trouve pas d’effet visible de la durée plus courte. Les deux méthodes ne mesurent pas la même chose."
+ },
+ {
+  "sujet": "dette",
+  "bloc": "mesure",
+  "titre": "Baisser les dépenses freine moins que taxer",
+  "texte": "Plans de 16 pays riches, 1978-2014. Pour 1 point de PIB d’effort, la perte d’activité est d’environ 0,25 point avec des baisses de dépenses, plus de 2 points avec des hausses d’impôts.",
+  "limite": "Moyennes estimées par un modèle statistique. Les baisses de dépenses étudiées portent surtout sur les dépenses courantes, pas sur l’investissement.",
+  "auteur": "Alesina, Favero, Giavazzi, Journal of Economic Perspectives, printemps 2019",
+  "financement": "Universitaires (Harvard, Bocconi) ; revue de l’American Economic Association",
+  "url": "https://didattica.unibocconi.it/mypage/upload/48917_20190504_114457_JEP.33.2.141.PDF"
+ },
+ {
+  "sujet": "dette",
+  "bloc": "mesure",
+  "titre": "En moyenne, ces plans réduisent peu la dette",
+  "texte": "Plans menés depuis 1978 : en moyenne, effet négligeable sur le ratio de dette, en partie parce qu’ils freinent la croissance. Bien datés et bien conçus, ils ont de fortes chances de le réduire durablement.",
+  "limite": "Moyenne sur des pays et des époques très différents. Chapitre lu en partie (résultats principaux).",
+  "auteur": "FMI, Perspectives de l’économie mondiale, chapitre 3, avril 2023",
+  "financement": "Organisation internationale financée par ses États membres",
+  "url": "https://www.imf.org/-/media/files/publications/weo/2023/april/english/ch3.pdf"
+ },
+ {
+  "sujet": "dette",
+  "bloc": "mesure",
+  "titre": "Pas de seuil de dette qui casse la croissance",
+  "texte": "Dans les pays avancés, les auteurs ne trouvent aucun seuil de dette au-delà duquel la croissance à moyen terme chute. Une dette élevée mais en baisse s’accompagne d’une croissance comparable à celle des pays peu endettés.",
+  "limite": "Corrélations, pas une preuve de cause. Document de travail : n’engage pas le FMI. Une dette élevée est liée à une activité plus instable.",
+  "auteur": "Pescatori, Sandri, Simon, document de travail du FMI, février 2014",
+  "financement": "Organisation internationale financée par ses États membres",
+  "url": "https://www.imf.org/external/pubs/ft/wp/2014/wp1434.pdf"
+ },
+ {
+  "sujet": "dette",
+  "bloc": "projection",
+  "titre": "Au moins 125 milliards d’effort pour stabiliser",
+  "texte": "Pour stabiliser la dette d’ici 2032, il faudrait réduire le déficit d’au moins 125 milliards d’euros. Sans changement de politique, elle dépasserait 130 % du PIB en 2030.",
+  "limite": "Scénario sensible aux taux d’intérêt et à la croissance. Reprend la trajectoire d’une mission de juillet 2026. N’engage que les auteurs.",
+  "auteur": "Auclert, Jaravel, Philippon, Ragot, Taugourdeau, Conseil d’analyse économique, Focus n° 147, octobre 2026",
+  "financement": "Organisme public placé auprès du Premier ministre",
+  "url": "https://cae-eco.fr/static/pdf/Focus_147_Synthese_Fipu_261008.pdf"
+ },
+ {
+  "sujet": "dette",
+  "bloc": "ecart",
+  "titre": "Ces plans coûtent-ils cher à la croissance ?",
+  "texte": "Alesina et ses collègues trouvent un coût faible quand on baisse les dépenses. Blanchard et Leigh montrent qu’au début de la crise de 2008, les prévisionnistes avaient sous-estimé ce coût. Les périodes et les méthodes diffèrent.",
+  "limite": "Blanchard et Leigh : résumé et passages clés lus. Leur résultat cité ici ne sépare pas impôts et dépenses.",
+  "auteur": "Blanchard et Leigh, document de travail du FMI, janvier 2013",
+  "financement": "Organisation internationale financée par ses États membres",
+  "url": "https://www.imf.org/external/pubs/ft/wp/2013/wp1301.pdf"
+ },
+ {
+  "sujet": "dette",
+  "bloc": "ecart",
+  "titre": "Annuler la dette détenue par la banque centrale",
+  "texte": "Le gouvernement, en 2021, s’y oppose : traités, indépendance de la banque centrale, risque d’inflation. L’Institut Rousseau juge en 2026 que ces objections ne tiennent pas, même avec des fonds propres négatifs pour la banque.",
+  "limite": "Aucun précédent à mesurer : ce sont des arguments. L’auteur de la note de 2026 défend cette annulation depuis 2020.",
+  "auteur": "Réponse du ministre de l’Économie à la question écrite n° 32760, 30 mars 2021 ; N. Dufrêne, Institut Rousseau, août 2026",
+  "financement": "Gouvernement ; Institut Rousseau (cercle de réflexion)",
+  "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE32760"
+ },
+ {
+  "sujet": "signes-religieux",
+  "bloc": "mesure",
+  "titre": "Loi de 2004 : des études de filles musulmanes freinées",
+  "texte": "La loi de 2004 a réduit le niveau d’études secondaires atteint par les filles musulmanes, avec des effets durables sur l’emploi et la famille. Les auteures l’expliquent notamment par un sentiment accru de discrimination.",
+  "limite": "La religion est approchée indirectement, et d’autres travaux contestent cet effet de la loi de 2004.",
+  "auteur": "A. Abdelgadir et V. Fouka (Stanford), American Political Science Review, août 2020",
+  "financement": "Université ; financement non précisé dans la page lue",
+  "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/political-secularism-and-muslim-integration-in-the-west-assessing-the-effects-of-the-french-headscarf-ban/2934B2DD5336FF53B8881F3F0C506B41"
+ },
+ {
+  "sujet": "signes-religieux",
+  "bloc": "ecart",
+  "titre": "La circulaire de 1994 a-t-elle aidé ou nui aux élèves ?",
+  "texte": "Selon Maurin et Navarrete, l’interdiction demandée en 1994 a amélioré les résultats scolaires des élèves musulmanes. Selon Montpetit, elle les a au contraire nettement dégradés. Tous deux ne trouvent pas d’effet propre clair de la loi de 2004.",
+  "limite": "Deux documents de travail, qui identifient différemment les élèves concernées.",
+  "auteur": "É. Maurin et N. Navarrete, IZA DP 12645, 2019 ; S. Montpetit, Warwick Economics Research Paper 1610, avril 2026",
+  "financement": "Réseau Norface et ANR pour le premier ; École d’économie de Toulouse et Institute for Replication pour le second",
+  "url": "https://docs.iza.org/dp12645.pdf"
+ },
+ {
+  "sujet": "signes-religieux",
+  "bloc": "mesure",
+  "titre": "1994 : moins de diplômes, plus d’attachement à la France",
+  "texte": "Une étude de 2026 trouve que l’interdiction de 1994 a fait baisser le niveau d’études et l’emploi des femmes musulmanes. Les générations touchées s’identifient davantage à la France, mais se disent aussi plus religieuses.",
+  "limite": "Document de travail ; il porte sur la circulaire de 1994 et ne trouve pas d’effet clair de la loi de 2004.",
+  "auteur": "S. Montpetit, Warwick Economics Research Paper 1610, avril 2026",
+  "financement": "École d’économie de Toulouse et Institute for Replication",
+  "url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1610-montpetit.pdf"
+ },
+ {
+  "sujet": "signes-religieux",
+  "bloc": "choix",
+  "titre": "Étendre l’interdiction met en balance des libertés",
+  "texte": "La laïcité garantit la liberté de conscience ; hors des cas prévus par la loi, le port de signes religieux est libre. Savoir jusqu’où restreindre cette liberté relève d’un choix de valeurs.",
+  "limite": "Présentation du droit par un rapport parlementaire, pas une évaluation.",
+  "auteur": "Assemblée nationale, rapport n° 2338, janvier 2026",
+  "financement": "Institution publique",
+  "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2338_rapport-fond.pdf"
+ },
+ {
+  "sujet": "fonctionnaires",
+  "bloc": "projection",
+  "titre": "La Cour des comptes chiffre des baisses d’effectifs",
+  "texte": "Elle juge atteignable de remplacer un départ sur deux dans certains ministères. Revenir vers le niveau de 2014 dans les collectivités (140 000 agents en moins) économiserait au maximum 3,9 milliards d’euros d’ici 2032.",
+  "limite": "Ce sont des scénarios qui supposent des gains de productivité ou une réorganisation, sans effet mesuré sur les services.",
+  "auteur": "Cour des comptes, note sur la masse salariale publique, septembre 2026",
+  "financement": "Juridiction financière publique",
+  "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260921-note-structurelle-Masse-salariale_2.pdf",
+  "fichier": "fonctionnaires-2.txt"
+ },
+ {
+  "sujet": "fonctionnaires",
+  "bloc": "mesure",
+  "titre": "Des emplois publics peuvent remplacer des emplois privés",
+  "texte": "Dans des pays de l’OCDE entre 1960 et 2000, créer 100 emplois publics aurait en moyenne supprimé environ 150 emplois privés. L’effet n’est net que si le public concurrence directement le privé et offre de meilleures conditions.",
+  "limite": "Moyenne de plusieurs pays sur des données anciennes, et seul le résumé a pu être lu.",
+  "auteur": "Algan, Cahuc et Zylberberg, Economic Policy, 2002",
+  "financement": "Recherche universitaire",
+  "url": "https://ideas.repec.org/a/oup/ecpoli/v17y2002i34p7-66..html",
+  "fichier": "fonctionnaires-6.txt"
+ },
+ {
+  "sujet": "fonctionnaires",
+  "bloc": "mesure",
+  "titre": "En Angleterre, effet total nul à court terme sur le privé",
+  "texte": "Entre 2003 et 2007, l’emploi public local n’a pas eu d’effet identifiable sur l’emploi privé total : des emplois apparus dans les services et la construction, d’autres perdus dans l’industrie. Sur 1999-2007, l’emploi privé total recule.",
+  "limite": "Étude sur des territoires anglais, qui ne mesure pas l’effet national.",
+  "auteur": "Faggio et Overman, document de travail 2012, publié au Journal of Urban Economics en 2014",
+  "financement": "Centre de recherche universitaire (LSE)",
+  "url": "https://openaccess.city.ac.uk/id/eprint/16534/1/Faggio_Overman_jue_rev3.pdf",
+  "fichier": "fonctionnaires-5.txt"
+ },
+ {
+  "sujet": "police",
+  "bloc": "ecart",
+  "titre": "Loi de 2017 et tirs sur véhicules : un lien débattu",
+  "texte": "Des chercheurs lient la loi de 2017 à la hausse des tirs et des morts après refus d’obtempérer. La mission parlementaire nuance ce résultat et ne tranche pas sur la causalité.",
+  "limite": "Le texte lu est le résumé de la mission, pas l’étude elle-même, et les données sont difficiles à interpréter.",
+  "auteur": "S. Roché, P. Le Derff et S. Varaine, Esprit, 2022 ; mission d’information de l’Assemblée nationale (Vicot, Rudigoz), mai 2024",
+  "financement": "Universitaires (CNRS, Lille, Grenoble) ; Parlement",
+  "url": "https://www.assemblee-nationale.fr/dyn/contenu/telechargement/832518/file/DP%20final_refus%20d%27obtemp%C3%A9rer.pdf"
+ },
+ {
+  "sujet": "police",
+  "bloc": "mesure",
+  "titre": "Tirs de la police sur véhicules ou personnes : en baisse",
+  "texte": "De 2017 à 2025, les tirs opérationnels de la police nationale visant des véhicules ou des personnes sont passés de 338 à 176. Chez les gendarmes, le Sénat ne relève pas de tendance à la hausse.",
+  "limite": "2017 fut une année record, et le nombre de tirs ne dit rien de leur légitimité.",
+  "auteur": "Sénat, commission des lois, rapport n° 167, novembre 2026, données IGPN et IGGN",
+  "financement": "Institution publique ; rapport favorable au texte",
+  "url": "https://www.senat.fr/rap/l26-167/l26-1671.pdf"
+ },
+ {
+  "sujet": "police",
+  "bloc": "mesure",
+  "titre": "Caméras-piétons : moins de plaintes, force incertaine",
+  "texte": "Une revue de 30 études, surtout américaines, trouve moins de plaintes contre les policiers équipés de caméras. Les preuves restent insuffisantes pour conclure qu’elles réduisent l’usage de la force.",
+  "limite": "Études surtout menées aux États-Unis, avec des résultats très variables et des risques de biais.",
+  "auteur": "C. Lum et al., Campbell Systematic Reviews, 2020",
+  "financement": "Fondation américaine Laura and John Arnold",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356344/"
+ },
+ {
+  "sujet": "police",
+  "bloc": "choix",
+  "titre": "Une demande en partie déjà dans la loi",
+  "texte": "Nicolas Dupont-Aignan et Éric Zemmour demandaient en novembre et décembre 2026 une présomption de légitime défense. La loi promulguée le 23 décembre présume légal l’usage des armes, ce qui s’en rapproche sans être identique.",
+  "limite": "Leurs textes ne disent pas s’ils veulent aller plus loin que la nouvelle loi.",
+  "auteur": "Conseil constitutionnel, décision n° 2026-916 DC, 17 décembre 2026",
+  "financement": "Institution publique",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm"
+ },
+ {
+  "sujet": "aides-etrangers",
+  "bloc": "mesure",
+  "titre": "Danemark : baisser les aides a réduit l’immigration",
+  "texte": "La baisse d’environ 50 % des aides aux immigrés non européens en 2002 a réduit le flux net d’environ 5 000 personnes par an. Sa suppression ultérieure a inversé l’effet.",
+  "limite": "Un seul pays et une baisse d’aide sociale très forte.",
+  "auteur": "O. Agersnap, A. Jensen, H. Kleven, American Economic Review: Insights, décembre 2020",
+  "financement": "Non précisé dans la page lue",
+  "url": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190510"
+ },
+ {
+  "sujet": "aides-etrangers",
+  "bloc": "mesure",
+  "titre": "Suisse : les aides déplacent peu les immigrés",
+  "texte": "Sur tous les bénéficiaires de l’aide sociale de 2005 à 2015, les chercheurs trouvent peu d’indices que les immigrés s’installent là où l’aide est plus élevée.",
+  "limite": "L’étude porte sur les déménagements à l’intérieur de la Suisse, pas sur l’immigration depuis l’étranger.",
+  "auteur": "J. Ferwerda, M. Marbach, D. Hangartner, American Journal of Political Science, 2023",
+  "financement": "Laboratoire universitaire Immigration Policy Lab",
+  "url": "https://immigrationlab.org/publication/do-immigrants-move-to-welfare-subnational-evidence-from-switzerland/"
+ },
+ {
+  "sujet": "aides-etrangers",
+  "bloc": "mesure",
+  "titre": "Réfugiés au Danemark : plus d’emploi, mais plus de pauvreté",
+  "texte": "La forte baisse des aides aux réfugiés en 2002 a augmenté l’emploi à court terme seulement. Elle a globalement accru la pauvreté et la petite délinquance de subsistance.",
+  "limite": "Concerne des réfugiés danois, et l’effet sur l’emploi varie selon le marché du travail local.",
+  "auteur": "C. Dustmann, R. Landersø, L. H. Andersen, IZA DP 16077, avril 2023",
+  "financement": "Fondation ROCKWOOL, Conseil européen de la recherche, DFG, Norface",
+  "url": "https://docs.iza.org/dp16077.pdf"
+ },
+ {
+  "sujet": "aides-etrangers",
+  "bloc": "projection",
+  "titre": "Délai d’un an : économies attendues surtout sur les APL",
+  "texte": "Le délai d’un an voté pour 2027 économiserait 1,8 million d’euros par an à la branche famille et environ 60 millions à l’État sur les APL. Au 25 décembre 2026, le Conseil constitutionnel en était saisi.",
+  "limite": "Chiffrage rapporté par Public Sénat, sans étude d’impact lue directement.",
+  "auteur": "Public Sénat, 17 novembre 2026 (débat au Sénat)",
+  "financement": "Chaîne parlementaire",
+  "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-secu-apres-des-debats-houleux-le-senat-adopte-le-delai-de-carence-dun-an-pour-lacces-"
+ },
+ {
+  "sujet": "universite",
+  "bloc": "mesure",
+  "titre": "La réussite en licence dépend fort du parcours au lycée",
+  "texte": "Parmi les bacheliers 2021 entrés en licence, 42,4 % sont diplômés en 3 ou 4 ans. C’est 70,8 % avec une mention très bien, contre 15,9 % pour les bacheliers technologiques.",
+  "limite": "Ces écarts ne disent pas ce que ferait une sélection à l’entrée.",
+  "auteur": "SIES, ministère de l’Enseignement supérieur, note flash 26.31, novembre 2026",
+  "financement": "Service statistique public",
+  "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/NF%20SIES%202026-31%20Parcours%20et%20r%C3%A9ussite%20en%20licence.pdf",
+  "fichier": "universite-9.txt"
+ },
+ {
+  "sujet": "universite",
+  "bloc": "mesure",
+  "titre": "Trier les candidats ne garantit pas plus de réussite",
+  "texte": "Pour la Cour des comptes, choisir les meilleurs candidats dans les licences très demandées augmente mécaniquement la réussite sur place, sans garantir que la réussite de l’ensemble des étudiants progresse.",
+  "limite": "Premier bilan après deux ans de la réforme de 2018, sans mesure chiffrée de cet effet.",
+  "auteur": "Cour des comptes, communication à l’Assemblée nationale, février 2020",
+  "financement": "Juridiction financière publique",
+  "url": "https://www.ccomptes.fr/system/files/2020-03/20200227-rapport-premier-bilan-loi-ORE-3.pdf",
+  "fichier": "universite-8.txt"
+ },
+ {
+  "sujet": "universite",
+  "bloc": "choix",
+  "titre": "Une commission du Sénat veut autoriser la sélection",
+  "texte": "Elle relie une partie de l’échec à l’absence de sélection et recommande de laisser chaque université fixer ses conditions d’accès. Cela change le droit d’accès aujourd’hui attaché au baccalauréat.",
+  "limite": "Position d’une commission parlementaire, qui ne mesure pas le sort des candidats refusés.",
+  "auteur": "Sénat, commission d’enquête (rapporteure Laurence Garnier), septembre 2026",
+  "financement": "Parlement",
+  "url": "https://www.senat.fr/rap/r25-943-1/r25-943-11.pdf",
+  "fichier": "universite-12.txt"
+ },
+ {
+  "sujet": "audiovisuel",
+  "bloc": "mesure",
+  "titre": "Les chaînes publiques informent souvent mieux",
+  "texte": "Une comparaison entre pays trouve que les informations des médias publics améliorent les connaissances sur les grands sujets d’actualité par rapport aux chaînes commerciales. Cet avantage varie selon les pays, notamment avec l’indépendance et la part de financement public.",
+  "limite": "Enquêtes comparées, pas une expérience, et seul le résumé a pu être lu.",
+  "auteur": "Soroka et coauteurs, British Journal of Political Science, 2013",
+  "financement": "Recherche universitaire",
+  "url": "https://research.gold.ac.uk/id/eprint/14200",
+  "fichier": "audiovisuel-7.txt"
+ },
+ {
+  "sujet": "audiovisuel",
+  "bloc": "mesure",
+  "titre": "Un changement de propriétaire peut réorienter l’antenne",
+  "texte": "En France, après une grande prise de contrôle privée, beaucoup de journalistes sont partis et ceux restés se sont largement adaptés à la nouvelle ligne éditoriale.",
+  "limite": "Porte sur le rachat de chaînes déjà privées, pas sur une privatisation du service public.",
+  "auteur": "Cagé, Hengel, Hervé et Urvoy, document de travail CESifo n° 11741, mars 2025",
+  "financement": "Recherche universitaire",
+  "url": "https://www.ifo.de/DocDL/cesifo1_wp11741.pdf",
+  "fichier": "audiovisuel-6.txt"
+ },
+ {
+  "sujet": "audiovisuel",
+  "bloc": "mesure",
+  "titre": "Médias d’État : des résultats nets surtout pour la presse",
+  "texte": "Dans 97 pays, la propriété publique des médias va de pair avec de moins bons résultats politiques et sociaux, surtout pour la presse écrite. Pour la télévision, les effets sont en général non significatifs.",
+  "limite": "Données anciennes qui mêlent médias d’État autoritaires et services publics indépendants, sans preuve de cause à effet.",
+  "auteur": "Djankov, McLiesh, Nenova et Shleifer, Banque mondiale, juin 2001",
+  "financement": "Banque mondiale",
+  "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/75ee147f-b499-5118-a668-f06046d07c54/content",
+  "fichier": "audiovisuel-3.txt"
+ },
+ {
+  "sujet": "audiovisuel",
+  "bloc": "mesure",
+  "titre": "France Télévisions : une situation financière critique",
+  "texte": "La Cour des comptes relève des déficits cumulés, une trésorerie érodée et des capitaux propres passés de 294 à 179 millions d’euros en huit ans. Elle juge des réformes de structure indispensables.",
+  "limite": "Porte sur la gestion de France Télévisions seule, pas sur l’utilité du service public ni sur sa vente.",
+  "auteur": "Cour des comptes, rapport sur France Télévisions, 2025, copie hébergée par l’agence ABP",
+  "financement": "Juridiction financière publique",
+  "url": "https://www.abp.bzh/pdfs/7/72300-20250923s202511261francetelevi.pdf",
+  "fichier": "audiovisuel-8.txt",
+  "passage2": "Une situation financière critique qui impose sans délai des réformes structurelles"
+ },
+ {
+  "sujet": "fin-de-vie",
+  "bloc": "mesure",
+  "titre": "Soins palliatifs : environ la moitié des besoins couverts",
+  "texte": "La Cour des comptes estimait en 2023 que seuls 48 % des besoins en soins palliatifs étaient pourvus. L’offre a progressé à l’hôpital, moins à domicile et en EHPAD.",
+  "limite": "Constat de 2023, fondé sur une estimation des besoins.",
+  "auteur": "Cour des comptes, rapport à l’Assemblée nationale, juillet 2023",
+  "financement": "Institution publique",
+  "url": "https://www.ccomptes.fr/fr/publications/les-soins-palliatifs"
+ },
+ {
+  "sujet": "fin-de-vie",
+  "bloc": "mesure",
+  "titre": "Oregon, Pays-Bas : pas de surrisque pour les plus fragiles",
+  "texte": "Une étude ne trouve pas de recours accru à l’aide à mourir chez les personnes âgées, pauvres, handicapées ou dépressives. Seule exception parmi les groupes étudiés : les personnes atteintes du sida.",
+  "limite": "Données antérieures à 2007, et conclusions contestées par d’autres auteurs.",
+  "auteur": "M. Battin et al., Journal of Medical Ethics, octobre 2007",
+  "financement": "Non précisé dans le passage lu",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2652799/"
+ },
+ {
+  "sujet": "fin-de-vie",
+  "bloc": "mesure",
+  "titre": "Canada : pas de concentration dans les quartiers pauvres",
+  "texte": "En 2024, 16 499 personnes ont reçu l’aide à mourir au Canada. Selon le ministère de la Santé, elles ne viennent pas de façon disproportionnée de quartiers défavorisés.",
+  "limite": "Analyse par quartier, qui ne décrit pas la situation personnelle des patients ; les règles canadiennes diffèrent de la loi française.",
+  "auteur": "Santé Canada, sixième rapport annuel sur l’aide médicale à mourir, 2025",
+  "financement": "Gouvernement fédéral canadien",
+  "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2024.html"
+ },
+ {
+  "sujet": "fin-de-vie",
+  "bloc": "choix",
+  "titre": "Liberté du patient et protection de la vie",
+  "texte": "Le Conseil constitutionnel juge que le législateur pouvait créer ce droit, assorti de garanties et fondé sur une volonté libre et éclairée. Le principe même de l’aide à mourir reste un choix de valeurs.",
+  "limite": "La décision juge la conformité à la Constitution, pas l’opportunité de la loi.",
+  "auteur": "Conseil constitutionnel, décision n° 2026-910 DC, 14 août 2026",
+  "financement": "Institution publique",
+  "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026910DC.htm"
+ },
+ {
+  "sujet": "fin-de-vie",
+  "bloc": "choix",
+  "titre": "Un référendum se heurterait à la Constitution",
+  "texte": "En juin 2026, le Conseil constitutionnel a jugé que les questions éthiques sur la fin de vie n’entrent pas dans les sujets de référendum prévus par l’article 11.",
+  "limite": "Il répondait à une demande de parlementaires, pas à un référendum lancé par un président.",
+  "auteur": "LCP, 17 juin 2026",
+  "financement": "Chaîne parlementaire",
+  "url": "https://lcp.fr/actualites/fin-de-vie-le-conseil-constitutionnel-rejette-la-demande-de-referendum-d-initiative"
+ },
+ {
+  "sujet": "israel",
+  "bloc": "mesure",
+  "titre": "Sanctions économiques : de 5 % à 34 % de réussite",
+  "texte": "Sur 115 cas entre 1914 et 1990, une étude de référence compte 34 % de réussites. En relisant les mêmes cas, un autre chercheur en trouve moins de 5 %.",
+  "limite": "Aucune étude trouvée sur Israël. Tout dépend de ce qu’on appelle une réussite.",
+  "auteur": "R. Pape, International Security, 1997, sur les données de Hufbauer, Schott et Elliott",
+  "financement": "Non précisé dans le texte lu",
+  "url": "https://www.almendron.com/tribuna/wp-content/uploads/2019/05/why-economic-sanctions-do-not-work.pdf"
+ },
+ {
+  "sujet": "aide-pays-pauvres",
+  "bloc": "mesure",
+  "titre": "Aide et croissance : un effet positif, mais petit",
+  "texte": "En réunissant 68 études, deux chercheurs trouvent que l’aide augmente un peu la croissance des pays qui la reçoivent.",
+  "limite": "Tous pays donateurs, pas la France seule. L’effet varie beaucoup d’un pays à l’autre.",
+  "auteur": "Mekasha et Tarp, ONU (UNU-WIDER), octobre 2012",
+  "financement": "Institut de recherche de l’ONU",
+  "url": "https://wider.unu.edu/publication/meta-analysis-literature-aid-and-growth"
+ },
+ {
+  "sujet": "aide-pays-pauvres",
+  "bloc": "ecart",
+  "titre": "Les mêmes études avaient d’abord donné l’inverse",
+  "texte": "En 2008, deux autres chercheurs avaient conclu que l’aide n’avait pas d’effet net sur la croissance. Le résultat dépend de la méthode de calcul.",
+  "limite": "Critique présentée par les auteurs de l’étude précédente.",
+  "auteur": "Doucouliagos et Paldam, 2008, résumé par l’ONU (UNU-WIDER)",
+  "financement": "Institut de recherche de l’ONU",
+  "url": "https://wider.unu.edu/publication/meta-analysis-literature-aid-and-growth"
+ },
+ {
+  "sujet": "aide-pays-pauvres",
+  "bloc": "mesure",
+  "titre": "France : des résultats mal connus sur la durée",
+  "texte": "Pour les projets confiés à des associations, l’Agence française de développement ne sait pas mesurer les effets à long terme, selon la Cour des comptes.",
+  "limite": "Ne porte que sur les projets des associations, pas sur toute l’aide.",
+  "auteur": "Cour des comptes, juin 2023",
+  "financement": "Public",
+  "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230622-S2023-0502-AFD-et-organisations-de-la-societe-civile.pdf"
+ },
+ {
+  "sujet": "aide-pays-pauvres",
+  "bloc": "mesure",
+  "titre": "Expulsions : les accords entre deux pays aident un peu",
+  "texte": "Un accord obligatoire signé directement entre deux pays augmente les retours de 5 % à 10 %. Ceux signés par l’Union européenne n’ont pas d’effet visible.",
+  "limite": "Mesure l’effet des accords, pas celui d’une coupure de l’aide.",
+  "auteur": "WODC, centre de recherche du ministère néerlandais de la Justice, octobre 2022",
+  "financement": "Public",
+  "url": "https://english.wodc.nl/latest/news/2022/10/25/readmission-agreements-contribute-little-to-migrant-return"
+ }
+]

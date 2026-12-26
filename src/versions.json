@@ -1,0 +1,558 @@
+[
+ {
+  "sujet": "chomage",
+  "option": "moins",
+  "choix": "Indemniser moins le chômage",
+  "suite": "Comment ?",
+  "versions": [
+   {
+    "texte": "15 mois au plus",
+    "candidats": [
+     "attal"
+    ]
+   },
+   {
+    "texte": "12 mois au plus avant 50 ans",
+    "candidats": [
+     "philippe"
+    ]
+   },
+   {
+    "texte": "Un montant qui baisse dès la première année",
+    "candidats": [
+     "branco"
+    ]
+   },
+   {
+    "texte": "6 mois après une rupture conventionnelle",
+    "candidats": [
+     "retailleau"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "pensions",
+  "option": "petites",
+  "choix": "Protéger de la hausse des prix toutes les pensions, sauf les plus élevées",
+  "suite": "Jusqu’à quel montant ?",
+  "repere": {
+   "texte": "Fin 2024, une retraite était en moyenne de 1 626 euros net par mois, avant impôt",
+   "source": "Drees, édition 2026",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/305111.pdf"
+  },
+  "versions": [
+   {
+    "texte": "Jusqu’à 1 650 euros net par mois",
+    "candidats": [
+     "mikolajczak"
+    ]
+   },
+   {
+    "texte": "Jusqu’à 2 200 euros par mois",
+    "candidats": [
+     "lisnard"
+    ]
+   },
+   {
+    "texte": "Jusqu’à 2 500 euros par mois",
+    "candidats": [
+     "polony"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "prisons",
+  "option": "oui",
+  "choix": "Construire plus de places de prison",
+  "suite": "Combien ?",
+  "versions": [
+   {
+    "texte": "30 000 places",
+    "candidats": [
+     "philippe"
+    ]
+   },
+   {
+    "texte": "40 000 places",
+    "candidats": [
+     "dupont-aignan"
+    ]
+   },
+   {
+    "texte": "100 000 places",
+    "candidats": [
+     "zemmour"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "mineurs",
+  "option": "plus",
+  "choix": "Juger plus sévèrement les mineurs de 16 et 17 ans",
+  "suite": "Dans quels cas ?",
+  "versions": [
+   {
+    "texte": "Comme un adulte dès 16 ans",
+    "candidats": [
+     "dupont-aignan",
+     "le-pen",
+     "lisnard"
+    ]
+   },
+   {
+    "texte": "Comme un adulte dès 15 ans",
+    "candidats": [
+     "retailleau"
+    ]
+   },
+   {
+    "texte": "Seulement pour le trafic de drogue",
+    "candidats": [
+     "philippe"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "medecins",
+  "option": "temps",
+  "choix": "Obliger des médecins à exercer là où ils manquent",
+  "suite": "Combien de temps ?",
+  "versions": [
+   {
+    "texte": "Au moins une semaine par an",
+    "candidats": [
+     "philippe"
+    ]
+   },
+   {
+    "texte": "Trois ans, pour les nouveaux médecins de certaines spécialités",
+    "candidats": [
+     "polony"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "succession",
+  "option": "baisser",
+  "choix": "Baisser ou supprimer l’impôt sur les héritages",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "Le supprimer",
+    "candidats": [
+     "lisnard",
+     "zemmour"
+    ]
+   },
+   {
+    "texte": "Relever les montants transmis sans impôt",
+    "candidats": [
+     "attal",
+     "dupont-aignan",
+     "philippe",
+     "retailleau"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "fortune",
+  "option": "plus",
+  "choix": "Taxer davantage les grandes fortunes",
+  "suite": "Comment ?",
+  "versions": [
+   {
+    "texte": "Rétablir l’ancien impôt sur la fortune (ISF)",
+    "candidats": [
+     "branco",
+     "melenchon",
+     "mikolajczak",
+     "roussel",
+     "villepin"
+    ]
+   },
+   {
+    "texte": "Seulement au-delà de 100 millions d’euros",
+    "candidats": [
+     "glucksmann"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "budget-defense",
+  "option": "plus",
+  "choix": "Augmenter le budget de l’armée",
+  "suite": "Jusqu’où ?",
+  "repere": {
+   "texte": "En 2026, environ 2,2 % de la richesse du pays (PIB)",
+   "source": "Ministère des Armées, chiffres clés 2026",
+   "url": "https://www.union-ihedn.org/wp-content/uploads/2026/09/20260902-chiffres-cles-de-la-defense-2026.pdf"
+  },
+  "versions": [
+   {
+    "texte": "À 2,3 % de la richesse du pays (PIB)",
+    "candidats": [
+     "dupont-aignan"
+    ]
+   },
+   {
+    "texte": "À 3,5 % de la richesse du pays (PIB)",
+    "candidats": [
+     "attal",
+     "retailleau",
+     "villepin"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "smic",
+  "option": "plus",
+  "choix": "Augmenter le Smic",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "1 600 euros net par mois",
+    "candidats": [
+     "dupont-aignan",
+     "glucksmann"
+    ]
+   },
+   {
+    "texte": "1 700 euros net par mois",
+    "candidats": [
+     "melenchon"
+    ]
+   },
+   {
+    "texte": "2 200 euros brut par mois",
+    "candidats": [
+     "roussel"
+    ]
+   },
+   {
+    "texte": "2 000 euros net par mois ou plus",
+    "candidats": [
+     "arthaud",
+     "kazib",
+     "labib"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "service",
+  "option": "oui",
+  "choix": "Rendre un service obligatoire pour les jeunes",
+  "suite": "Combien de temps ?",
+  "versions": [
+   {
+    "texte": "Un mois",
+    "candidats": [
+     "attal"
+    ]
+   },
+   {
+    "texte": "Trois mois",
+    "candidats": [
+     "dupont-aignan"
+    ]
+   },
+   {
+    "texte": "Neuf ou dix mois",
+    "candidats": [
+     "becht",
+     "glucksmann",
+     "melenchon"
+    ]
+   },
+   {
+    "texte": "Douze mois ou plus",
+    "candidats": [
+     "branco"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "pesticides",
+  "option": "plus",
+  "choix": "Être plus strict sur les pesticides",
+  "suite": "À quel rythme ?",
+  "repere": {
+   "texte": "En 2024, 42 928 tonnes de pesticides vendues, hors biocontrôle (soufre surtout)",
+   "source": "Ministère de la Transition écologique",
+   "url": "https://www.ecologie.gouv.fr/publication-des-donnees-provisoires-des-ventes-produits-phytopharmaceutiques"
+  },
+  "versions": [
+   {
+    "texte": "Interdire tout de suite les plus dangereux",
+    "candidats": [
+     "glucksmann",
+     "melenchon"
+    ]
+   },
+   {
+    "texte": "Moitié moins d’ici 2030",
+    "candidats": [
+     "villepin"
+    ]
+   },
+   {
+    "texte": "Plus aucun d’ici cinq ans",
+    "candidats": [
+     "batho"
+    ]
+   },
+   {
+    "texte": "Viser zéro d’ici dix ans, sous conditions",
+    "candidats": [
+     "becht"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "prix",
+  "option": "taxes",
+  "choix": "Baisser des taxes sur les achats",
+  "suite": "Jusqu’où ?",
+  "repere": {
+   "texte": "Aujourd’hui, la TVA sur l’électricité et le gaz est de 20 %, le taux normal",
+   "source": "Sénat, réponse du gouvernement, 2025",
+   "url": "https://www.senat.fr/questions/base/2025/qSEQ250605270.html"
+  },
+  "versions": [
+   {
+    "texte": "Seulement sur les carburants",
+    "candidats": [
+     "becht",
+     "lalanne",
+     "philippot",
+     "polony",
+     "zemmour",
+     "villepin"
+    ]
+   },
+   {
+    "texte": "Sur toutes les énergies",
+    "candidats": [
+     "le-pen"
+    ]
+   },
+   {
+    "texte": "Sur 50 produits de première nécessité",
+    "candidats": [
+     "dupont-aignan"
+    ]
+   },
+   {
+    "texte": "Supprimer entièrement la TVA",
+    "candidats": [
+     "labib"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "ukraine",
+  "option": "arreter",
+  "choix": "Réduire ou arrêter l’aide à l’Ukraine",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "Arrêter toute aide",
+    "candidats": [
+     "dupont-aignan"
+    ]
+   },
+   {
+    "texte": "Arrêter l’argent, continuer le matériel",
+    "candidats": [
+     "le-pen"
+    ]
+   },
+   {
+    "texte": "Arrêter les livraisons d’armes",
+    "candidats": [
+     "branco"
+    ]
+   },
+   {
+    "texte": "Arrêter les versements d’argent",
+    "candidats": [
+     "asselineau",
+     "lalanne",
+     "philippot"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "nucleaire",
+  "option": "oui",
+  "choix": "Construire de nouveaux réacteurs nucléaires",
+  "suite": "Combien ?",
+  "versions": [
+   {
+    "texte": "6 réacteurs, puis décider de la suite",
+    "candidats": [
+     "retailleau",
+     "villepin"
+    ]
+   },
+   {
+    "texte": "14 réacteurs",
+    "candidats": [
+     "attal",
+     "branco",
+     "philippe"
+    ]
+   },
+   {
+    "texte": "20 réacteurs et 12 petits",
+    "candidats": [
+     "roussel"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "retraites",
+  "option": "avant",
+  "choix": "Partir plus tôt à la retraite",
+  "suite": "Comment ?",
+  "versions": [
+   {
+    "texte": "Annuler la réforme de 2023",
+    "candidats": [
+     "glucksmann",
+     "le-pen"
+    ]
+   },
+   {
+    "texte": "Revenir à 60 ans",
+    "candidats": [
+     "kazib",
+     "melenchon",
+     "roussel"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "immigration-nombre",
+  "option": "moins",
+  "choix": "Autoriser moins d’étrangers à s’installer en France",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "Un nombre limité, voté par le Parlement",
+    "candidats": [
+     "attal",
+     "becht"
+    ]
+   },
+   {
+    "texte": "Deux fois moins",
+    "candidats": [
+     "philippe"
+    ]
+   },
+   {
+    "texte": "Huit fois moins",
+    "candidats": [
+     "lisnard"
+    ]
+   },
+   {
+    "texte": "Une pause de deux ou trois ans",
+    "candidats": [
+     "polony"
+    ]
+   },
+   {
+    "texte": "Un arrêt complet",
+    "candidats": [
+     "zemmour"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "logements-sociaux",
+  "option": "moins",
+  "choix": "En imposer moins aux villes",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "La supprimer partout",
+    "candidats": [
+     "le-pen",
+     "lisnard",
+     "zemmour"
+    ]
+   },
+   {
+    "texte": "La garder seulement là où les logements manquent",
+    "candidats": [
+     "retailleau"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "dette",
+  "option": "annuler",
+  "choix": "Annuler au moins une partie de la dette publique",
+  "suite": "Jusqu’où ?",
+  "versions": [
+   {
+    "texte": "Toute la dette",
+    "candidats": [
+     "labib"
+    ]
+   },
+   {
+    "texte": "Seulement la part jugée illégitime",
+    "candidats": [
+     "lalanne"
+    ]
+   }
+  ]
+ },
+ {
+  "sujet": "fonctionnaires",
+  "option": "moins",
+  "choix": "Moins de fonctionnaires",
+  "suite": "Combien de postes en moins ?",
+  "versions": [
+   {
+    "texte": "100 000 à 250 000",
+    "candidats": [
+     "attal",
+     "philippe"
+    ]
+   },
+   {
+    "texte": "Environ 400 000",
+    "candidats": [
+     "lisnard",
+     "retailleau"
+    ]
+   },
+   {
+    "texte": "800 000",
+    "candidats": [
+     "zemmour"
+    ]
+   }
+  ]
+ }
+]

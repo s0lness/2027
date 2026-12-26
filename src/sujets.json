@@ -1,0 +1,1700 @@
+[
+ {
+  "id": "medecins",
+  "theme": "sante",
+  "titre": "Installation des médecins",
+  "question": "Faut-il obliger des médecins à exercer là où ils manquent ?",
+  "repere": {
+   "texte": "Aujourd’hui, un médecin libéral choisit librement où s’installer",
+   "source": "Sénat, rapport n° 668 (2025-2026)",
+   "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+  },
+  "options": [
+   {
+    "id": "regle",
+    "texte": "Oui, en limitant leur installation ailleurs"
+   },
+   {
+    "id": "temps",
+    "texte": "Oui, une partie de leur temps ou en début de carrière"
+   },
+   {
+    "id": "aides",
+    "texte": "Non, seulement les y inciter"
+   }
+  ],
+  "proches": [
+   [
+    "regle",
+    "temps"
+   ],
+   [
+    "temps",
+    "aides"
+   ]
+  ]
+ },
+ {
+  "id": "remboursement",
+  "theme": "sante",
+  "titre": "Remboursement des soins",
+  "question": "Faut-il changer le remboursement des soins par la Sécu ?",
+  "repere": {
+   "texte": "Aujourd’hui, 70 % du tarif chez le médecin traitant, moins 2 euros par consultation",
+   "source": "Service-Public, 1er octobre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, rembourser plus"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Oui, rembourser moins"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "fin-de-vie",
+  "theme": "sante",
+  "titre": "Fin de vie",
+  "question": "Que faire de la loi qui crée une aide à mourir ?",
+  "repere": {
+   "texte": "Une loi d’août 2026 crée une aide à mourir sous conditions. Application annoncée pour janvier 2027",
+   "source": "Le Quotidien du Médecin, 3 novembre 2026",
+   "url": "https://www.lequotidiendumedecin.fr/sante-societe/aide-mourir-stephanie-rist-confirme-une-entree-en-vigueur-en-janvier-2027"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Garder ce droit"
+   },
+   {
+    "id": "referendum",
+    "texte": "Laisser les Français décider par référendum"
+   },
+   {
+    "id": "non",
+    "texte": "Supprimer ce droit"
+   }
+  ],
+  "proches": []
+ },
+ {
+  "id": "prix",
+  "theme": "travail",
+  "titre": "Hausse des prix",
+  "question": "Que faire contre la hausse des prix ?",
+  "repere": {
+   "texte": "Aujourd’hui, les prix montent de 2,8 % sur un an (novembre 2026)",
+   "source": "Insee, 11 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9189458"
+  },
+  "plusieurs": true,
+  "options": [
+   {
+    "id": "plafond",
+    "texte": "Limiter certains prix par la loi"
+   },
+   {
+    "id": "taxes",
+    "texte": "Baisser des taxes sur les achats"
+   },
+   {
+    "id": "aides",
+    "texte": "Aider directement une partie des ménages"
+   },
+   {
+    "id": "rien",
+    "texte": "Laisser les prix évoluer",
+    "seule": true
+   }
+  ],
+  "proches": [
+   [
+    "plafond",
+    "taxes"
+   ],
+   [
+    "plafond",
+    "aides"
+   ],
+   [
+    "taxes",
+    "aides"
+   ]
+  ]
+ },
+ {
+  "id": "smic",
+  "theme": "travail",
+  "titre": "Smic",
+  "question": "Faut-il augmenter le Smic ?",
+  "repere": {
+   "texte": "Aujourd’hui, 1 502 euros net par mois à temps plein",
+   "source": "Service-Public, 1er décembre 2026",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F2300"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, au-delà de la hausse prévue par la loi"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder la règle actuelle"
+   },
+   {
+    "id": "libre",
+    "texte": "Non, le laisser varier selon le métier ou la région"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ]
+  ]
+ },
+ {
+  "id": "chomage",
+  "theme": "travail",
+  "titre": "Indemnisation du chômage",
+  "question": "Faut-il changer l’indemnisation du chômage ?",
+  "repere": {
+   "texte": "Aujourd’hui, avant 55 ans, 18 mois, ou 15 après une rupture conventionnelle",
+   "source": "Unédic et Service-Public, septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18945"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, indemniser plus ou plus longtemps"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Oui, indemniser moins ou moins longtemps"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "temps-travail",
+  "theme": "travail",
+  "titre": "Temps de travail",
+  "question": "Faut-il changer la durée légale du travail ?",
+  "repere": {
+   "texte": "Aujourd’hui, 35 heures par semaine ; au-delà, ce sont des heures supplémentaires",
+   "source": "Service-Public, 25 septembre 2025",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911"
+  },
+  "options": [
+   {
+    "id": "moins",
+    "texte": "Oui, la baisser"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, la garder"
+   },
+   {
+    "id": "plus",
+    "texte": "Oui, l’augmenter"
+   },
+   {
+    "id": "libre",
+    "texte": "Laisser chaque entreprise négocier sa durée"
+   }
+  ],
+  "proches": [
+   [
+    "moins",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "plus"
+   ],
+   [
+    "plus",
+    "libre"
+   ]
+  ]
+ },
+ {
+  "id": "retraites",
+  "theme": "retraites",
+  "titre": "Âge de la retraite",
+  "question": "Faut-il changer l’âge de départ à la retraite ?",
+  "repere": {
+   "texte": "Aujourd’hui, de 62 ans et 9 mois à 64 ans selon l’année de naissance",
+   "source": "Service-Public, 14 août 2026",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F14043"
+  },
+  "options": [
+   {
+    "id": "avant",
+    "texte": "Partir plus tôt"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder la règle actuelle"
+   },
+   {
+    "id": "apres",
+    "texte": "Partir plus tard"
+   },
+   {
+    "id": "libre",
+    "texte": "Ne plus fixer d’âge, seulement une durée ou des points"
+   }
+  ],
+  "proches": [
+   [
+    "avant",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "apres"
+   ]
+  ]
+ },
+ {
+  "id": "pensions",
+  "theme": "retraites",
+  "titre": "Hausse des pensions",
+  "question": "Les pensions de retraite doivent-elles suivre la hausse des prix ?",
+  "repere": {
+   "texte": "Aujourd’hui, les pensions de base suivent la hausse des prix chaque 1er janvier",
+   "source": "Service-Public, 7 janvier 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17919"
+  },
+  "options": [
+   {
+    "id": "toutes",
+    "texte": "Oui, toutes suivent les prix"
+   },
+   {
+    "id": "petites",
+    "texte": "Oui, sauf les plus élevées"
+   },
+   {
+    "id": "non",
+    "texte": "Non, pas automatiquement"
+   }
+  ],
+  "proches": [
+   [
+    "toutes",
+    "petites"
+   ],
+   [
+    "petites",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "capitalisation",
+  "theme": "retraites",
+  "titre": "Retraite par capitalisation",
+  "question": "Faut-il ajouter une part d’épargne placée (capitalisation) aux retraites ?",
+  "repere": {
+   "texte": "Aujourd’hui, chacun peut ouvrir un plan d’épargne retraite, en plus de sa retraite",
+   "source": "Service-Public, 12 octobre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+  },
+  "options": [
+   {
+    "id": "tous",
+    "texte": "Oui, pour tout le monde"
+   },
+   {
+    "id": "choix",
+    "texte": "Non, la laisser au choix de chacun"
+   },
+   {
+    "id": "non",
+    "texte": "Non, financer les retraites par les seules cotisations"
+   }
+  ],
+  "proches": [
+   [
+    "tous",
+    "choix"
+   ],
+   [
+    "choix",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "succession",
+  "theme": "impots",
+  "titre": "Impôt sur l’héritage",
+  "question": "Que faire de l’impôt sur les héritages et donations ?",
+  "repere": {
+   "texte": "Aujourd’hui, un enfant ne paie rien sur les 100 000 premiers euros de chaque parent",
+   "source": "Service-Public, 19 août 2026",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F35794"
+  },
+  "options": [
+   {
+    "id": "baisser",
+    "texte": "Le baisser ou le supprimer"
+   },
+   {
+    "id": "actuel",
+    "texte": "Ne rien changer"
+   },
+   {
+    "id": "deux",
+    "texte": "Le baisser pour les petits, l’augmenter pour les gros"
+   },
+   {
+    "id": "augmenter",
+    "texte": "L’augmenter seulement pour les gros héritages"
+   }
+  ],
+  "proches": [
+   [
+    "baisser",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "augmenter"
+   ],
+   [
+    "deux",
+    "augmenter"
+   ],
+   [
+    "baisser",
+    "deux"
+   ]
+  ]
+ },
+ {
+  "id": "fortune",
+  "theme": "impots",
+  "titre": "Impôt sur la fortune",
+  "question": "Faut-il taxer davantage les grandes fortunes ?",
+  "repere": {
+   "texte": "Aujourd’hui, impôt sur l’immobilier au-delà de 1,3 million d’euros",
+   "source": "Service-Public, 6 mars 2026",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F563"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, les taxer davantage"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder l’impôt actuel"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, baisser ou supprimer cet impôt"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "aides-entreprises",
+  "theme": "impots",
+  "titre": "Aides aux entreprises",
+  "question": "Faut-il réduire les aides publiques aux entreprises ?",
+  "repere": {
+   "texte": "Aujourd’hui, de 108 à 211 milliards d’euros par an selon ce que l’on compte (2023)",
+   "source": "Sénat, commission d’enquête, juillet 2025",
+   "url": "https://www.senat.fr/rap/r24-808-1/r24-808-1-syn.pdf"
+  },
+  "options": [
+   {
+    "id": "reduire",
+    "texte": "Oui, les réduire"
+   },
+   {
+    "id": "conditions",
+    "texte": "Non, mais imposer des obligations en échange"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, les garder comme aujourd’hui"
+   }
+  ],
+  "proches": [
+   [
+    "reduire",
+    "conditions"
+   ],
+   [
+    "conditions",
+    "actuel"
+   ]
+  ]
+ },
+ {
+  "id": "dette",
+  "theme": "impots",
+  "titre": "Dette publique",
+  "question": "Que faire face à la dette publique ?",
+  "repere": {
+   "texte": "Aujourd’hui, 3 631 milliards d’euros, soit 119,6 % de la richesse produite en un an",
+   "source": "Insee, 18 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9203481"
+  },
+  "plusieurs": true,
+  "options": [
+   {
+    "id": "depenses",
+    "texte": "Baisser les dépenses publiques"
+   },
+   {
+    "id": "riches",
+    "texte": "Faire payer davantage les plus riches"
+   },
+   {
+    "id": "produire",
+    "texte": "Produire plus, pour que la croissance la réduise"
+   },
+   {
+    "id": "annuler",
+    "texte": "En annuler au moins une partie"
+   },
+   {
+    "id": "rien",
+    "texte": "Rien d’urgent, ce n’est pas un problème",
+    "seule": true
+   }
+  ],
+  "proches": [
+   [
+    "riches",
+    "annuler"
+   ],
+   [
+    "produire",
+    "depenses"
+   ],
+   [
+    "produire",
+    "riches"
+   ],
+   [
+    "annuler",
+    "rien"
+   ]
+  ]
+ },
+ {
+  "id": "fonctionnaires",
+  "theme": "impots",
+  "titre": "Nombre de fonctionnaires",
+  "question": "Faut-il changer le nombre de fonctionnaires ?",
+  "repere": {
+   "texte": "Fin 2024, 5,9 millions de personnes travaillaient dans la fonction publique, 32 800 de plus en un an",
+   "source": "Insee Première n° 2094 (Insee et DGAFP), 2026",
+   "url": "https://www.insee.fr/fr/statistiques/8732435"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, en avoir plus"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, le garder stable"
+   },
+   {
+    "id": "moins",
+    "texte": "Oui, en avoir moins"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "mineurs",
+  "theme": "securite",
+  "titre": "Justice des mineurs",
+  "question": "Faut-il juger plus sévèrement les mineurs de 16 et 17 ans ?",
+  "repere": {
+   "texte": "Aujourd’hui, peine réduite, sauf décision motivée du tribunal",
+   "source": "Service-Public, 31 octobre 2025",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F1837"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, plus sévèrement"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, moins sévèrement"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "prisons",
+  "theme": "securite",
+  "titre": "Places de prison",
+  "question": "Faut-il construire plus de places de prison ?",
+  "repere": {
+   "texte": "Aujourd’hui, 91 511 détenus pour 63 434 places (au 1er novembre 2026)",
+   "source": "Ministère de la Justice, novembre 2026",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Oui, en construire plus"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder le nombre actuel"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, emprisonner moins de personnes"
+   }
+  ],
+  "proches": [
+   [
+    "oui",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "police",
+  "theme": "securite",
+  "titre": "Règles de la police",
+  "question": "Quelles règles pour l’action de la police ?",
+  "repere": {
+   "texte": "Depuis décembre 2026, policiers et gendarmes qui tirent sont présumés l’avoir fait légalement, sauf preuve contraire",
+   "source": "Conseil constitutionnel, décision n° 2026-916 DC du 17 décembre 2026 (loi promulguée le 23 décembre)",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Plus de protection ou de pouvoirs pour les policiers"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Plus de contrôle ou de limites à leur action"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "immigration-nombre",
+  "theme": "immigration",
+  "titre": "Immigration légale",
+  "question": "Faut-il changer le nombre d’étrangers autorisés à s’installer en France ?",
+  "repere": {
+   "texte": "Aujourd’hui, environ 377 000 premiers titres de séjour pour des non-Européens en 2025",
+   "source": "Sénat, rapport sur le budget 2027, 2026",
+   "url": "https://www.senat.fr/rap/l26-156-316/l26-156-316_mono.html"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, en autoriser plus"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, autant qu’aujourd’hui"
+   },
+   {
+    "id": "moins",
+    "texte": "Oui, en autoriser moins"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "droit-sol",
+  "theme": "immigration",
+  "titre": "Droit du sol",
+  "question": "Un enfant né en France de parents étrangers doit-il pouvoir devenir français ?",
+  "repere": {
+   "texte": "Aujourd’hui, oui à 18 ans, s’il y a vécu 5 ans depuis ses 11 ans (autres règles à Mayotte)",
+   "source": "Service-Public, 19 août 2025",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34708/0_0"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, plus facilement qu’aujourd’hui"
+   },
+   {
+    "id": "actuel",
+    "texte": "Oui, avec les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Oui, avec plus de conditions"
+   },
+   {
+    "id": "non",
+    "texte": "Non, pas du fait de sa naissance en France"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ],
+   [
+    "moins",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "regularisation",
+  "theme": "immigration",
+  "titre": "Travailleurs sans papiers",
+  "question": "Faut-il régulariser plus facilement les travailleurs sans papiers ?",
+  "repere": {
+   "texte": "Aujourd’hui, au cas par cas, dans des situations exceptionnelles",
+   "source": "Service-Public",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F16053"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, les régulariser plus facilement"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, plus difficilement ou jamais"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "controle-frontieres",
+  "theme": "immigration",
+  "titre": "Contrôle des frontières",
+  "question": "Faut-il contrôler les frontières de la France avec ses voisins européens ?",
+  "repere": {
+   "texte": "Aujourd’hui, la France contrôle ses frontières avec ses voisins, jusqu’au 30 avril 2027",
+   "source": "Commission européenne, lu le 25 décembre 2026",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, en permanence"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder des contrôles temporaires"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, y mettre fin"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "ame",
+  "theme": "immigration",
+  "titre": "Soins des sans-papiers",
+  "question": "Que faire de l’aide médicale pour les étrangers sans papiers ?",
+  "repere": {
+   "texte": "Aujourd’hui, après 3 mois en France, avec moins de 10 421 euros de ressources par an",
+   "source": "Service-Public, 1er avril 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "L’élargir"
+   },
+   {
+    "id": "actuel",
+    "texte": "La garder telle quelle"
+   },
+   {
+    "id": "moins",
+    "texte": "La limiter aux soins urgents"
+   },
+   {
+    "id": "non",
+    "texte": "La supprimer"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ],
+   [
+    "moins",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "aides-etrangers",
+  "theme": "immigration",
+  "titre": "Aides sociales des étrangers",
+  "question": "Les étrangers en règle doivent-ils avoir les mêmes aides sociales que les Français ?",
+  "repere": {
+   "texte": "Aujourd’hui, allocations familiales sans délai de séjour, RSA en général après cinq ans de titre de séjour",
+   "source": "Service-Public, fiche RSA (vérifiée le 1er avril 2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19778"
+  },
+  "options": [
+   {
+    "id": "egales",
+    "texte": "Oui, aux mêmes conditions"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles"
+   },
+   {
+    "id": "delai",
+    "texte": "Seulement après plusieurs années en France"
+   },
+   {
+    "id": "non",
+    "texte": "Non, réserver certaines aides aux Français"
+   }
+  ],
+  "proches": [
+   [
+    "egales",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "delai"
+   ],
+   [
+    "delai",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "parcoursup",
+  "theme": "ecole",
+  "titre": "Parcoursup",
+  "question": "Faut-il supprimer Parcoursup, la plateforme d’entrée dans le supérieur ?",
+  "repere": {
+   "texte": "Aujourd’hui, 10 vœux au plus, vers des filières sélectives ou non, comme la licence",
+   "source": "Justice.fr (ministère de la Justice), 9 janvier 2026",
+   "url": "https://www.justice.fr/fiche/parcoursup"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Oui, la supprimer"
+   },
+   {
+    "id": "modifier",
+    "texte": "Non, mais la modifier"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, la garder telle quelle"
+   }
+  ],
+  "proches": [
+   [
+    "oui",
+    "modifier"
+   ],
+   [
+    "modifier",
+    "actuel"
+   ]
+  ]
+ },
+ {
+  "id": "ecole-privee",
+  "theme": "ecole",
+  "titre": "Argent public des écoles privées",
+  "question": "Faut-il changer l’argent public versé aux écoles privées ?",
+  "repere": {
+   "texte": "Aujourd’hui, l’État paie les enseignants des établissements privés sous contrat",
+   "source": "Cour des comptes, juin 2023",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/289657.pdf"
+  },
+  "options": [
+   {
+    "id": "moins",
+    "texte": "Le réduire ou l’arrêter"
+   },
+   {
+    "id": "mixite",
+    "texte": "Le réduire si elles accueillent peu d’élèves modestes"
+   },
+   {
+    "id": "actuel",
+    "texte": "Le garder comme aujourd’hui"
+   },
+   {
+    "id": "plus",
+    "texte": "L’augmenter"
+   }
+  ],
+  "proches": [
+   [
+    "moins",
+    "mixite"
+   ],
+   [
+    "mixite",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "plus"
+   ]
+  ]
+ },
+ {
+  "id": "universite",
+  "theme": "ecole",
+  "titre": "Sélection à l’université",
+  "question": "Faut-il sélectionner les étudiants à l’entrée de l’université ?",
+  "repere": {
+   "texte": "Aujourd’hui, le bac donne accès à la licence. Quand les places manquent, les candidats sont classés",
+   "source": "Sénat, rapport de commission d'enquête n° 943, septembre 2026",
+   "url": "https://www.senat.fr/rap/r25-943-1/r25-943-11.pdf"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Oui, sélectionner davantage"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles"
+   },
+   {
+    "id": "non",
+    "texte": "Non, une place pour chaque bachelier"
+   }
+  ],
+  "proches": [
+   [
+    "oui",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "nucleaire",
+  "theme": "energie",
+  "titre": "Nouveaux réacteurs",
+  "question": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+  "repere": {
+   "texte": "Aujourd’hui, 57 réacteurs en service, 6 nouveaux prévus et 8 autres à l’étude",
+   "source": "EDF, chiffres du nucléaire et communiqué du 10 décembre 2026",
+   "url": "https://www.edf.fr/groupe-edf/comprendre/production/nucleaire/nucleaire-en-chiffres"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Oui, en construire"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, mais garder ceux qui existent"
+   },
+   {
+    "id": "sortie",
+    "texte": "Non, et fermer peu à peu ceux qui existent"
+   }
+  ],
+  "proches": [
+   [
+    "oui",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "sortie"
+   ]
+  ]
+ },
+ {
+  "id": "prix-electricite",
+  "theme": "energie",
+  "titre": "Prix de l’électricité",
+  "question": "Que faire pour le prix de l’électricité ?",
+  "repere": {
+   "texte": "Aujourd’hui, le tarif réglementé suit en partie le marché, et des taxes s’y ajoutent",
+   "source": "CRE, tarif en vigueur depuis le 1er février 2026",
+   "url": "https://www.cre.fr/consommateurs/comprendre-les-tarifs-reglementes-de-vente-delectricite-trve.html"
+  },
+  "plusieurs": true,
+  "options": [
+   {
+    "id": "sortir",
+    "texte": "Quitter le marché européen de l’électricité"
+   },
+   {
+    "id": "cout",
+    "texte": "Le fixer d’après les coûts de production en France"
+   },
+   {
+    "id": "taxes",
+    "texte": "Baisser ou geler les taxes"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles",
+    "seule": true
+   }
+  ],
+  "proches": [
+   [
+    "sortir",
+    "cout"
+   ],
+   [
+    "taxes",
+    "actuel"
+   ],
+   [
+    "taxes",
+    "sortir"
+   ],
+   [
+    "taxes",
+    "cout"
+   ]
+  ]
+ },
+ {
+  "id": "eolien",
+  "theme": "energie",
+  "titre": "Éolien et solaire",
+  "question": "Faut-il développer l’éolien et le solaire ?",
+  "repere": {
+   "texte": "Aujourd’hui, l’éolien et le solaire font environ 15 % de l’électricité produite en France",
+   "source": "Service statistique du ministère de l’Énergie (SDES), année 2025",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/15-electricite.php"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, en développer davantage"
+   },
+   {
+    "id": "actuel",
+    "texte": "Continuer comme aujourd’hui"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, freiner ou arrêter"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "pesticides",
+  "theme": "ecologie",
+  "titre": "Pesticides",
+  "question": "Faut-il être plus strict sur les pesticides ?",
+  "repere": {
+   "texte": "Aujourd’hui, les insecticides néonicotinoïdes sont interdits, sauf dérogations depuis août 2026",
+   "source": "Conseil constitutionnel, décision 2026-914 DC, août 2026",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026914DC.htm"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, plus strict"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, moins strict"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "europe",
+  "theme": "monde",
+  "titre": "Union européenne",
+  "question": "La France doit-elle décider davantage avec l’Union européenne ?",
+  "repere": {
+   "texte": "Aujourd’hui, l’euro et le commerce se décident à l’UE, la santé et l’école surtout en France",
+   "source": "Parlement européen, fiche thématique 2026",
+   "url": "https://www.europarl.europa.eu/ftu/pdf/fr/FTU_1.2.2.pdf"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, plus de décisions communes"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder l’équilibre actuel"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, plus de décisions en France, sans quitter l’Union"
+   },
+   {
+    "id": "sortir",
+    "texte": "Non, quitter l’Union"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ],
+   [
+    "moins",
+    "sortir"
+   ]
+  ]
+ },
+ {
+  "id": "libre-echange",
+  "theme": "monde",
+  "titre": "Accords de libre-échange",
+  "question": "La France doit-elle accepter des accords de libre-échange, comme avec le Mercosur ?",
+  "repere": {
+   "texte": "L’accord avec le Mercosur s’applique provisoirement depuis le 1er mai 2026",
+   "source": "Douane française",
+   "url": "https://www.douane.gouv.fr/actualites/entree-en-vigueur-de-laccord-de-commerce-interimaire-entre-lunion-europeenne-et-le"
+  },
+  "options": [
+   {
+    "id": "aucun",
+    "texte": "Non, les refuser"
+   },
+   {
+    "id": "agricole",
+    "texte": "Oui, mais sans les produits agricoles"
+   },
+   {
+    "id": "normes",
+    "texte": "Oui, si les importations respectent nos normes"
+   },
+   {
+    "id": "signer",
+    "texte": "Oui, les accepter"
+   }
+  ],
+  "proches": [
+   [
+    "aucun",
+    "agricole"
+   ],
+   [
+    "agricole",
+    "normes"
+   ],
+   [
+    "normes",
+    "signer"
+   ]
+  ]
+ },
+ {
+  "id": "ukraine",
+  "theme": "monde",
+  "titre": "Aide à l’Ukraine",
+  "question": "Faut-il continuer d’aider l’Ukraine contre la Russie, avec de l’argent ou des armes ?",
+  "repere": {
+   "texte": "Aujourd’hui, l’Union européenne prête 90 milliards d’euros à l’Ukraine pour 2026-2027",
+   "source": "Vie-publique, 24 avril 2026",
+   "url": "https://www.vie-publique.fr/en-bref/302945-aide-ue-lukraine-un-pret-de-90-milliards-deuros-effectif"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, l’aider davantage"
+   },
+   {
+    "id": "actuel",
+    "texte": "Oui, l’aider comme aujourd’hui"
+   },
+   {
+    "id": "arreter",
+    "texte": "Non, réduire ou arrêter l’aide"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "arreter"
+   ]
+  ]
+ },
+ {
+  "id": "otan",
+  "theme": "monde",
+  "titre": "Otan",
+  "question": "La France doit-elle quitter l’Otan, son alliance militaire avec 31 autres pays ?",
+  "repere": {
+   "texte": "Aujourd’hui, la France est membre, et de retour dans le commandement depuis 2009",
+   "source": "Ministère des Affaires étrangères",
+   "url": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/promouvoir-une-europe-souveraine/l-europe-de-la-defense/l-alliance-atlantique-le-cadre-de-securite-ue-otan"
+  },
+  "options": [
+   {
+    "id": "sortir",
+    "texte": "Oui, la quitter"
+   },
+   {
+    "id": "commandement",
+    "texte": "Quitter seulement son commandement militaire"
+   },
+   {
+    "id": "rester",
+    "texte": "Non, y rester"
+   }
+  ],
+  "proches": [
+   [
+    "sortir",
+    "commandement"
+   ],
+   [
+    "commandement",
+    "rester"
+   ]
+  ]
+ },
+ {
+  "id": "budget-defense",
+  "theme": "monde",
+  "titre": "Budget de l’armée",
+  "question": "Faut-il augmenter le budget de l’armée ?",
+  "repere": {
+   "texte": "Aujourd’hui, 57,1 milliards d’euros en 2026, et 75,7 milliards prévus en 2030",
+   "source": "Assemblée nationale, loi de programmation militaire, texte définitif du 1er juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17BTA0325.html"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, l’augmenter"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, le garder au niveau actuel"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, le réduire"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "service",
+  "theme": "monde",
+  "titre": "Service national",
+  "question": "Faut-il un service obligatoire pour les jeunes, militaire ou civil ?",
+  "repere": {
+   "texte": "Aujourd’hui, le service national militaire est réservé aux volontaires",
+   "source": "Service-Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39529"
+  },
+  "options": [
+   {
+    "id": "oui",
+    "texte": "Oui, obligatoire"
+   },
+   {
+    "id": "volontaire",
+    "texte": "Seulement pour les volontaires"
+   },
+   {
+    "id": "non",
+    "texte": "Non, aucun"
+   }
+  ],
+  "proches": [
+   [
+    "oui",
+    "volontaire"
+   ],
+   [
+    "volontaire",
+    "non"
+   ]
+  ]
+ },
+ {
+  "id": "ric",
+  "theme": "institutions",
+  "titre": "Référendum d’initiative citoyenne",
+  "question": "Une pétition de citoyens doit-elle suffire à déclencher un référendum ?",
+  "repere": {
+   "texte": "Aujourd’hui, il faut un cinquième des parlementaires et un dixième des électeurs",
+   "source": "Conseil constitutionnel",
+   "url": "https://www.conseil-constitutionnel.fr/dossier-referendum-d-initiative-partagee-rip"
+  },
+  "options": [
+   {
+    "id": "tout",
+    "texte": "Oui, même pour changer la Constitution"
+   },
+   {
+    "id": "lois",
+    "texte": "Oui, mais seulement sur les lois"
+   },
+   {
+    "id": "non",
+    "texte": "Non, il faut aussi l’accord d’élus"
+   }
+  ],
+  "proches": [
+   [
+    "tout",
+    "lois"
+   ]
+  ]
+ },
+ {
+  "id": "mandat",
+  "theme": "institutions",
+  "titre": "Constitution",
+  "question": "Faut-il changer la Constitution, qui fixe les règles du pouvoir ?",
+  "repere": {
+   "texte": "Aujourd’hui, la Constitution date de 1958 et sa dernière révision remonte à mars 2024",
+   "source": "Conseil constitutionnel, texte en vigueur",
+   "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+  },
+  "options": [
+   {
+    "id": "nouvelle",
+    "texte": "Oui, en écrire une nouvelle"
+   },
+   {
+    "id": "modifier",
+    "texte": "Oui, modifier l’actuelle"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, ne rien changer"
+   }
+  ],
+  "proches": [
+   [
+    "nouvelle",
+    "modifier"
+   ],
+   [
+    "modifier",
+    "actuel"
+   ]
+  ]
+ },
+ {
+  "id": "signes-religieux",
+  "theme": "institutions",
+  "titre": "Voile et signes religieux",
+  "question": "Où faut-il interdire le voile et les autres signes religieux visibles ?",
+  "repere": {
+   "texte": "Interdits aux élèves des écoles publiques et aux agents publics, libres à l’université et dans la rue. Le visage doit rester découvert",
+   "source": "Assemblée nationale, rapport n° 2338 de la commission des lois, janvier 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2338_rapport-fond.pdf"
+  },
+  "options": [
+   {
+    "id": "rue",
+    "texte": "Les interdire partout en public, même dans la rue"
+   },
+   {
+    "id": "plus",
+    "texte": "Les interdire dans plus de lieux, comme l’université"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Les interdire dans moins de lieux qu’aujourd’hui"
+   }
+  ],
+  "proches": [
+   [
+    "rue",
+    "plus"
+   ],
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "audiovisuel",
+  "theme": "institutions",
+  "titre": "Audiovisuel public",
+  "question": "Que faire de la télévision et de la radio publiques ?",
+  "repere": {
+   "texte": "En 2026, l’État y consacre environ 3,86 milliards d’euros",
+   "source": "Sénat, commission de la culture, synthèse sur le PLF 2027, novembre 2026",
+   "url": "https://www.senat.fr/rap/a26-161-41/a26-161-41-syn.pdf"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Les renforcer ou garantir leur budget"
+   },
+   {
+    "id": "actuel",
+    "texte": "Les garder publiques, comme aujourd’hui"
+   },
+   {
+    "id": "moins",
+    "texte": "Les garder publiques, avec moins d’argent"
+   },
+   {
+    "id": "privatiser",
+    "texte": "Les vendre au privé, au moins en partie"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ],
+   [
+    "moins",
+    "privatiser"
+   ]
+  ]
+ },
+ {
+  "id": "logements-sociaux",
+  "theme": "logement",
+  "titre": "Logements sociaux",
+  "question": "Que faire pour les logements sociaux ?",
+  "plusieurs": true,
+  "repere": {
+   "texte": "Aujourd’hui, la loi impose 20 ou 25 % de logements sociaux à certaines villes",
+   "source": "ANIL",
+   "url": "https://www.anil.org/aj-logement-production-logement-social-obligation-commune/"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "En construire plus"
+   },
+   {
+    "id": "imposer",
+    "texte": "En imposer plus aux villes"
+   },
+   {
+    "id": "moins",
+    "texte": "En imposer moins aux villes"
+   },
+   {
+    "id": "actuel",
+    "texte": "Garder les règles actuelles",
+    "seule": true
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "imposer"
+   ]
+  ]
+ },
+ {
+  "id": "loyers",
+  "theme": "logement",
+  "titre": "Limitation des loyers",
+  "question": "Faut-il limiter davantage les loyers ?",
+  "repere": {
+   "texte": "Aujourd’hui, hausse en cours de bail limitée partout, et plafonds dans certaines villes",
+   "source": "Service-Public, 8 août 2025",
+   "url": "https://www.service-public.fr/particuliers/vosdroits/F1311"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, les limiter davantage"
+   },
+   {
+    "id": "actuel",
+    "texte": "Non, garder les règles actuelles"
+   },
+   {
+    "id": "moins",
+    "texte": "Non, assouplir ou supprimer les limites"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "moins"
+   ]
+  ]
+ },
+ {
+  "id": "israel",
+  "theme": "monde",
+  "titre": "Sanctions contre Israël",
+  "question": "Faut-il sanctionner davantage Israël ?",
+  "repere": {
+   "texte": "La France a décidé en septembre 2026 d’interdire les produits des colonies israéliennes. L’accord commercial entre l’Europe et Israël continue",
+   "source": "Ministère des Affaires étrangères, 9 septembre 2026",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-de-presse-du-porte-parole-du-9-septembre-2026"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "Oui, davantage de sanctions"
+   },
+   {
+    "id": "actuel",
+    "texte": "Pas plus de sanctions qu’aujourd’hui"
+   },
+   {
+    "id": "aucune",
+    "texte": "Non, aucune sanction"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "aucune"
+   ]
+  ]
+ },
+ {
+  "id": "aide-pays-pauvres",
+  "theme": "monde",
+  "titre": "Aide aux pays pauvres",
+  "question": "Que faire de l’aide de la France aux pays pauvres ?",
+  "repere": {
+   "texte": "En 2025, cette aide a atteint 12,8 milliards d’euros, 10 % de moins que l’année d’avant",
+   "source": "Sénat, rapport sur le budget 2027",
+   "url": "https://www.senat.fr/rap/a26-158-3/a26-158-31.pdf"
+  },
+  "options": [
+   {
+    "id": "plus",
+    "texte": "L’augmenter"
+   },
+   {
+    "id": "actuel",
+    "texte": "La garder comme aujourd’hui"
+   },
+   {
+    "id": "condition",
+    "texte": "La couper aux pays qui refusent de reprendre leurs expulsés"
+   },
+   {
+    "id": "moins",
+    "texte": "La réduire ou la supprimer pour tous"
+   }
+  ],
+  "proches": [
+   [
+    "plus",
+    "actuel"
+   ],
+   [
+    "actuel",
+    "condition"
+   ],
+   [
+    "condition",
+    "moins"
+   ]
+  ]
+ }
+]

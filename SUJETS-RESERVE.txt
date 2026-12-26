@@ -1,0 +1,53 @@
+medecins|sante|Où un médecin peut-il s'installer ? (liberté, aides, jours obligatoires en zone sous-dotée, interdiction en zone bien dotée)|médecin|installation|désert
+remboursement|sante|Part des soins payée par la Sécu et les mutuelles (100 % Sécu, système actuel, franchises)|100 ?%|mutuelle|franchise|reste à charge|Grande Sécu
+aide-mourir|sante|Aide à mourir (autoriser, encadrer autrement, abroger, référendum)|aide à mourir|euthanasie|fin de vie|suicide assisté
+hopital|sante|Lits et embauches à l'hôpital (nombre, ratio, rien de chiffré)|hôpita|lits|soignants
+smic|travail|Montant du Smic net ou brut|smic|salaire minimum
+duree-travail|travail|Durée légale du travail (32 h, 35 h, plus, négociée par branche ou entreprise)|35 ?h|32 ?h|39 ?h|temps de travail|durée légale|heures par semaine
+chomage|travail|Durée ou montant de l'assurance chômage|chômage
+indexation-salaires|travail|Salaires indexés sur les prix|index|échelle mobile
+prix|travail|Prix des produits de base (blocage, TVA réduite ou nulle, rien)|blocage|bloquer les prix|TVA|prix de première nécessité
+retraites|retraites|Âge légal de départ|retraite|âge légal|annuités|trimestres
+capitalisation|retraites|Part de capitalisation dans la retraite|capitalisation|fonds de pension
+pensions|retraites|Pensions indexées ou non sur les prix|pensions|indexation|désindex
+fortune|impots|Impôt sur la fortune (ISF rétabli, impôt plancher sur les très grandes fortunes, IFI gardé, suppression)|ISF|fortune|Zucman|IFI|patrimoine|milliardaire
+succession|impots|Droits de succession|succession|héritage|donation
+aides-entreprises|impots|Aides publiques aux entreprises (condition, baisse chiffrée, suppression)|aides aux entreprises|aides publiques|conditionn|exonération|allègements
+fonctionnaires|impots|Nombre de fonctionnaires (chiffre)|fonctionnaire|postes|agents publics|effectifs
+economies|impots|Montant des économies ou date de retour du déficit sous 3 % ou à zéro|milliards|déficit|3 ?%|équilibre
+allocations|impots|Plafond ou fusion des aides sociales|allocation|aide sociale unique|RSA|plafonn
+prisons|securite|Places de prison à construire (nombre)|prison|places
+peines-planchers|securite|Peines minimales automatiques|planch|peines minim|courtes peines|sursis
+mineurs|securite|Mineurs jugés comme des majeurs (excuse de minorité, âge)|excuse de minorité|majorité pénale|mineurs|16 ans
+cannabis|securite|Cannabis (légaliser, dépénaliser, interdit)|cannabis|stupéfiant|drogue|légalis|dépénalis
+police|securite|Usage des armes par la police (présomption de légitime défense, règle actuelle, abroger la loi de 2017)|légitime défense|armes|police|gendarme
+immigration-nombre|immigration|Combien d'immigration légale (arrêt, quotas ou plafond, baisse, règle actuelle, accueil élargi)|quota|plafond|immigration|titres de séjour|moratoire
+droit-sol|immigration|Droit du sol (supprimer, limiter, garder, élargir)|droit du sol|nationalité|naturalis
+regroupement|immigration|Regroupement familial|regroupement familial
+prestations|immigration|Aides sociales des étrangers en règle (durée d'attente, réservées aux Français, mêmes droits)|priorité nationale|préférence nationale|prestations|années de résidence|aides sociales
+regularisation|immigration|Régulariser les travailleurs sans papiers|régularis|sans-papiers|sans papiers
+ame|immigration|Soins des étrangers sans papiers, AME|AME|aide médicale
+uniforme|ecole|Uniforme à l'école|uniforme|tenue
+parcoursup|ecole|Accès à l'université, Parcoursup|parcoursup|sélection|université
+ecole-privee|ecole|Argent public pour les écoles privées sous contrat|privé|sous contrat|chèque éducation|bon scolaire
+salaire-profs|ecole|Salaire des enseignants (chiffre)|enseignant|professeur
+collège|ecole|Groupes de niveau, redoublement, examen d'entrée|groupes de niveau|redoublement|brevet|collège
+voile|ecole|Voile à l'université ou dans la rue|voile|signes religieux|laïcité|abaya
+nucleaire|energie|Nombre de nouveaux réacteurs|EPR|réacteur|nucléaire|SMR
+eolien|energie|Éoliennes et solaire (arrêt, moratoire, pause en mer ou sur terre, objectifs)|éolien|solaire|renouvelable|moratoire
+voitures|energie|Fin de vente des voitures thermiques neuves en 2035|2035|thermique|voiture|véhicule
+pesticides|energie|Pesticides (sortie datée, règle européenne, réautoriser)|pesticide|phytosanitaire|glyphosate|acétamipride
+prix-electricite|energie|Prix de l'électricité (sortir du marché européen, tarif au coût, TVA)|électricité|marché européen|tarif
+europe|monde|Place dans l'Union européenne (sortie, renégocier ou primauté du droit français, traités actuels, plus d'intégration)|Union européenne|traités|Frexit|primauté|fédéral
+otan|monde|Otan (sortie, sortie du commandement intégré, rester)|OTAN|commandement intégré|Alliance atlantique
+ukraine|monde|Aide militaire à l'Ukraine (arrêt, poursuite, hausse, troupes)|Ukraine|Russie
+budget-defense|monde|Budget de la défense (montant ou part du PIB)|défense|armée|PIB
+service|monde|Service national (obligatoire, volontaire, aucun)|service militaire|service national|conscription|service civique
+libre-echange|monde|Accord avec le Mercosur et accords de libre-échange|mercosur|libre-échange|CETA|protectionn
+proportionnelle|institutions|Élection des députés (majoritaire, proportionnelle partielle ou intégrale)|proportionnelle|mode de scrutin
+ric|institutions|Référendum d'initiative citoyenne (seuil de signatures)|référendum|RIC|initiative citoyenne|initiative populaire
+mandat|institutions|Mandat présidentiel ou nouvelle République (quinquennat, septennat, VIe République)|septennat|quinquennat|VIe République|6e République|constituante
+vote-etrangers|institutions|Droit de vote des étrangers, vote à 16 ans, vote blanc|droit de vote|vote blanc|16 ans|vote obligatoire
+loyers|logement|Loyers (encadrement partout, zones, suppression de l'encadrement, baisse)|loyer|encadrement
+logements-sociaux|logement|Logements sociaux à construire (nombre) et loi SRU|logements sociaux|HLM|SRU|logements par an
+animaux|environnement|Corrida, chasse, élevage intensif|corrida|chasse|élevage|animaux|bien-être animal

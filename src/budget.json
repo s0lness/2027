@@ -1,0 +1,309 @@
+[
+ {
+  "sujet": "retraites",
+  "choix": [
+   {
+    "option": "avant",
+    "texte": "Plus tôt",
+    "piece": "r23",
+    "quoi": "Revenir à 62 ans, coût en 2035 pour les seules caisses de retraite",
+    "source": "Cour des comptes, 2025"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "apres",
+    "texte": "Plus tard",
+    "piece": "age",
+    "quoi": "Passer à 65 ans, gain en 2035",
+    "source": "Cour des comptes, 2026"
+   },
+   {
+    "option": "libre",
+    "texte": "Sans âge fixe"
+   }
+  ]
+ },
+ {
+  "sujet": "budget-defense",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus",
+    "piece": "def",
+    "quoi": "La hausse du budget 2027 : 6,7, moins 0,25 à la fin",
+    "source": "Sénat, 2026"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins"
+   }
+  ]
+ },
+ {
+  "sujet": "fonctionnaires",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins",
+    "piece": "fonc",
+    "quoi": "Ne pas remplacer un départ sur deux dans les services de l’État",
+    "source": "Sénat, 2026"
+   }
+  ]
+ },
+ {
+  "sujet": "fortune",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus",
+    "piece": "isf",
+    "quoi": "Rétablir l’ancien impôt sur la fortune",
+    "source": "Députés LFI, 2025"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins",
+    "piece": "ifi",
+    "quoi": "Ce que cet impôt a rapporté en 2025",
+    "source": "ToutSurMesFinances, 2025"
+   }
+  ]
+ },
+ {
+  "sujet": "succession",
+  "choix": [
+   {
+    "option": "baisser",
+    "texte": "Moins",
+    "piece": "succ",
+    "quoi": "150 000 € sans impôt par enfant, 100 000 € pour d’autres héritiers",
+    "source": "Institut Montaigne, 2024"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "deux",
+    "texte": "Moins pour les petits, plus pour les gros"
+   },
+   {
+    "option": "augmenter",
+    "texte": "Plus pour les gros"
+   }
+  ]
+ },
+ {
+  "sujet": "prix",
+  "choix": [
+   {
+    "option": "taxes",
+    "texte": "Baisser des taxes",
+    "piece": "ener",
+    "quoi": "TVA à 5,5 % sur l’énergie et les carburants",
+    "source": "Gouvernement, 2024"
+   },
+   {
+    "option": "plafond",
+    "texte": "Limiter des prix"
+   },
+   {
+    "option": "aides",
+    "texte": "Aider des ménages"
+   },
+   {
+    "option": "rien",
+    "texte": "Laisser faire",
+    "effet": 0
+   }
+  ]
+ },
+ {
+  "sujet": "aides-entreprises",
+  "choix": [
+   {
+    "option": "reduire",
+    "texte": "Moins"
+   },
+   {
+    "option": "conditions",
+    "texte": "Sous conditions"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   }
+  ]
+ },
+ {
+  "sujet": "chomage",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins"
+   }
+  ]
+ },
+ {
+  "sujet": "audiovisuel",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus d’argent"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins d’argent"
+   },
+   {
+    "option": "privatiser",
+    "texte": "Vendre au privé",
+    "piece": "tele",
+    "quoi": "Ne plus rien verser : tout l’argent public de 2026",
+    "source": "Sénat, 2025"
+   }
+  ]
+ },
+ {
+  "sujet": "eolien",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Moins"
+   }
+  ]
+ },
+ {
+  "sujet": "aides-etrangers",
+  "choix": [
+   {
+    "option": "egales",
+    "texte": "Les mêmes que les Français"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "delai",
+    "texte": "Après un délai",
+    "nom": "Attendre 5 ans avant certaines aides pour les étrangers",
+    "nature": "dépenses",
+    "effet": -2.1,
+    "quoi": "Cinq ans d’attente, famille et logement",
+    "source": "Institut Montaigne, 2022, cité à l’Assemblée",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324C/AN/3568.pdf"
+   },
+   {
+    "option": "non",
+    "texte": "En réserver aux Français"
+   }
+  ]
+ },
+ {
+  "sujet": "ame",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "L’élargir"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "moins",
+    "texte": "Soins urgents",
+    "piece": "ame",
+    "quoi": "La limiter aux soins urgents, au moins 0,4",
+    "source": "Députés, 2025"
+   },
+   {
+    "option": "non",
+    "texte": "La supprimer",
+    "nom": "Supprimer l’aide médicale d’État",
+    "nature": "dépenses",
+    "effet": -1.2,
+    "quoi": "Tout ce qu’elle coûte",
+    "source": "Députés, 2025",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2247/CION_FIN/CF1816.pdf"
+   }
+  ]
+ },
+ {
+  "sujet": "aide-pays-pauvres",
+  "choix": [
+   {
+    "option": "plus",
+    "texte": "Plus"
+   },
+   {
+    "option": "actuel",
+    "texte": "Pareil",
+    "effet": 0
+   },
+   {
+    "option": "condition",
+    "texte": "Sous condition"
+   },
+   {
+    "option": "moins",
+    "texte": "Moins",
+    "piece": "dev",
+    "quoi": "Une baisse demandée au budget 2026",
+    "source": "Députés LR, 2025"
+   }
+  ]
+ }
+]

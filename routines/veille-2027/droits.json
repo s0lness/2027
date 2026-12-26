@@ -1,0 +1,13 @@
+{
+  "outils": ["Bash", "WebSearch"],
+  "permis": [
+    "WebSearch",
+    "Bash(bun veille/veille.ts nouveautes *)",
+    "Bash(bun veille/veille.ts positions *)",
+    "Bash(bun veille/veille.ts signatures)",
+    "Bash(bun veille/veille.ts lire *)", "Bash(bun veille/veille.ts bilan *)",
+    "Bash(bun veille/veille.ts proposer *)",
+    "Bash(bun veille/veille.ts signature *)",
+    "Bash(bun veille/veille.ts finir)"
+  ]
+}

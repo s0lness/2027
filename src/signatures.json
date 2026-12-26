@@ -1,0 +1,138 @@
+{
+ "lu": "26 décembre 2026",
+ "annonces": [
+  {
+   "candidat": "lisnard",
+   "nombre": 500,
+   "texte": "500 promesses",
+   "date": "2 septembre 2026",
+   "source": "Nice Premium, d’après l’AFP",
+   "url": "https://www.nicepremium.fr/actualites/presidentielle-2027-david-lisnard-annonce-avoir-500-promesses-de-parrainage/"
+  },
+  {
+   "candidat": "le-pen",
+   "nombre": 400,
+   "texte": "400 promesses",
+   "date": "21 novembre 2026",
+   "source": "6Medias, d’après BFMTV",
+   "url": "https://actu.orange.fr/politique/presidentielle-2027-marine-le-pen-n-a-pas-encore-reuni-les-500-promesses-de-parrainage-selon-edwige-diaz-l-express-via-6medias-CNT000002tWTWk.html"
+  },
+  {
+   "candidat": "polony",
+   "nombre": 324,
+   "texte": "324 promesses",
+   "date": "20 décembre 2026",
+   "source": "PolitiqueMatin, d’après LCI",
+   "url": "https://www.politiquematin.fr/natacha-polony-lci-324-promesses-parrainage-20-decembre-2026"
+  },
+  {
+   "candidat": "zemmour",
+   "nombre": 300,
+   "texte": "300 à 350 promesses",
+   "date": "26 novembre 2026",
+   "source": "Franceinfo",
+   "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html"
+  },
+  {
+   "candidat": "villepin",
+   "nombre": 300,
+   "texte": "Plus de 300 promesses",
+   "date": "fin octobre 2026",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages"
+  },
+  {
+   "candidat": "melenchon",
+   "nombre": 250,
+   "texte": "Un peu plus de la moitié",
+   "date": "novembre 2026",
+   "source": "LCP, d’après Le Parisien",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages"
+  },
+  {
+   "candidat": "becht",
+   "nombre": 200,
+   "texte": "200 à 250 promesses",
+   "date": "22 décembre 2026",
+   "source": "PolitiqueMatin, d’après Franceinfo",
+   "url": "https://www.politiquematin.fr/olivier-becht-franceinfo-200-250-parrainages-candidat-centre-22-decembre-2026"
+  },
+  {
+   "candidat": "riner",
+   "nombre": 100,
+   "texte": "Plus de 100 promesses",
+   "date": "25 novembre 2026",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages"
+  },
+  {
+   "candidat": "labib",
+   "nombre": 100,
+   "texte": "Une centaine de promesses",
+   "date": "9 octobre 2026",
+   "source": "Le Singulier, d’après l’AFP",
+   "url": "https://lesinguliersete.fr/selma-labib-conductrice-de-bus-part-en-campagne-pour-arracher-les-500-parrainages-du-npa-revolutionnaires/"
+  },
+  {
+   "candidat": "mlekuz",
+   "nombre": 3,
+   "texte": "3 promesses",
+   "date": "lu le 26 décembre 2026",
+   "source": "Site de Trajectoire",
+   "url": "https://trajectoire2027.fr/"
+  },
+  {
+   "candidat": "batho",
+   "texte": "Dit que la collecte avance « pas mal »",
+   "date": "24 décembre 2026",
+   "source": "Orange Actualités",
+   "url": "https://actu.orange.fr/politique/quot-seule-candidate-quot-ecologiste-batho-assure-que-ses-parrainages-quot-avancent-pas-mal-quot-CNT000002uiVew.html"
+  },
+  {
+   "candidat": "asselineau",
+   "texte": "Lance un appel urgent aux maires",
+   "date": "23 décembre 2026",
+   "source": "Site de l’UPR",
+   "url": "https://upr.fr/actualites/direct-n140-francois-asselineau-repond-a-vos-questions"
+  },
+  {
+   "candidat": "dupont-aignan",
+   "texte": "Dit ne pas encore avoir les 500",
+   "date": "21 décembre 2026",
+   "source": "Fdesouche, d’après Sud Radio",
+   "url": "https://www.fdesouche.com/2026/12/21/presidentielle-2027-nicolas-dupont-aignan-dit-ne-pas-avoir-encore-ses-500-parrainages-et-appelle-francois-asselineau-et-florian-philippot-a-le-rallier/"
+  },
+  {
+   "candidat": "platret",
+   "texte": "Dit avoir reçu de premières promesses",
+   "date": "9 octobre 2026",
+   "source": "ICI Bourgogne",
+   "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-bourgogne/libre-et-determine-le-maire-de-chalon-sur-saone-gilles-platret-se-declare-candidat-a-la-presidentielle-6724488"
+  },
+  {
+   "candidat": "kazib",
+   "texte": "Son parti annonce des dizaines de maires",
+   "date": "1er juin 2026",
+   "source": "Franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html"
+  },
+  {
+   "candidat": "egger",
+   "texte": "Son parti cite des maires déjà engagés",
+   "date": "lu le 26 décembre 2026",
+   "source": "Site de Solution démocratique",
+   "url": "https://solutiondemocratique.fr/"
+  }
+ ],
+ "validees2022": {
+  "arthaud": 576,
+  "asselineau": 293,
+  "dupont-aignan": 600,
+  "egger": 36,
+  "kazib": 160,
+  "le-pen": 622,
+  "melenchon": 906,
+  "roussel": 626,
+  "zemmour": 741
+ }
+}

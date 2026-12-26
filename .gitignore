@@ -1,0 +1,7 @@
+node_modules/
+dist/
+captures/
+fiches/
+maquette-pour-contre.html
+.secrets.env
+veille/etat/
