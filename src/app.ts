@@ -363,7 +363,7 @@ function second(arg: string): string {
     <a class="bouton plein" href="#/second/resultat">${reste ? (faites ? "Reprendre" : `Répondre à ${prononcer(reste, "question", "questions")}`) : "Voir mon résultat"}</a>${suite}</div>
     <div class="affiche"><h2>${finalistes.candidats.length} candidats, ${(finalistes.candidats.length * (finalistes.candidats.length - 1)) / 2} duels possibles</h2>
     <ul class="finalistes">${finalistes.candidats.map((id) => `<li>${teteDe(id)}<span>${dernier(id)}</span></li>`).join("")}</ul>
-    <p class="repere">${finalistes.regle} ${finalistes.ecartes.map((id) => `${nomDe(id)} aussi, mais on ne connaît son avis que sur ${prononcer(positionsConnues(id), "sujet", "sujets")} sur ${sujets.length} : impossible à comparer. `).join("")}Un sondage n’est pas une prévision : la liste peut changer.<small><a href="${finalistes.url}" target="_blank" rel="noreferrer">${finalistes.source}</a></small></p></div></section>`;
+    <p class="repere">${finalistes.regle} ${finalistes.ecartes.map((id) => `${nomDe(id)} aussi, mais on ne connaît son avis que sur ${prononcer(positionsConnues(id), "sujet", "sujets")} sur ${sujets.length} : impossible à comparer. `).join("")}Un sondage n’est pas une prévision : la liste peut changer.<small><a href="${finalistes.url}" target="_blank" rel="noreferrer">${finalistes.source}</a></small></p><a class="credit-photo" href="#/credits">Crédits photo</a></div></section>`;
 }
 
 function questionSecond(questions: string[], n: number) {
@@ -431,7 +431,7 @@ function polesSecond() {
 
 function preparerCarte(quoi: string): Carte {
   const deuxieme = quoi === "second";
-  const { connus, loins, proches, pres, bout, ensemble } = polesSecond();
+  const { loins, proches, pres, bout, ensemble } = polesSecond();
   const calcul = deuxieme ? undefined : calculer();
   const bilans = calcul ? calcul.retenus.slice(0, PARTAGES) : proches.length ? [loins[0], proches[0]] : [loins[0]];
   const reactions = calcul ? calcul.reactions : reactionsSecond();
@@ -442,7 +442,7 @@ function preparerCarte(quoi: string): Carte {
   const separent = deuxieme ? rangs.filter(separe) : [];
   const tete = (b: Bilan) => {
     const c = candidats.find((x) => x.id === b.id)!;
-    return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, bilan: bilanCourt(b), comptes: ORDRE.map(b.nombre) };
+    return { nom: nomDe(b.id), prenom: c.prenom, court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, bilan: bilanCourt(b), comptes: ORDRE.map(b.nombre) };
   };
   return {
     fond: deuxieme ? "#beacff" : "#ff9d85",
@@ -451,7 +451,6 @@ function preparerCarte(quoi: string): Carte {
     adresse: deuxieme ? "2027.sylve.org/second-tour" : "2027.sylve.org",
     tetes: bilans.map(tete),
     faces: deuxieme ? [{ titre: proches.length ? bout : ensemble, tetes: loins.map(tete) }, ...(proches.length ? [{ titre: `Le ${pres}`, tetes: proches.map(tete) }] : [])] : undefined,
-    ordre: deuxieme && connus.length > 1 ? connus.map(tete) : [],
     sousTitre: separent.length ? "Ce qui les sépare" : "Comment j’en arrive là",
     rangs: separent.length ? separent : connues,
   };
@@ -557,7 +556,7 @@ function resultatSecond() {
     ${duelsDe()}
     <h2 class="partie">Comment c’est calculé</h2>
     <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. L’écart compte moins quand il repose sur peu de sujets : « franchement » en demande au moins cinq. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
-    <a class="bouton" href="#/second/1">Revoir ces questions</a><a class="bouton" href="${reprise()}">${pret() && parcours(mien).complet ? "Mon résultat au quiz" : "Faire le quiz complet"}</a></section>`;
+    <a class="bouton" href="#/second/1">Revoir ces questions</a><a class="bouton" href="${reprise()}">${pret() && parcours(mien).complet ? "Mon résultat au quiz" : "Faire le quiz complet"}</a><a class="credit-photo" href="#/credits">Crédits photo</a></section>`;
 }
 
 function ouvrirDuel(a: string, b: string) {

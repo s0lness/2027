@@ -1,9 +1,9 @@
 export type Accord = "identique" | "proche" | "different" | "absent";
 export const ORDRE = ["different", "proche", "identique"] as const;
-export type Tete = { nom: string; court: string; initiales: string; image?: string; bilan: string; comptes: number[] };
+export type Tete = { nom: string; prenom: string; court: string; initiales: string; image?: string; bilan: string; comptes: number[] };
 export type Face = { titre: string; tetes: Tete[] };
 export type Rang = { sujet: string; reponse: string; accords: Accord[] };
-export type Carte = { fond: string; tour: string; titre: string; tetes: Tete[]; faces?: Face[]; ordre: Tete[]; sousTitre: string; rangs: Rang[]; adresse: string };
+export type Carte = { fond: string; tour: string; titre: string; tetes: Tete[]; faces?: Face[]; sousTitre: string; rangs: Rang[]; adresse: string };
 
 const LARGEUR = 1080;
 const MARGE = 64;
@@ -11,12 +11,8 @@ const BORD = 36;
 const COLONNE = 132;
 const TITRE = 78;
 const LIGNE = 184;
-const HAUT = 44;
-const PASTILLE = 100;
-const FACE = 504;
-const RANGEE = 252;
-const PETIT = 48;
-const NOM = 36;
+const HAUT = 186;
+const FACE = 742;
 const ENCRE = "#17181b";
 const DOUX = "#5c5f66";
 export const marques: Record<Accord, { mot: string; fond: string; trait: string; trace: string }> = {
@@ -35,8 +31,7 @@ const charger = (source: string) => new Promise<HTMLImageElement>((ok, ko) => {
 
 export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecReponses: boolean) {
   const c = toile.getContext("2d")!;
-  const tous = [...carte.tetes, ...carte.ordre];
-  const images = new Map(await Promise.all(tous.filter((t) => t.image).map(async (t) => [t.image!, await charger(t.image!)] as const)));
+  const images = new Map(await Promise.all([...carte.tetes, ...(carte.faces ?? []).flatMap((f) => f.tetes)].filter((t) => t.image).map(async (t) => [t.image!, await charger(t.image!)] as const)));
   const police = (taille: number, graisse = 400) => { c.font = `${graisse} ${taille}px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`; };
   const couper = (texte: string, largeur: number) => texte.split(" ").reduce<string[]>((lignes, mot) => {
     const essai = lignes.length ? `${lignes.at(-1)} ${mot}` : mot;
@@ -87,11 +82,13 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
     c.restore();
   };
 
-  const compter = (t: Tete, milieu: number, y: number, cote: number) => {
+  const compter = (t: Tete, milieu: number, y: number, cote: number, place: number): void => {
     police(cote * 0.86, 750);
     const larges = t.comptes.map((n) => cote * 1.2 + c.measureText(String(n)).width);
-    const ecart = cote * 0.5;
-    let x = milieu - (larges.reduce((n, l) => n + l, 0) + 2 * ecart) / 2;
+    const ecart = cote * 0.42;
+    const total = larges.reduce((n, l) => n + l, 0) + 2 * ecart;
+    if (total > place) return compter(t, milieu, y, cote * 0.96, place);
+    let x = milieu - total / 2;
     c.textAlign = "left";
     c.textBaseline = "middle";
     ORDRE.forEach((etat, i) => {
@@ -111,25 +108,28 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
   police(27);
   const reponses = carte.rangs.map((r) => couper(r.reponse, texte));
   const hauteurs = carte.rangs.map((_, i) => sujets[i].length * 38 + reponses[i].length * 35 + 30);
-  const haut = carte.faces ? HAUT : MARGE;
-  const hautTetes = carte.faces ? HAUT + PASTILLE + 26 : MARGE + 134 + titre.length * (TITRE + 6) + 34;
-  const rangee = carte.ordre.length ? RANGEE : 40;
-  const hautTableau = hautTetes + (carte.faces ? FACE + rangee : carte.tetes.length * LIGNE + 2 * BORD + 32);
+  const hautTetes = carte.faces ? HAUT : MARGE + 134 + titre.length * (TITRE + 6) + 34;
+  const hautTableau = hautTetes + (carte.faces ? FACE + 32 : carte.tetes.length * LIGNE + 2 * BORD + 32);
   const hauteurTableau = 150 + hauteurs.reduce((n, h) => n + h, 0) + 24;
   const bas = avecReponses ? hautTableau + hauteurTableau + 32 : hautTableau;
   toile.width = LARGEUR;
-  toile.height = bas + (avecReponses ? 64 : 0) + (carte.faces ? 150 : 190);
+  toile.height = bas + (avecReponses ? 64 : 0) + (carte.faces ? 120 : 190);
 
   c.fillStyle = carte.fond;
   c.fillRect(0, 0, toile.width, toile.height);
   c.textBaseline = "top";
-  police(62, 850);
-  bloc(MARGE, haut, c.measureText(carte.tour).width + 72, PASTILLE, ENCRE, 50);
-  c.textBaseline = "middle";
-  ecrire([carte.tour], MARGE + 36, haut + 53, 0, "#fff");
-  c.textBaseline = "top";
-  police(TITRE, 850);
-  if (!carte.faces) ecrire(titre, MARGE, MARGE + 134, TITRE + 6);
+  if (carte.faces) {
+    police(124, 850);
+    ecrire([carte.tour], MARGE - 4, 32, 0);
+  } else {
+    police(62, 850);
+    bloc(MARGE, MARGE, c.measureText(carte.tour).width + 72, 100, ENCRE, 50);
+    c.textBaseline = "middle";
+    ecrire([carte.tour], MARGE + 36, MARGE + 53, 0, "#fff");
+    c.textBaseline = "top";
+    police(TITRE, 850);
+    ecrire(titre, MARGE, MARGE + 134, TITRE + 6);
+  }
 
   if (carte.faces) {
     const large = (interieur - 24 * (carte.faces.length - 1)) / carte.faces.length;
@@ -138,34 +138,22 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
       const milieu = x + large / 2;
       bloc(x, hautTetes, large, FACE, i ? "#fff" : "#e3dbff");
       c.textAlign = "center";
-      police(42, 800);
-      ecrire([f.titre], milieu, hautTetes + 22, 48);
+      ajuster(f.titre, 50, 800, large - 40);
+      ecrire([f.titre], milieu, hautTetes + 26, 0);
       const deux = f.tetes.slice(0, 2);
-      const place = (k: number) => milieu + (k - (deux.length - 1) / 2) * Math.min(large / 2, 300);
-      deux.forEach((t, k) => visage(t, place(k), hautTetes + 212, deux.length > 1 ? 92 : 126));
-      const noms = f.tetes.length > 1 ? f.tetes.map((t) => t.court).join(", ") : f.tetes[0].nom;
-      ajuster(noms, 46, 800, large - 32);
-      ecrire([noms], milieu, hautTetes + 356, 54);
-      deux.forEach((t, k) => compter(t, place(k), hautTetes + 452, deux.length > 1 ? 32 : 54));
+      const paire = deux.length > 1;
+      const place = (k: number) => milieu + (k - (deux.length - 1) / 2) * Math.min(large / 2 - 6, 320);
+      deux.forEach((t, k) => visage(t, place(k), hautTetes + 294, paire ? 102 : 184));
+      let taille = 62;
+      let lignes: string[];
+      do {
+        police(taille--, 850);
+        lignes = paire ? couper(f.tetes.map((t) => t.court).join(", "), large - 40) : [f.tetes[0].prenom, f.tetes[0].court];
+      } while ((lignes.length * taille > 130 || lignes.some((l) => c.measureText(l).width > large - 36)) && taille > 18);
+      ecrire(lignes, milieu, hautTetes + 566 - (lignes.length * taille * 1.08) / 2, taille * 1.08);
+      deux.forEach((t, k) => compter(t, place(k), hautTetes + 678, paire ? 34 : 64, paire ? large / 2 - 14 : large - 36));
       c.textAlign = "left";
     });
-    const y = hautTetes + FACE + RANGEE / 2;
-    const pas = (interieur - 2 * PETIT) / Math.max(1, carte.ordre.length - 1);
-    c.fillStyle = ENCRE;
-    if (carte.ordre.length) c.fillRect(MARGE + PETIT, y - 2, interieur - 2 * PETIT, 4);
-    const poser = () => carte.ordre.map((t, i) => {
-      const x = MARGE + PETIT + i * pas;
-      const large = c.measureText(t.court).width;
-      return { t, x, i, large, debut: Math.min(Math.max(x - large / 2, MARGE - 24), LARGEUR - MARGE + 24 - large) };
-    });
-    let taille = NOM;
-    const serre = () => poser().some((p, i, l) => l[i + 2] && p.debut + p.large + 24 > l[i + 2].debut);
-    do police(taille--, 700); while (serre() && taille > 18);
-    for (const p of poser()) {
-      visage(p.t, p.x, y, PETIT);
-      police(taille + 1, 700);
-      ecrire([p.t.court], p.debut, p.i % 2 ? y - PETIT - 50 : y + PETIT + 12, 40);
-    }
   } else {
     bloc(MARGE, hautTetes, interieur, carte.tetes.length * LIGNE + 2 * BORD, "#fff");
     carte.tetes.forEach((t, i) => {
@@ -211,11 +199,12 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
       x += 52 + c.measureText(marques[a].mot).width + 34;
     }
   }
-  const pied = toile.height - (carte.faces ? 146 : 160);
+  const pied = toile.height - (carte.faces ? 112 : 160);
   ajuster(carte.adresse, 68, 850, interieur);
   ecrire([carte.adresse], MARGE, pied, 80);
+  if (carte.faces) return;
   police(23);
-  ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + (carte.faces ? 82 : 88), 30);
+  ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 88, 30);
 }
 
 const CASES = 10;
