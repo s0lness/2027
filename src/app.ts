@@ -384,7 +384,7 @@ let paireDuel: string[] = [];
 
 function duelsDe() {
   const bilans = calculerSecond();
-  const [x, y] = paireDuel.map((id) => bilans.find((b) => b.id === id)!);
+  const [x, y] = bilans.filter((b) => paireDuel.includes(b.id));
   const d = duelSecond(x, y);
   const [loin, pres] = d.moinsLoin === x.id ? [y, x] : [x, y];
   const reactions = reactionsSecond();
