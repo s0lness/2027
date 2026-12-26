@@ -69,17 +69,29 @@ ces avis, fois 0,5, s'ajoute au score du quiz. Elle change l'ordre, jamais la li
 
 ## Second tour
 
-Une page à part compare deux à deux les cinq premiers d'un sondage, cité sur la page, et montre lequel est le moins loin
-de vos réponses. Elle reprend les réponses du quiz et pose 10 questions au plus, choisies parce qu'elles séparent ces
-candidats.
+Une page à part montre le candidat le plus loin et le plus proche de vos réponses, puis compare deux à deux ceux de votre
+choix. Elle reprend les réponses du quiz et pose 10 questions au plus, choisies parce qu'elles séparent ces candidats.
+
+**Qui est comparé.** Tous ceux qui atteignent 3 % dans au moins une des cinq listes testées par la dernière grande enquête
+Ipsos (12 490 personnes, 26 novembre au 3 décembre 2026,
+[notice officielle](https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf#page=31)),
+et dont l'avis est connu sur au moins un tiers de nos sujets. Meilleur score de chacun dans `src/finalistes.json`. Neuf
+passent les deux conditions. Teddy Riner atteint 3 %, mais son avis n'est connu que sur 2 sujets sur 45 : il est cité, pas
+comparé. Marine Tondelier atteignait 3 % aussi ; elle s'est retirée en décembre.
 
 - Pour un duel, seuls comptent les sujets où l'avis des deux est connu et où l'un est plus proche de vous que l'autre. Il
   en faut trois, sinon « On n'en sait pas assez ».
 - Écart de moins d'un cinquième du total : « Presque à égalité ».
 - « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d'accords.
 
-**À savoir.** Sur 3 000 profils qui répondent au hasard, Marine Le Pen sort « le plus loin » dans 38 % des cas, contre
-20 % attendus si les cinq étaient à égalité. La cause n'a pas été isolée.
+**Vérifié avec des profils simulés** qui ne répondent qu'aux 10 questions :
+
+- Qui répond comme un candidat le trouve premier : 100 % pour les neuf, et de 94 à 100 % si 15 % des réponses sont
+  données au hasard.
+- 3 000 profils au hasard : chacun sort « le plus loin » dans 7 à 14 % des cas, pour 11 % attendus. À cinq candidats,
+  Marine Le Pen sortait à 38 %.
+- Limite : 31 % des duels restent sans réponse avec ces 10 questions, faute de trois sujets qui les séparent. Il en
+  resterait 13 % avec 15 questions. Le quiz du premier tour fait baisser ce nombre.
 
 ## Mesures phares
 

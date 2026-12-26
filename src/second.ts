@@ -1,8 +1,12 @@
-import { sujets } from "./donnees";
+import { candidats, sujets } from "./donnees";
 import { type Bilan, type Choix, comparer, compte, connu, couverture, type Etape, proximite, type Reactions, reponses, sujetDe, tranchee, trouver } from "./idees";
 import finalistesJson from "./finalistes.json";
 
-export const finalistes = finalistesJson;
+const scores: Record<string, number> = finalistesJson.scores;
+const atteignent = candidats.filter((c) => scores[c.id] >= finalistesJson.seuil).sort((a, b) => a.nom.localeCompare(b.nom, "fr")).map((c) => c.id);
+export const positionsConnues = (id: string) => sujets.filter((s) => compte(trouver(id, s.id))).length;
+const assezConnu = (id: string) => positionsConnues(id) >= sujets.length / 3;
+export const finalistes = { ...finalistesJson, candidats: atteignent.filter(assezConnu), ecartes: atteignent.filter((id) => !assezConnu(id)) };
 export const QUESTIONS_SECOND = 10;
 export const ECARTS_MINIMUM = 3;
 const ECARTS_VISES = 5;
@@ -56,5 +60,3 @@ export function duelSecond(x: Bilan, y: Bilan): Duel {
   const issue = ecarts.length < ECARTS_MINIMUM ? "inconnu" : Math.abs(avance) < EGALITE * total ? "egalite" : "moins-loin";
   return { a: x.id, b: y.id, issue, moinsLoin: avance > 0 ? x.id : y.id, loin: communes.length >= ECARTS_MINIMUM && moyenne(0) <= LOIN && moyenne(1) <= LOIN, ecarts, communs: communes.length };
 }
-
-export const duelsSecond = (bilans: Bilan[]) => bilans.flatMap((x, i) => bilans.slice(i + 1).map((y) => duelSecond(x, y)));

@@ -484,10 +484,9 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .signatures-fiche { font-size: 15px; margin-top: 0; }
 .signatures-fiche strong { color: var(--texte); font-weight: 600; }
 
-.finalistes { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px 8px; margin: 16px 0; }
-.finalistes li { grid-column: span 2; display: grid; justify-items: center; gap: 6px; font-size: 15px; font-weight: 650; }
-.finalistes li:nth-child(4) { grid-column: 2 / span 2; }
-.finalistes .portrait { width: 76px; height: 76px; }
+.finalistes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 8px; margin: 16px 0; }
+.finalistes li { display: grid; justify-items: center; gap: 6px; font-size: 15px; font-weight: 650; }
+.finalistes .portrait { width: 60px; height: 60px; }
 .entree { display: grid; gap: 28px; }
 .entree h1 { font-size: 36px; line-height: 1.08; margin-bottom: 16px; }
 .entree .bouton { margin: 16px 0; }
@@ -497,13 +496,11 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 @media (min-width: 860px) {
   .entree { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin: auto 0; }
   .entree h1 { font-size: 52px; }
-  .affiche { padding: 32px; }
+  .affiche { padding: 24px 28px; }
   .affiche h2 { font-size: 24px; }
-  .finalistes { margin: 24px 0; gap: 24px 8px; }
-  .finalistes .portrait { width: 104px; height: 104px; }
+  .finalistes { margin: 16px 0; gap: 12px 8px; }
+  .finalistes .portrait { width: 68px; height: 68px; }
 }
-.second .croisee { display: none; }
-.duels .ligne { width: 100%; padding: 0; border: 0; border-bottom: 1px solid var(--trait); background: none; text-align: left; }
 .deux { flex: none; display: flex; }
 .ligne > .deux { flex: none; }
 .deux .portrait { width: 32px; height: 32px; font-size: 12px; }
@@ -511,17 +508,6 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .vers { display: flex; align-items: center; gap: 6px; margin-top: 8px; }
 .vers .portrait { width: 24px; height: 24px; font-size: 9px; }
 @media (min-width: 860px) {
-  .second .duels { display: none; }
-  .second .croisee { display: table; width: 100%; table-layout: fixed; border-spacing: 6px; border-collapse: separate; }
-  .croisee th { font-size: 14px; font-weight: 650; }
-  .croisee th[scope="row"] { text-align: right; padding-right: 6px; }
-  .croisee tbody td { height: 92px; padding: 0; }
-  .croisee thead td, .croisee thead th { height: auto; padding: 4px 0; }
-  .croisee button { display: grid; align-content: center; justify-items: center; gap: 4px; width: 100%; height: 100%; padding: 6px; border: 1px solid var(--trait); border-radius: 12px; background: var(--carte); font-size: 13px; line-height: 1.2; text-align: center; }
-  .croisee button:hover { border-color: var(--accent); }
-  .croisee .portrait { width: 40px; height: 40px; }
-  .croisee small { font-size: 12px; }
-  .croisee .soi { border-radius: 12px; background: var(--trait); opacity: .4; }
 }
 .qui .parrains { display: block; margin-top: 2px; font-size: 13px; font-variant-numeric: tabular-nums; }
 .parrains progress { display: block; width: 120px; margin-top: 4px; }
@@ -565,13 +551,35 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .actions-partage { position: sticky; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 0; background: var(--fond); }
 .actions-partage .bouton { margin: 0; }
 .milieu { grid-column: span 2; order: 3; margin-top: 16px; }
-.milieu .echelle { margin: 8px 0 4px; }
 .sens { display: flex; justify-content: space-between; font-size: 14px; font-weight: 650; }
-@media (min-width: 860px) {
-  .poles { width: min(1040px, 100vw - 56px); margin-left: calc(50% - min(1040px, 100vw - 56px) / 2); grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 0; margin-top: 28px; }
+@media (max-width: 1099px) {
+  .milieu .echelle { margin: 30px 0 4px; }
+  .milieu .echelle::before { top: 20px; left: 5%; right: 5%; }
+  .milieu .portrait { width: 38px; height: 38px; border-width: 2px; font-size: 12px; }
+  .milieu button { justify-content: center; height: 62px; align-content: start; font-size: 12px; }
+  .milieu li button span:not(.portrait) { position: absolute; top: 42px; left: 50%; translate: -50%; white-space: nowrap; }
+  .milieu li:nth-child(even) button span:not(.portrait) { top: -20px; }
+  .milieu li:first-child button span:not(.portrait) { left: 0; translate: 0; }
+  .milieu li:last-child button span:not(.portrait) { left: auto; right: 0; translate: 0; }
+}
+@media (min-width: 1100px) {
+  .poles { width: min(1180px, 100vw - 56px); margin-left: calc(50% - min(1180px, 100vw - 56px) / 2); grid-template-columns: 280px minmax(0, 1fr) 280px; gap: 0; margin-top: 28px; }
   .milieu { grid-column: auto; order: 0; align-self: center; margin: 0; }
-  .milieu .echelle { margin: 0; justify-content: center; }
-  .milieu .echelle::before { left: 0; right: 0; }
+  .milieu .echelle { margin: 0; }
+  .milieu .echelle::before { top: 28px; left: 0; right: 0; }
+  .milieu .portrait { width: 56px; height: 56px; }
+  .milieu button { font-size: 14px; }
   .milieu .extreme, .sens { display: none; }
 }
-@media (min-width: 860px) { .second:has(.poles) > h1, .second:has(.poles) > h1 + p { justify-self: center; text-align: center; } }
+.face-a-face { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px 10px; padding: 20px 14px; border-radius: 20px; background: var(--carte); }
+.face-a-face > b { padding-bottom: 54px; }
+.cote { display: grid; justify-items: center; gap: 10px; }
+.cote .portrait { width: 88px; height: 88px; }
+.cote > span { display: grid; border-radius: 50%; }
+.cote > [data-devant] { box-shadow: 0 0 0 4px var(--carte), 0 0 0 9px #7a5cf0; }
+.cote select { width: 100%; max-width: 240px; min-height: 44px; padding: 0 10px; border: 1px solid var(--trait); border-radius: 12px; background: var(--fond); color: inherit; font: inherit; font-size: 16px; }
+.face-a-face > p, .face-a-face > .bouton { grid-column: 1 / -1; margin: 0; text-align: center; }
+.face-a-face > p { min-height: 50px; font-size: 18px; }
+.face-a-face > p small { display: block; }
+@media (min-width: 1100px) { .second:has(.poles) > h1, .second:has(.poles) > h1 + p { justify-self: center; text-align: center; } }
+@media (max-width: 379px) { .milieu .portrait { width: 30px; height: 30px; } .milieu .echelle::before { top: 15px; } .milieu button { font-size: 10.5px; } .milieu li:nth-child(odd) button span:not(.portrait) { top: 34px; } }

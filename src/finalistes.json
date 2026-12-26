@@ -1,6 +1,7 @@
 {
- "candidats": ["le-pen", "melenchon", "lisnard", "glucksmann", "philippe"],
- "regle": "Les cinq premiers du sondage Ipsos du 26 novembre au 3 décembre 2026, quand tous les candidats y sont proposés : de 29,5 % à 7,5 %. Le suivant est à 3 %.",
- "source": "Ipsos bva-CESI pour Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne",
- "url": "https://www.ipsos.com/fr-fr/presidentielle-2027-intentions-de-vote-enquete-electorale-decembre-2026"
+ "seuil": 3,
+ "scores": { "le-pen": 34, "melenchon": 17.5, "lisnard": 17, "glucksmann": 14, "philippe": 12, "retailleau": 9, "attal": 7.5, "villepin": 4, "zemmour": 3.5, "riner": 3 },
+ "regle": "Tous ceux qui atteignent 3 % dans au moins une des cinq listes testées par Ipsos du 26 novembre au 3 décembre 2026.",
+ "source": "Ipsos bva-CESI pour Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne, 12 490 personnes",
+ "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf#page=31"
 }

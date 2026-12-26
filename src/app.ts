@@ -6,7 +6,7 @@ import oppositionsJson from "./oppositions.json";
 import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, type Candidat, type Position, type Sujet } from "./donnees";
 import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
-import { bilansSecond, comparable, type Duel, duelSecond, duelsSecond, ECARTS_MINIMUM, finalistes, questionsSecond } from "./second";
+import { bilansSecond, comparable, type Duel, duelSecond, ECARTS_MINIMUM, finalistes, positionsConnues, questionsSecond } from "./second";
 import { type Accord, type Carte, dessiner } from "./partage";
 import citations from "./jeu.json";
 import controle from "./controle.json";
@@ -148,7 +148,7 @@ function accueil() {
     <p class="promesse">Répondez au quiz sans voir les noms : à la fin, vous voyez quels candidats sont les plus proches de vos réponses. Ce n’est pas un conseil de vote.</p>
     <nav class="portes">
       <a class="porte quiz-porte" href="${commence ? reprise() : "#/themes"}"><strong>Quiz du 1er tour</strong><span>Une vingtaine de questions sur les sujets que vous choisissez. Puis les mesures des candidats les plus proches de vous, pour les départager.</span><em>${commence ? (parcours(mien).complet ? "Voir mon résultat" : "Reprendre le quiz") : "Commencer le quiz"}</em></a>
-      <a class="porte" href="#/second">${icone("second")}<strong>Quiz du 2e tour</strong><span>Dix questions au plus. Puis, pour chaque duel possible, le candidat le moins loin de vous.</span><div class="foule finale">${finalistes.candidats.map(teteDe).join("")}</div></a>
+      <a class="porte" href="#/second">${icone("second")}<strong>Quiz du 2e tour</strong><span>Dix questions au plus. Puis qui est le plus loin, qui est le plus proche, et chaque duel possible.</span><div class="foule finale">${finalistes.candidats.map(teteDe).join("")}</div></a>
       <a class="porte" href="#/candidats">${icone("candidats")}<strong>Candidats</strong><i>${candidats.length}</i><span>Pour chacun : ses mesures phares, ses refus et ses positions.</span><div class="foule">${candidats.map(portrait).join("")}</div></a>
       <a class="porte" href="#/sujets">${icone("sujets")}<strong>Par sujet</strong><i>${sujets.length}</i><span>Pour chacun : la règle actuelle, qui veut quoi, et ce que disent les études.</span><div class="foule">${themes.map((t) => `<span class="tuile" data-teinte="${t.id}">${icone(t.id)}</span>`).join("")}</div></a>
     </nav>
@@ -348,11 +348,11 @@ function second(arg: string): string {
   const reste = questions.length - faites;
   const suite = deja ? `<p class="repere">${deja > 1 ? `Vos ${deja} réponses` : "Votre réponse"} au quiz du 1er tour ${deja > 1 ? "sont reprises" : "est reprise"}${reste ? `. Il reste ${prononcer(reste, "question", "questions")} sur ce qui sépare ces candidats` : ""}.</p>` : "";
   return `<section class="second entree"><div><h1>Qui est le moins loin de mes idées ?</h1>
-    <p class="promesse">Au second tour, il ne reste que deux candidats, et souvent aucun n’est le vôtre. Ici, chaque duel possible est comparé à vos réponses. Ce n’est pas un conseil de vote.</p>
-    <a class="bouton plein" href="#/second/resultat">${reste ? (faites ? "Reprendre" : `Répondre à ${prononcer(reste, "question", "questions")}`) : "Voir les duels"}</a>${suite}</div>
-    <div class="affiche"><h2>5 candidats, 10 duels possibles</h2>
+    <p class="promesse">Au second tour, il ne reste que deux candidats, et souvent aucun n’est le vôtre. Ici, vous voyez qui est le plus loin et le plus proche de vos réponses, et vous comparez les duels de votre choix. Ce n’est pas un conseil de vote.</p>
+    <a class="bouton plein" href="#/second/resultat">${reste ? (faites ? "Reprendre" : `Répondre à ${prononcer(reste, "question", "questions")}`) : "Voir mon résultat"}</a>${suite}</div>
+    <div class="affiche"><h2>${finalistes.candidats.length} candidats, ${(finalistes.candidats.length * (finalistes.candidats.length - 1)) / 2} duels possibles</h2>
     <ul class="finalistes">${finalistes.candidats.map((id) => `<li>${teteDe(id)}<span>${dernier(id)}</span></li>`).join("")}</ul>
-    <p class="repere">${finalistes.regle} Un sondage n’est pas une prévision : la liste peut changer.<small><a href="${finalistes.url}" target="_blank" rel="noreferrer">${finalistes.source}</a></small></p></div></section>`;
+    <p class="repere">${finalistes.regle} ${finalistes.ecartes.map((id) => `${nomDe(id)} aussi, mais on ne connaît son avis que sur ${prononcer(positionsConnues(id), "sujet", "sujets")} sur ${sujets.length} : impossible à comparer. `).join("")}Un sondage n’est pas une prévision : la liste peut changer.<small><a href="${finalistes.url}" target="_blank" rel="noreferrer">${finalistes.source}</a></small></p></div></section>`;
 }
 
 function questionSecond(questions: string[], n: number) {
@@ -366,7 +366,17 @@ function questionSecond(questions: string[], n: number) {
 
 const issues = { egalite: "Presque à égalité", inconnu: "On n’en sait pas assez" };
 const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `${dernier(d.moinsLoin)} est moins loin de vous` : issues[d.issue]);
-const caseDuel = (d: Duel) => `<button data-ouvrir="second:${d.a}:${d.b}" data-issue="${d.issue}" aria-label="${dernier(d.a)} ou ${dernier(d.b)} : ${direIssue(d)}${d.loin ? ", les deux sont loin de vous" : ""}">${d.issue === "moins-loin" ? `${teteDe(d.moinsLoin)}<strong>${dernier(d.moinsLoin)}</strong>` : `<span>${issues[d.issue]}</span>`}${d.loin ? "<small>Les deux sont loin</small>" : ""}</button>`;
+let choisisDuel: [string, string] | undefined;
+
+function faceAFace() {
+  const [a, b] = choisisDuel!;
+  const bilans = calculerSecond();
+  const d = duelSecond(bilans.find((x) => x.id === a)!, bilans.find((x) => x.id === b)!);
+  const liste = (cote: 0 | 1) => `<select data-cote="${cote}" aria-label="${cote ? "Second" : "Premier"} candidat">${finalistes.candidats.map((id) => `<option value="${id}"${id === choisisDuel![cote] ? " selected" : ""}>${dernier(id)}</option>`).join("")}</select>`;
+  const visageDe = (id: string) => `<span${d.issue === "moins-loin" && d.moinsLoin === id ? " data-devant" : ""}>${teteDe(id)}</span>`;
+  return `<div class="face-a-face"><div class="cote">${visageDe(a)}${liste(0)}</div><b>ou</b><div class="cote">${visageDe(b)}${liste(1)}</div>
+    <p aria-live="polite"><strong>${direIssue(d)}</strong>${d.loin ? "<small>Les deux sont loin de vous</small>" : ""}</p><button class="bouton" data-ouvrir="second:${a}:${b}">Voir ce qui les sépare</button></div>`;
+}
 
 function pole(b: Bilan, etat: "identique" | "different") {
   const dedans = b.lignes.filter((l) => l.etat === etat);
@@ -436,21 +446,18 @@ async function partager(quoi: string) {
 }
 
 function resultatSecond() {
-  const bilans = calculerSecond();
   const { connus, loins, proches, devant, pres, bout } = polesSecond();
   if (!connus.length) return `<section class="etroit resultat second"><h1>On n’en sait pas assez</h1><p class="repere">Il faut au moins ${ECARTS_MINIMUM} réponses comparables avec un candidat.</p><a class="bouton plein" href="#/second/1">Revoir les questions</a></section>`;
   const noms = new Intl.ListFormat("fr").format(devant.map((b) => nomDe(b.id)));
-  const duels = duelsSecond(bilans);
-  const trouverDuel = (a: string, b: string) => duels.find((d) => (d.a === a && d.b === b) || (d.a === b && d.b === a))!;
-  const ordre = [...bilans].sort((a, b) => b.score - a.score).map((b) => b.id);
+  const suivis = connus.slice(-2).reverse().map((b) => b.id);
+  choisisDuel ??= suivis.length > 1 ? [suivis[0], suivis[1]] : [finalistes.candidats[0], finalistes.candidats[1]];
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
-    <p class="repere">Parmi les cinq candidats comparés ici. Ce n’est pas un conseil de vote.</p>
+    <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici. Ce n’est pas un conseil de vote.</p>
     ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
-    <h2 class="partie">Duel par duel</h2>
-    <p class="repere">Le candidat affiché est le moins loin de vos réponses. Touchez un duel pour voir ce qui les sépare, avec leurs phrases exactes.</p>
-    <table class="croisee"><thead><tr><td></td>${ordre.map((id) => `<th scope="col">${dernier(id)}</th>`).join("")}</tr></thead><tbody>${ordre.map((a) => `<tr><th scope="row">${dernier(a)}</th>${ordre.map((b) => (a === b ? `<td class="soi"></td>` : `<td>${caseDuel(trouverDuel(a, b))}</td>`)).join("")}</tr>`).join("")}</tbody></table>
-    <ul class="duels">${duels.map((d) => `<li><button class="ligne haute" data-ouvrir="second:${d.a}:${d.b}">${d.issue === "moins-loin" ? teteDe(d.moinsLoin) : `<span class="deux">${teteDe(d.a)}${teteDe(d.b)}</span>`}<span>${dernier(d.a)} ou ${dernier(d.b)} ?<small>${direIssue(d)}${d.loin ? ". Les deux sont loin" : ""}</small></span><b>›</b></button></li>`).join("")}</ul>
+    <h2 class="partie">Comparer deux candidats</h2>
+    <p class="repere">Choisissez deux noms pour voir lequel est le moins loin de vos réponses.</p>
+    ${faceAFace()}
     <h2 class="partie">Comment c’est calculé</h2>
     <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
     <a class="bouton" href="#/second/1">Revoir ces questions</a><a class="bouton" href="${reprise()}">${pret() && parcours(mien).complet ? "Mon résultat au quiz" : "Faire le quiz complet"}</a></section>`;
@@ -741,7 +748,7 @@ const noms = (ids: string[]) => new Intl.ListFormat("fr").format(ids.map((id) =>
 function methode() {
   const comptees = positions.filter(compte).length;
   const parties = [
-    ["Ce que fait cette page", `Vous choisissez 2 ou 3 sujets, vous répondez à des questions sans savoir qui pense quoi, puis vous voyez les candidats les plus proches et ce qu’ils veulent faire. Le site ne dit pas pour qui voter. Le quiz n’utilise ni sondage ni chance de gagner. Seule la page « Et au second tour ? » se sert d’un sondage, pour choisir les cinq candidats à comparer deux à deux.`],
+    ["Ce que fait cette page", `Vous choisissez 2 ou 3 sujets, vous répondez à des questions sans savoir qui pense quoi, puis vous voyez les candidats les plus proches et ce qu’ils veulent faire. Le site ne dit pas pour qui voter. Le quiz n’utilise ni sondage ni chance de gagner. Seule la page « Et au second tour ? » se sert d’un sondage, pour choisir les candidats à comparer deux à deux : ceux qui atteignent ${finalistes.seuil} % dans au moins une de ses listes.`],
     ["Le parcours", `D’abord toutes les questions de vos sujets. Quand des candidats donnent la même réponse avec des versions différentes, on vous demande laquelle. Puis ${COURSE_MINIMUM} à ${COURSE_MAXIMUM} questions hors de vos sujets. Elles dépendent de vos réponses : à chaque fois, celle qui sépare le mieux les ${EN_COURSE} candidats les plus proches de vous à ce moment-là. Deux personnes ne voient donc pas les mêmes.`],
     ["Le calcul", `Même réponse que le candidat : +1. Réponse opposée : −1. Réponse proche, ou autre version de la même réponse : 0. Sur ${enLettres[sujets.filter((s) => s.plusieurs).length]} questions, vous pouvez cocher plusieurs réponses, et un candidat peut en défendre plusieurs : le point est alors partagé. Deux réponses cochées, une seule en commun : 0,5. Les mêmes réponses exactement : 1. « Sans avis » et position non trouvée ne comptent pas. Vos sujets pèsent 2, les autres 1. « Ça compte double » multiplie ce poids par deux : aucune étude trouvée ne montre que cela rend le résultat plus juste, c’est votre choix. La somme est divisée par le total des poids plus 4 : avec peu de réponses comparées, un candidat ne peut pas avoir un score très haut.`],
     ["Qui apparaît", `Les 3 meilleurs scores positifs, avec au moins deux accords. Les ex aequo sont tous montrés, dans un ordre tiré au sort. Tous les autres candidats restent accessibles en bas du résultat.`],
@@ -1095,6 +1102,16 @@ racine.addEventListener("click", (e) => {
   }
 });
 
+racine.addEventListener("change", (e) => {
+  const liste = (e.target as HTMLElement).closest<HTMLSelectElement>("[data-cote]");
+  if (!liste || !choisisDuel) return;
+  const cote = Number(liste.dataset.cote) as 0 | 1;
+  const avant = choisisDuel[cote];
+  if (choisisDuel[1 - cote] === liste.value) choisisDuel[1 - cote] = avant;
+  choisisDuel[cote] = liste.value;
+  racine.querySelector(".face-a-face")!.outerHTML = insecables(faceAFace());
+  racine.querySelector<HTMLElement>(`[data-cote="${cote}"]`)!.focus();
+});
 racine.addEventListener("input", (e) => {
   const champ = e.target as HTMLInputElement;
   if (!champ.matches(".recherche")) return;

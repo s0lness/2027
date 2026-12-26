@@ -8,7 +8,7 @@ sources.**
 En ligne : https://2027.sylve.org
 
 - **Le quiz** : une vingtaine de questions sans voir les noms, puis les candidats les plus proches de vos réponses.
-- **Et au second tour ?** : duel par duel, lequel des deux candidats est le moins loin de vos réponses.
+- **Quiz du 2e tour** : parmi neuf candidats, le plus loin et le plus proche de vos réponses, puis les duels de votre choix.
 - **Candidats** : pour chacun, ses mesures phares, ses refus, ses positions et l'état de ses 500 signatures.
 - **Par sujet** : la règle actuelle, qui veut quoi, et ce que disent les études.
 
