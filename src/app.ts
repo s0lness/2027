@@ -244,24 +244,34 @@ function portee(m: Mesure, id: string) {
   return autres.length ? `<p class="etat">Aussi portée par ${autres.join(", ")}</p>` : "";
 }
 
+type Rangee = { theme: Theme; titre: string; reponses: [string, string][]; note?: string; marques: { id: string; etat: Proximite }[]; corps: string };
+const rangeeSujet = ({ theme, titre, reponses, note, marques, corps }: Rangee) => `<details class="point croise"><summary><span class="tuile" data-teinte="${theme}">${icone(theme)}</span><strong>${titre}</strong><span class="reponses">${reponses.map(([qui, quoi]) => `${qui ? `<b>${qui}</b>` : ""}<span${qui ? "" : ` class="seule"`}>${quoi}</span>`).join("")}${note ? `<span class="seule">${note}</span>` : ""}</span>${marques.map(({ id, etat }) => `<b data-etat="${etat}"><span class="lu">${dernier(id)} : ${accords[etat]}</span></b>`).join("")}</summary>${corps}</details>`;
+const groupeSujets = (titre: string, rangees: string[], etat?: Proximite, entetes = "") => (rangees.length ? `<section class="croises"><h3>${etat ? `<b data-etat="${etat}"></b>` : ""}${titre}<i>${rangees.length}</i></h3>${entetes}${rangees.join("")}</section>` : "");
+const saPosition = (id: string, p: Position, etat: Proximite) => `<p class="etat"><b data-etat="${etat}"></b><span>${nomDe(id)}<strong>${compte(p) ? annoncer(sujetDe(p.sujet), p) : p.nonCompte ?? ""}</strong></span></p>${extrait(p)}`;
+
 function ligneIdee({ e, etat }: Bilan["lignes"][number], id: string, reactions: Record<string, string>) {
   const m = e.type === "mesure" ? mesureDe(e.id) : undefined;
   const porteur = m?.candidats.find((c) => c.id === id);
   const p = trouver(id, m ? m.sujet ?? "" : e.id);
-  const sienne = porteur ? "" : compte(p) ? annoncer(sujetDe(p!.sujet), p!) : p?.nonCompte ?? "";
-  const ecart = sienne && (etat === "different" || etat === "proche");
-  return `<details class="point"><summary><span>${titreDe(e)}${mien.doubles.includes(cle(e)) ? ` <b class="fois">×2</b>` : ""}<small>${etat === "identique" ? "" : "<b>Vous</b> "}${maReaction(e, reactions)}</small>${ecart ? `<small><b>${candidats.find((c) => c.id === id)!.nom}</b> ${sienne}</small>` : ""}</span></summary>
-    ${etat === "identique" && p?.detail ? `<p class="face"><strong>${p.detail}</strong></p>` : etat === "absent" && sienne ? `<p class="face"><span>${nomDe(id)} <strong>${sienne}</strong></span></p>` : ""}${porteur ? `${extrait(porteur)}${portee(m!, id)}` : p ? extrait(p) : `<p class="vide">Rien trouvé sur ce point au 25 décembre 2026.</p>`}</details>`;
+  const ecart = etat === "different" || etat === "proche";
+  const dites: [string, string][] = [[etat === "identique" ? "" : "Vous", maReaction(e, reactions)]];
+  if (ecart && !porteur && compte(p)) dites.push([dernier(id), nommer(sujetDe(p!.sujet), reponses(p!).join("+"))]);
+  return rangeeSujet({
+    theme: themeDe(e),
+    titre: `${titreDe(e)}${mien.doubles.includes(cle(e)) ? ` <b class="fois">×2</b>` : ""}`,
+    reponses: dites,
+    marques: [{ id, etat }],
+    corps: porteur ? `${extrait(porteur)}${portee(m!, id)}` : p ? saPosition(id, p, etat) : `<p class="vide">Rien trouvé sur ce point au 25 décembre 2026.</p>`,
+  });
 }
 
-const groupes: [Proximite, string][] = [["identique", "D’accord"], ["proche", "Proche"], ["different", "En désaccord"], ["absent", "Pas de position trouvée"]];
+const groupes: [Proximite, string][] = [["different", "En désaccord"], ["proche", "Proche"], ["identique", "D’accord"], ["absent", "Pas de position trouvée"]];
 const rangees = (b: Bilan, reactions: Record<string, string>) => {
   const double = (l: Bilan["lignes"][number]) => Number(mien.doubles.includes(cle(l.e)));
   const blocs = groupes.map(([etat, nom]) => {
-    const dedans = b.lignes.filter((l) => l.etat === etat).sort((x, y) => double(y) - double(x));
-    if (!dedans.length) return "";
-    const corps = dedans.map((l) => ligneIdee(l, b.id, reactions)).join("");
-    return etat === "absent" ? `<details class="point muets"><summary><span>${nom}<small>${prononcer(dedans.length, "idée", "idées")}</small></span></summary>${corps}</details>` : `<section class="colonne"><h3><b data-etat="${etat}"></b>${nom}<i>${dedans.length}</i></h3>${corps}</section>`;
+    const lignes = b.lignes.filter((l) => l.etat === etat).sort((x, y) => double(y) - double(x)).map((l) => ligneIdee(l, b.id, reactions));
+    if (etat !== "absent") return groupeSujets(nom, lignes, etat);
+    return lignes.length ? `<details class="point muets"><summary><span>${nom}<small>${prononcer(lignes.length, "idée", "idées")}</small></span></summary>${lignes.join("")}</details>` : "";
   });
   return `<div class="colonnes">${blocs.slice(0, 3).join("")}</div>${blocs[3]}`;
 };
@@ -305,7 +315,7 @@ function tuiles({ retenus, reactions }: Calcul) {
 
 const feuille = document.querySelector<HTMLDialogElement>("#feuille")!;
 function montrerFeuille(teinte: string, dessin: string, titre: string, corps: string) {
-  feuille.innerHTML = insecables(`<header data-teinte="${teinte}">${dessin}<h2>${titre}</h2><button data-fermer aria-label="Fermer">✕</button></header><div class="corps">${corps}</div>`);
+  feuille.innerHTML = insecables(`<header data-teinte="${teinte}">${dessin}<h2 tabindex="-1" autofocus>${titre}</h2><button data-fermer aria-label="Fermer">✕</button></header><div class="corps">${corps}</div>`);
   history.pushState({ feuille: true }, "");
   feuille.showModal();
   feuille.scrollTop = 0;
@@ -561,14 +571,21 @@ function ouvrirDuel(a: string, b: string) {
   const oppose = (sujet: string) => Number(etats(sujet).includes("identique") && etats(sujet).includes("different"));
   const rangee = (sujet: string, vers?: string) => {
     const s = sujetDe(sujet);
-    const [p, q] = etats(sujet);
-    return `<details class="point croise"><summary><span class="tuile" data-teinte="${s.theme}">${icone(s.theme)}</span><span>${s.titre}<small><b>Vous</b> ${nommer(s, reactions[`sujet:${sujet}`])}</small>${vers && p === q ? `<small>${dernier(vers)} un peu plus près</small>` : ""}</span>${[p, q].map((e, i) => `<b data-etat="${e}"><span class="lu">${dernier([a, b][i])} : ${accords[e]}</span></b>`).join("")}</summary>${[a, b].map((id, i) => `<p class="etat"><b data-etat="${[p, q][i]}"></b><span>${nomDe(id)}<strong>${annoncer(s, trouver(id, sujet)!)}</strong></span></p>${extrait(trouver(id, sujet)!)}`).join("")}</details>`;
+    const marques = etats(sujet).map((etat, i) => ({ id: [a, b][i], etat }));
+    return rangeeSujet({
+      theme: s.theme,
+      titre: s.titre,
+      reponses: [["Vous", nommer(s, reactions[`sujet:${sujet}`])]],
+      note: vers && marques[0].etat === marques[1].etat ? `${dernier(vers)} un peu plus près` : "",
+      marques,
+      corps: marques.map(({ id, etat }) => saPosition(id, trouver(id, sujet)!, etat)).join(""),
+    });
   };
   const separes = [...d.ecarts].sort((e, f) => oppose(f.sujet) - oppose(e.sujet));
   const pareils = x.lignes.filter((l, i) => l.etat !== "absent" && y.lignes[i].etat !== "absent" && !d.ecarts.some((e) => e.sujet === l.e.id));
-  const groupe = (titre: string, rangees: string[]) => (rangees.length ? `<section class="resultat croises"><h3>${titre}<i>${rangees.length}</i></h3><p class="entetes" aria-hidden="true">${[a, b].map((id) => `<span>${teteDe(id)}${dernier(id)}</span>`).join("")}</p>${rangees.join("")}</section>` : "");
+  const entetes = `<p class="entetes" aria-hidden="true">${[a, b].map((id) => `<span>${teteDe(id)}${dernier(id)}</span>`).join("")}</p>`;
   montrerFeuille("", `<span class="deux">${teteDe(a)}${teteDe(b)}</span>`, `${dernier(a)} ou ${dernier(b)} ?`, `<p><strong>${direIssue(d)}</strong>${d.loin ? "<br>Les deux sont loin de vous." : ""}</p>
-    ${groupe("Ce qui les sépare", separes.map((e) => rangee(e.sujet, e.vers)))}${groupe("À la même distance de vous", pareils.map((l) => rangee(l.e.id)))}
+    ${groupeSujets("Ce qui les sépare", separes.map((e) => rangee(e.sujet, e.vers)), undefined, entetes)}${groupeSujets("À la même distance de vous", pareils.map((l) => rangee(l.e.id)), undefined, entetes)}
     ${x.lignes.length > d.communs ? `<p class="repere">Sur ${prononcer(x.lignes.length - d.communs, "sujet", "sujets")}, l’avis d’au moins un des deux n’a pas été trouvé.</p>` : ""}`);
 }
 
