@@ -145,7 +145,7 @@ function accueil() {
   return `<section class="accueil">
     <h1>Qui porte mes idées ?</h1>
     <p class="promesse">Ce site compare les programmes de ${candidats.length} candidats, déclarés ou pressentis, à la présidentielle de 2027, sujet par sujet, avec leurs phrases exactes et les sources.</p>
-    <p class="promesse">Répondez au quiz sans voir les noms : à la fin, vous voyez quels candidats sont les plus proches de vos réponses. Ce n’est pas un conseil de vote.</p>
+    <p class="promesse">Répondez au quiz sans voir les noms : à la fin, vous voyez quels candidats sont les plus proches de vos réponses.</p>
     <nav class="portes">
       <a class="porte quiz-porte" href="${commence ? reprise() : "#/themes"}"><strong>Quiz du 1er tour</strong><span>Une vingtaine de questions sur les sujets que vous choisissez. Puis les mesures des candidats les plus proches de vous, pour les départager.</span><em>${commence ? (parcours(mien).complet ? "Voir mon résultat" : "Reprendre le quiz") : "Commencer le quiz"}</em></a>
       <a class="porte" href="#/second">${icone("second")}<strong>Quiz du 2e tour</strong><span>Dix questions au plus. Puis qui est le plus loin, qui est le plus proche, et chaque duel possible.</span><div class="foule finale">${finalistes.candidats.map(teteDe).join("")}</div></a>
@@ -348,7 +348,7 @@ function second(arg: string): string {
   const reste = questions.length - faites;
   const suite = deja ? `<p class="repere">${deja > 1 ? `Vos ${deja} réponses` : "Votre réponse"} au quiz du 1er tour ${deja > 1 ? "sont reprises" : "est reprise"}${reste ? `. Il reste ${prononcer(reste, "question", "questions")} sur ce qui sépare ces candidats` : ""}.</p>` : "";
   return `<section class="second entree"><div><h1>Qui est le moins loin de mes idées ?</h1>
-    <p class="promesse">Au second tour, il ne reste que deux candidats, et souvent aucun n’est le vôtre. Ici, vous voyez qui est le plus loin et le plus proche de vos réponses, et vous comparez les duels de votre choix. Ce n’est pas un conseil de vote.</p>
+    <p class="promesse">Au second tour, il ne reste que deux candidats, et souvent aucun n’est le vôtre. Ici, vous voyez qui est le plus loin et le plus proche de vos réponses, et vous comparez les duels de votre choix.</p>
     <a class="bouton plein" href="#/second/resultat">${reste ? (faites ? "Reprendre" : `Répondre à ${prononcer(reste, "question", "questions")}`) : "Voir mon résultat"}</a>${suite}</div>
     <div class="affiche"><h2>${finalistes.candidats.length} candidats, ${(finalistes.candidats.length * (finalistes.candidats.length - 1)) / 2} duels possibles</h2>
     <ul class="finalistes">${finalistes.candidats.map((id) => `<li>${teteDe(id)}<span>${dernier(id)}</span></li>`).join("")}</ul>
@@ -452,7 +452,7 @@ function resultatSecond() {
   const suivis = connus.slice(-2).reverse().map((b) => b.id);
   choisisDuel ??= suivis.length > 1 ? [suivis[0], suivis[1]] : [finalistes.candidats[0], finalistes.candidats[1]];
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
-    <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici. Ce n’est pas un conseil de vote.</p>
+    <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici.</p>
     ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
     <h2 class="partie">Comparer deux candidats</h2>
@@ -506,7 +506,7 @@ function verdict() {
   const titre = retenus.length === 1 ? `${noms} porte le plus vos idées` : devant.length > 1 ? `Vous hésitez entre ${noms}` : `${noms} porte le plus vos idées`;
   return `<section class="etroit resultat">${fil(3)}
     <h1>${titre}</h1>
-    <p class="repere">${faites.length && retenus.length > 1 ? (devant.length > 1 ? "Vos réponses et vos avis sur leurs mesures les mettent presque à égalité. " : devant[0].id !== avant[0] ? "Vos avis sur leurs mesures ont changé qui est devant. " : "Vos avis sur leurs mesures n’ont pas changé qui est devant. ") : ""}Ce n’est pas un conseil de vote.</p>
+    ${faites.length && retenus.length > 1 ? `<p class="repere">${devant.length > 1 ? "Vos réponses et vos avis sur leurs mesures les mettent presque à égalité." : devant[0].id !== avant[0] ? "Vos avis sur leurs mesures ont changé qui est devant." : "Vos avis sur leurs mesures n’ont pas changé qui est devant."}</p>` : ""}
     ${retenus.map((b) => carte(b, reactions)).join("")}
     ${tuiles(calcul)}
     ${questions.length ? `<a class="bouton" href="#/departager/1">Revoir leurs mesures</a>` : `<p class="repere">Aucune mesure phare trouvée pour les départager.</p>`}
@@ -546,7 +546,7 @@ function resultat() {
   const reste = questions.findIndex((e) => mien.duels[e.id] === undefined) + 1;
   return `<section class="etroit resultat">${fil(2)}
     <h1>${retenus.length ? (retenus.length > 1 ? "Ils portent le plus vos idées" : "Un seul porte vraiment vos idées") : "Personne ne porte vraiment ces idées"}</h1>
-    <p class="repere">${retenus.length ? "Touchez un nom pour voir ses phrases exactes et vos désaccords. " : "Aucun candidat assez connu ne partage au moins deux de vos réponses avec plus d’accords que de désaccords. "}Ce n’est pas un conseil de vote.</p>
+    <p class="repere">${retenus.length ? "Touchez un nom pour voir ses phrases exactes et vos désaccords." : "Aucun candidat assez connu ne partage au moins deux de vos réponses avec plus d’accords que de désaccords."}</p>
     ${retenus.map((b) => carte(b, reactions)).join("")}
     ${retenus.length ? `<a class="bouton plein" href="#/departager/${reste || questions.length + 1}">${reste ? "Voir ce qu’ils veulent faire" : "Voir le départage"}</a>${essai ? `<button class="bouton" data-ouvrir="partager:quiz">Partager mon résultat</button>` : ""}<a class="bouton" href="#/budget">Combien coûtent mes réponses ?</a><a class="bouton" href="#/second">Et au second tour ?</a><a class="bouton" href="#/aucun">Aucun ne me convient</a>`.replace("ce qu’ils veulent", retenus.length > 1 ? "ce qu’ils veulent" : "ce que ce candidat veut") : autrement(calcul)}
     <button class="bouton" data-effacer>Recommencer le quiz</button>

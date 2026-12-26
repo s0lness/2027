@@ -145,5 +145,5 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
   police(34, 750);
   ecrire([carte.adresse], MARGE, pied, 46);
   police(23);
-  ecrire(["Ce n’est pas un conseil de vote. Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 48, 30);
+  ecrire(["Crédits des photos : 2027.sylve.org/#/credits"], MARGE, pied + 48, 30);
 }

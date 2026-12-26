@@ -12,8 +12,7 @@ En ligne : https://2027.sylve.org
 - **Candidats** : pour chacun, ses mesures phares, ses refus, ses positions et l'état de ses 500 signatures.
 - **Par sujet** : la règle actuelle, qui veut quoi, et ce que disent les études.
 
-Ce n'est pas un conseil de vote. Vos réponses restent sur votre appareil : le site n'a ni compte, ni traceur, ni serveur
-qui les reçoive.
+Vos réponses restent sur votre appareil : le site n'a ni compte, ni traceur, ni serveur qui les reçoive.
 
 ## D'où viennent les positions
 
