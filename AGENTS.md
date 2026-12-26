@@ -13,7 +13,7 @@
   `VEILLE_OUTILS` désigne le dossier qui fournit `lanceur.ts` (appel du modèle) et `notify.ts` (alerte), hors de ce dépôt ; sans lui, `lire`, `positions`, `relever` et `nouveautes` marchent. `PDFTOTEXT` désigne l'outil PDF s'il n'est pas dans le PATH.
 - `RECHERCHE.md` : études sur la méthode.
 - Lancer : `bun install`, `bun run servir`, puis http://127.0.0.1:8427. Avant un push : `bun run types && bun run build`.
-- Déployer : `git push` sur `main`, Cloudflare Pages construit (`bun install && bun run build`, sortie `dist`).
+- Déployer : `git push` sur `main`, Cloudflare Pages (projet `programmes-2027`) construit (`bun install && bun run build`, sortie `dist`).
 
 ## Design
 
