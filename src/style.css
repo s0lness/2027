@@ -530,19 +530,24 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
 .echelle .portrait { width: 48px; height: 48px; border: 3px solid var(--fond); }
 @media (min-width: 860px) { .echelle { margin: 28px 0 12px; } .echelle .portrait { width: 64px; height: 64px; } .echelle button { font-size: 15px; } }
 @media (max-width: 379px) { .echelle button { font-size: 11px; } .echelle { margin-inline: -8px; } }
-.carte-partage { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; border-radius: 16px; }
-.avec { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: 8px; }
+dialog[open]:has(.formes) { display: flex; flex-direction: column; height: 720px; max-height: 97dvh; }
+dialog:has(.formes) header { padding-block: 6px; }
+dialog:has(.formes) .corps { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; padding: 10px 20px 12px; }
+[data-vue]:not([hidden]) { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
+[data-vue="texte"] { overflow-y: auto; }
+[data-vue] .repere { margin: 0; min-height: 34px; font-size: 13px; line-height: 1.3; }
+.cadre-partage { flex: 1; min-height: 0; overflow-y: auto; border-radius: 14px; }
+.carte-partage { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; margin: 0 auto; border-radius: 14px; }
+.carte-partage.longue { max-width: min(100%, 420px); max-height: none; }
+.avec { display: flex; align-items: center; gap: 10px; min-height: 40px; }
 .avec input { width: 20px; height: 20px; accent-color: var(--accent); }
-.actions-partage { position: sticky; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 0; background: var(--fond); }
-.actions-partage .bouton { margin: 0; padding-inline: 8px; }
-.actions-partage [data-envoyer] { grid-column: 1 / -1; }
-.actions-partage.seule { grid-template-columns: 1fr; }
-dialog:has(.formes) { height: 700px; }
-.formes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+.actions-partage { display: flex; gap: 8px; }
+.actions-partage .bouton { flex: 1 1 auto; min-height: 48px; margin: 0; padding-inline: 4px; font-size: 15px; }
+.formes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .formes .bouton { min-height: 44px; margin: 0; }
 .formes .bouton[aria-pressed="true"] { background: var(--fond); color: inherit; border-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
 .texte-partage { margin: 12px 0; padding: 14px 12px; border: 1px solid var(--trait); border-radius: 14px; white-space: pre-line; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
-.actions-partage .bouton:disabled { opacity: .45; }
+.actions-partage .bouton:disabled { opacity: .45; transition: opacity .1s .25s; }
 .milieu { grid-column: 1 / -1; grid-row: 8; margin-top: 20px; }
 .sens { display: flex; justify-content: space-between; font-size: 14px; font-weight: 650; }
 @media (max-width: 1099px) {

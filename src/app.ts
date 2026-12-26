@@ -426,12 +426,12 @@ function polesSecond() {
   const proches = connus.filter((b) => connus.at(-1)!.score - b.score < 1e-9 && !loins.includes(b));
   const devant = proches.length ? proches : loins;
   const pres = devant[0]?.score > 0 ? "plus proche" : "moins loin";
-  return { connus, loins, proches, devant, pres, bout: loins[0]?.score < 0 ? "Le plus loin" : "Le moins proche" };
+  return { connus, loins, proches, devant, pres, ensemble: loins.length > 1 ? "À égalité" : "Le seul comparable", bout: loins[0]?.score < 0 ? "Le plus loin" : "Le moins proche" };
 }
 
 function preparerCarte(quoi: string): Carte {
   const deuxieme = quoi === "second";
-  const { connus, loins, proches, pres, bout } = polesSecond();
+  const { connus, loins, proches, pres, bout, ensemble } = polesSecond();
   const calcul = deuxieme ? undefined : calculer();
   const bilans = calcul ? calcul.retenus.slice(0, PARTAGES) : proches.length ? [loins[0], proches[0]] : [loins[0]];
   const reactions = calcul ? calcul.reactions : reactionsSecond();
@@ -442,7 +442,7 @@ function preparerCarte(quoi: string): Carte {
   const separent = deuxieme ? rangs.filter(separe) : [];
   const tete = (b: Bilan) => {
     const c = candidats.find((x) => x.id === b.id)!;
-    return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, bilan: bilanCourt(b) };
+    return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, bilan: bilanCourt(b), comptes: ORDRE.map(b.nombre) };
   };
   return {
     fond: deuxieme ? "#beacff" : "#ff9d85",
@@ -450,19 +450,19 @@ function preparerCarte(quoi: string): Carte {
     titre: deuxieme ? "Et s’il n’en reste que\u00a0deux ?" : "Qui porte mes idées ?",
     adresse: deuxieme ? "2027.sylve.org/second-tour" : "2027.sylve.org",
     tetes: bilans.map(tete),
-    faces: deuxieme ? [{ titre: proches.length ? bout : "À égalité", tetes: loins.map(tete) }, ...(proches.length ? [{ titre: `Le ${pres}`, tetes: proches.map(tete) }] : [])] : undefined,
-    ordre: deuxieme ? connus.map(tete) : [],
+    faces: deuxieme ? [{ titre: proches.length ? bout : ensemble, tetes: loins.map(tete) }, ...(proches.length ? [{ titre: `Le ${pres}`, tetes: proches.map(tete) }] : [])] : undefined,
+    ordre: deuxieme && connus.length > 1 ? connus.map(tete) : [],
     sousTitre: separent.length ? "Ce qui les sépare" : "Comment j’en arrive là",
     rangs: separent.length ? separent : connues,
   };
 }
 
 function preparerTexte(quoi: string) {
-  const { loins, proches, pres, bout } = polesSecond();
+  const { loins, proches, pres, bout, ensemble } = polesSecond();
   const barre = (b: Bilan) => cases(ORDRE.map(b.nombre) as [number, number, number]);
   const cote = (titre: string, bilans: Bilan[]) => bilans.map((b) => `${titre} : ${dernier(b.id)}\n${barre(b)}`);
   const [titre, lignes, adresse] = quoi === "second"
-    ? ["2027, 2e tour : et s’il n’en reste que deux ?", proches.length ? [...cote(bout, loins), ...cote(`Le ${pres}`, proches)] : cote("À égalité", loins), "2027.sylve.org/second-tour"]
+    ? ["2027, 2e tour : et s’il n’en reste que deux ?", proches.length ? [...cote(bout, loins), ...cote(`Le ${pres}`, proches)] : cote(ensemble, loins), "2027.sylve.org/second-tour"]
     : ["2027, 1er tour : qui porte mes idées ?", calculer().retenus.slice(0, PARTAGES).map((b) => `${dernier(b.id)}\n${barre(b)}`), "2027.sylve.org"];
   return `${titre}\n\n${lignes.join("\n")}\n\n⬜ proche\n${adresse}`;
 }
@@ -488,7 +488,7 @@ async function partager(quoi: string) {
     return navigator.canShare?.(avecTexte) ? avecTexte : { files: [image] };
   };
   const parTelephone = matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [image] });
-  montrerFeuille("", "", "Partager mon résultat", `<div class="formes"><button class="bouton" data-forme="image" aria-pressed="true">Image</button><button class="bouton" data-forme="texte" aria-pressed="false">Texte</button></div><div data-vue="image"><label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage">${parTelephone ? `<button class="bouton plein" data-envoyer>Partager</button>` : ""}<button class="bouton${parTelephone ? "" : " plein"}" data-copier-image>Copier l’image</button><button class="bouton" data-garder>Enregistrer</button></div></div><div data-vue="texte" hidden><p class="texte-partage">${texte}</p><p class="repere">Une case vaut environ un dixième des réponses comparées. Vos réponses n’y sont pas.</p><div class="actions-partage seule"><button class="bouton plein" data-copier>Copier en texte</button></div></div>`);
+  montrerFeuille("", "", "Partager mon résultat", `<div class="formes"><button class="bouton" data-forme="image" aria-pressed="true">Image</button><button class="bouton" data-forme="texte" aria-pressed="false">Texte</button></div><div data-vue="image"><div class="cadre-partage"><img class="carte-partage" alt="Image de votre résultat" src="${await enTexte(image)}" width="${toile.width}" height="${toile.height}"></div><label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><div class="actions-partage">${parTelephone ? `<button class="bouton plein" data-envoyer>Partager</button>` : ""}<button class="bouton${parTelephone ? "" : " plein"}" data-copier-image>Copier</button><button class="bouton" data-garder>Enregistrer</button></div><p class="repere" role="status">L’image est faite sur votre appareil. Le site ne reçoit rien.</p></div><div data-vue="texte" hidden><p class="texte-partage">${texte}</p><p class="repere">Une case vaut environ un dixième des réponses comparées. Vos réponses n’y sont pas.</p><div class="actions-partage"><button class="bouton plein" data-copier>Copier en texte</button></div></div>`);
   feuille.querySelectorAll<HTMLElement>("[data-forme]").forEach((b, _, tous) => b.addEventListener("click", () => {
     tous.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     feuille.querySelectorAll<HTMLElement>("[data-vue]").forEach((v) => (v.hidden = v.dataset.vue !== b.dataset.forme));
@@ -510,15 +510,14 @@ async function partager(quoi: string) {
   const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
   const bloquer = (oui: boolean) => [choix, ...feuille.querySelectorAll<HTMLButtonElement>("[data-vue=image] .actions-partage button")].forEach((x) => (x.disabled = oui));
   const avis = feuille.querySelector<HTMLElement>("[role=status]")!;
-  const prevenir = (message: string) => {
-    avis.textContent = message;
-    avis.scrollIntoView({ block: "center" });
-  };
+  const prevenir = (message: string) => (avis.textContent = message);
   choix.addEventListener("change", async () => {
     bloquer(true);
     image = await peindre(choix.checked);
     Object.assign(vue, { src: await enTexte(image), width: toile.width, height: toile.height });
-    copier.textContent = "Copier l’image";
+    vue.classList.toggle("longue", choix.checked);
+    vue.parentElement!.scrollTop = 0;
+    copier.textContent = "Copier";
     bloquer(false);
   });
   envoyer?.addEventListener("click", async () => {
@@ -531,7 +530,7 @@ async function partager(quoi: string) {
   copier.addEventListener("click", async () => {
     try {
       await navigator.clipboard.write([new ClipboardItem({ "image/png": Promise.resolve(image) })]);
-      copier.textContent = "Image copiée";
+      copier.textContent = "Copiée";
     } catch {
       prevenir("La copie n’a pas marché. Enregistrez l’image, ou gardez le doigt appuyé dessus.");
     }
