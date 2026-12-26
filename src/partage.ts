@@ -1,4 +1,5 @@
 export type Accord = "identique" | "proche" | "different" | "absent";
+export const ORDRE = ["different", "proche", "identique"] as const;
 export type Tete = { nom: string; court: string; initiales: string; image?: string; bilan: string };
 export type Face = { titre: string; tetes: Tete[] };
 export type Rang = { sujet: string; reponse: string; accords: Accord[] };
@@ -179,7 +180,7 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
     });
     let x = MARGE;
     police(25);
-    for (const a of (Object.keys(marques) as Accord[]).filter((a) => carte.rangs.some((r) => r.accords.includes(a)))) {
+    for (const a of ([...ORDRE, "absent"] as Accord[]).filter((a) => carte.rangs.some((r) => r.accords.includes(a)))) {
       marque(a, x + 21, bas + 14);
       ecrire([marques[a].mot], x + 52, bas, 30);
       x += 52 + c.measureText(marques[a].mot).width + 34;
@@ -193,6 +194,7 @@ export async function dessiner(toile: HTMLCanvasElement, carte: Carte, avecRepon
 }
 
 const CASES = 10;
+const CARRES = { different: "🟥", proche: "⬜", identique: "🟩" };
 
 export function cases(comptes: [number, number, number]) {
   const total = comptes[0] + comptes[1] + comptes[2];
@@ -204,5 +206,5 @@ export function cases(comptes: [number, number, number]) {
   }, 0);
   const barres = Array.from({ length: CASES + 1 }, (_, a) => Array.from({ length: CASES + 1 - a }, (_, b) => [a, b, CASES - a - b])).flat();
   const barre = barres.reduce((mieux, b) => (infidele(b) < infidele(mieux) - 1e-9 ? b : mieux));
-  return `${barre[0] ? "✓" : ""}${["🟩", "⬜", "🟥"].map((signe, i) => signe.repeat(barre[i])).join("")}${barre[2] ? "✕" : ""}`;
+  return `${barre[0] ? "✕" : ""}${ORDRE.map((etat, i) => CARRES[etat].repeat(barre[i])).join("")}${barre[2] ? "✓" : ""}`;
 }

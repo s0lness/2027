@@ -7,7 +7,7 @@ import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, t
 import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
 import { bilansSecond, comparable, type Duel, duelSecond, ECARTS_MINIMUM, finalistes, positionsConnues, questionsSecond } from "./second";
-import { type Accord, type Carte, cases, dessiner, marques } from "./partage";
+import { type Accord, type Carte, cases, dessiner, marques, ORDRE } from "./partage";
 import citations from "./jeu.json";
 import controle from "./controle.json";
 import fichier from "./portraits.json";
@@ -221,7 +221,7 @@ type Calcul = ReturnType<typeof calculer>;
 const phrase = (b: Bilan) => {
   const [oui, non] = [b.nombre("identique"), b.nombre("different")];
   if (!oui && !non) return "Aucune de vos idées trouvée, ni pour ni contre";
-  return `${oui ? `D’accord avec ${oui > 1 ? `${oui} de vos idées` : "une de vos idées"}` : "D’accord avec aucune de vos idées"}${non ? `, en désaccord sur ${non}` : ""}`;
+  return `${non ? `En désaccord avec ${non > 1 ? `${non} de vos idées` : "une de vos idées"}, d’accord` : "D’accord"} avec ${["aucune", "une"][oui] ?? oui}${non ? "" : " de vos idées"}`;
 };
 const oppositions: ({ candidat: string; texte: string } & Porteur)[] = oppositionsJson as never;
 type Annonce = { candidat: string; nombre?: number; texte: string; date: string; source: string; url: string };
@@ -231,7 +231,7 @@ const RAISONS = 3;
 function raisons(b: Bilan, reactions: Record<string, string>) {
   const mienne = (e: Etape) => Number(mien.doubles.includes(cle(e))) * 2 + Number(mien.themes.includes(themeDe(e)));
   const vues = b.lignes.filter((l) => l.e.type === "mesure");
-  return `${([["identique", "Avec vous"], ["different", "Contre vous"]] as const).map(([etat, nom]) => {
+  return `${([["different", "Contre vous"], ["identique", "Avec vous"]] as const).map(([etat, nom]) => {
     const dedans = b.lignes.filter((l) => l.etat === etat && l.e.type === "sujet").sort((x, y) => mienne(y.e) - mienne(x.e));
     const reste = dedans.length - RAISONS;
     return dedans.length ? `<span class="raison"><strong><b data-etat="${etat}"></b>${nom}</strong> ${dedans.slice(0, RAISONS).map((l) => titreDe(l.e)).join(" · ")}${reste > 0 ? ` · et ${prononcer(reste, "autre", "autres")}` : ""}</span>` : "";
@@ -265,10 +265,11 @@ function ligneIdee({ e, etat }: Bilan["lignes"][number], id: string, reactions: 
   });
 }
 
-const groupes: [Proximite, string][] = [["different", "En désaccord"], ["proche", "Proche"], ["identique", "D’accord"], ["absent", "Pas de position trouvée"]];
+const groupes: Record<Proximite, string> = { different: "En désaccord", proche: "Proche", identique: "D’accord", absent: "Pas de position trouvée" };
 const rangees = (b: Bilan, reactions: Record<string, string>) => {
   const double = (l: Bilan["lignes"][number]) => Number(mien.doubles.includes(cle(l.e)));
-  const blocs = groupes.map(([etat, nom]) => {
+  const blocs = ([...ORDRE, "absent"] as const).map((etat) => {
+    const nom = groupes[etat];
     const lignes = b.lignes.filter((l) => l.etat === etat).sort((x, y) => double(y) - double(x)).map((l) => ligneIdee(l, b.id, reactions));
     if (etat !== "absent") return groupeSujets(nom, lignes, etat);
     return lignes.length ? `<details class="point muets"><summary><span>${nom}<small>${prononcer(lignes.length, "idée", "idées")}</small></span></summary>${lignes.join("")}</details>` : "";
@@ -279,10 +280,10 @@ const rangees = (b: Bilan, reactions: Record<string, string>) => {
 function signaux(b: Bilan, reactions: Record<string, string>) {
   const siennes = (r: string, etat: Proximite) => b.lignes.filter((l) => l.etat === etat && reactions[cle(l.e)] === r).map((l) => `« ${titreDe(l.e)} »`);
   const alertes = siennes("inacceptable", "different"), decisives = siennes("decisif", "identique");
-  return `${decisives.length ? `<span class="signal"><strong>Porte ce qui est décisif pour vous</strong> ${decisives.join(", ")}</span>` : ""}${alertes.length ? `<span class="signal alerte"><strong>Porte ce que vous jugez inacceptable</strong> ${alertes.join(", ")}</span>` : ""}`;
+  return `${alertes.length ? `<span class="signal alerte"><strong>Porte ce que vous jugez inacceptable</strong> ${alertes.join(", ")}</span>` : ""}${decisives.length ? `<span class="signal"><strong>Porte ce qui est décisif pour vous</strong> ${decisives.join(", ")}</span>` : ""}`;
 }
 
-const barre = (b: Bilan) => `<span class="barre" aria-hidden="true">${(["identique", "proche", "different"] as const).map((e) => `<b data-etat="${e}"></b>`.repeat(b.nombre(e))).join("")}</span>`;
+const barre = (b: Bilan) => `<span class="barre" aria-hidden="true">${ORDRE.map((e) => `<b data-etat="${e}"></b>`.repeat(b.nombre(e))).join("")}</span>`;
 
 function carte(b: Bilan, reactions: Record<string, string>) {
   const c = candidats.find((x) => x.id === b.id)!;
@@ -308,7 +309,7 @@ function tuiles({ retenus, reactions }: Calcul) {
   const cartes = choisis.map((s) => `<button class="sujet-carte" data-teinte="${s.theme}" data-ouvrir="${s.id}">${icone(s.theme)}<strong>${s.titre}</strong><span class="visages">${retenus.map((b) => visage(b, avis(b, s, reactions[`sujet:${s.id}`]))).join("")}</span></button>`);
   if (coutsDe(retenus).length) cartes.splice(TUILES - 1, 0, `<button class="sujet-carte" data-ouvrir="couts">${icone("impots")}<strong>Le coût de leurs mesures</strong><span class="visages">${retenus.map((b) => `<span class="visage">${portrait(candidats.find((x) => x.id === b.id)!)}</span>`).join("")}</span></button>`);
   return `<h2 class="partie">Sujet par sujet</h2>
-    <p class="legende"><span><b data-etat="identique"></b>D’accord</span><span><b data-etat="proche"></b>Proche</span><span><b data-etat="different"></b>En désaccord</span><span><b data-etat="absent"></b>Rien trouvé</span></p>
+    <p class="legende">${ORDRE.map((e) => `<span><b data-etat="${e}"></b>${groupes[e]}</span>`).join("")}<span><b data-etat="absent"></b>Rien trouvé</span></p>
     <div class="sujets-cartes">${cartes.join("")}</div>
     ${cartes.length > TUILES ? `<button class="bouton" data-deplier>Voir ${prononcer(cartes.length - TUILES, "autre carte", "autres cartes")}</button>` : ""}`;
 }
@@ -397,12 +398,12 @@ function duelsDe() {
   return `<div class="duels"><div class="qui-duel" role="group" aria-label="Candidat">${finalistes.candidats.map((id) => `<button data-duels-de="${id}" aria-pressed="${id === enDuel}">${teteDe(id)}<span>${dernier(id)}</span></button>`).join("")}</div><ul>${duels.map(rangDuel).join("")}</ul></div>`;
 }
 
-const MARQUES = [["identique", "accord", "accords"], ["proche", "proche", "proches"], ["different", "désaccord", "désaccords"]] as const;
+const comptes = { different: ["désaccord", "désaccords"], proche: ["proche", "proches"], identique: ["accord", "accords"] } as const;
 
 function pole(b: Bilan, etat: "identique" | "different") {
   const dedans = b.lignes.filter((l) => l.etat === etat);
   const reste = dedans.length - RAISONS;
-  return `<article class="pole">${teteDe(b.id)}<h3><button data-ouvrir="tete:${b.id}">${nomDe(b.id)}</button></h3><p class="compte">${MARQUES.map(([e, un, plusieurs]) => `<span><b data-etat="${e}"></b>${b.nombre(e)}<span class="lu"> ${b.nombre(e) > 1 ? plusieurs : un}</span></span>`).join("")}</p>${dedans.length ? `<h4><b data-etat="${etat}"></b>${etat === "identique" ? "Avec vous" : "Contre vous"}</h4><ul>${dedans.slice(0, RAISONS).map((l) => `<li>${titreDe(l.e)}</li>`).join("")}${reste > 0 ? `<li>et ${prononcer(reste, "autre", "autres")}</li>` : ""}</ul>` : ""}</article>`;
+  return `<article class="pole">${teteDe(b.id)}<h3><button data-ouvrir="tete:${b.id}">${nomDe(b.id)}</button></h3><p class="compte">${ORDRE.map((e) => `<span><b data-etat="${e}"></b>${b.nombre(e)}<span class="lu"> ${comptes[e][Number(b.nombre(e) > 1)]}</span></span>`).join("")}</p>${dedans.length ? `<h4><b data-etat="${etat}"></b>${etat === "identique" ? "Avec vous" : "Contre vous"}</h4><ul>${dedans.slice(0, RAISONS).map((l) => `<li>${titreDe(l.e)}</li>`).join("")}${reste > 0 ? `<li>et ${prononcer(reste, "autre", "autres")}</li>` : ""}</ul>` : ""}</article>`;
 }
 
 function colonnePoles(titre: string, bilans: Bilan[], etat: "identique" | "different") {
@@ -414,7 +415,7 @@ const PILE = 72;
 function pile(b: Bilan) {
   const total = comparees(b);
   let y = 0;
-  return `<svg class="pile" viewBox="0 0 24 ${PILE}" aria-hidden="true">${[...MARQUES].reverse().map(([e]) => {
+  return `<svg class="pile" viewBox="0 0 24 ${PILE}" aria-hidden="true">${ORDRE.map((e) => {
     const h = (PILE * b.nombre(e)) / total;
     const milieu = y + h / 2;
     y += h;
@@ -461,10 +462,10 @@ function preparerCarte(quoi: string): Carte {
 
 function preparerTexte(quoi: string) {
   const { loins, proches, pres, bout } = polesSecond();
-  const barre = (b: Bilan) => cases([b.nombre("identique"), b.nombre("proche"), b.nombre("different")]);
+  const barre = (b: Bilan) => cases(ORDRE.map(b.nombre) as [number, number, number]);
   const cote = (titre: string, bilans: Bilan[]) => bilans.map((b) => `${titre} : ${dernier(b.id)}\n${barre(b)}`);
   const [titre, lignes, adresse] = quoi === "second"
-    ? ["2027, 2e tour : et s’il n’en reste que deux ?", proches.length ? [...cote(`Le ${pres}`, proches), ...cote(bout, loins)] : cote("À égalité", loins), "2027.sylve.org/second-tour"]
+    ? ["2027, 2e tour : et s’il n’en reste que deux ?", proches.length ? [...cote(bout, loins), ...cote(`Le ${pres}`, proches)] : cote("À égalité", loins), "2027.sylve.org/second-tour"]
     : ["2027, 1er tour : qui porte mes idées ?", calculer().retenus.slice(0, PARTAGES).map((b) => `${dernier(b.id)}\n${barre(b)}`), "2027.sylve.org"];
   return `${titre}\n\n${lignes.join("\n")}\n\n⬜ proche\n${adresse}`;
 }
@@ -625,7 +626,7 @@ function verdict() {
     <a class="credit" href="#/methode">Comment le résultat est calculé</a></section>`;
 }
 
-const bilanCourt = (b: Bilan) => [[b.nombre("identique"), "accord", "accords"] as const, [b.nombre("different"), "désaccord", "désaccords"] as const, [b.nombre("proche"), "proche", "proches"] as const].filter(([n]) => n).map(([n, un, plusieurs]) => prononcer(n, un, plusieurs)).join(", ") || "Rien de comparable trouvé";
+const bilanCourt = (b: Bilan) => ORDRE.filter((e) => b.nombre(e)).map((e) => prononcer(b.nombre(e), comptes[e][0], comptes[e][1])).join(", ") || "Rien de comparable trouvé";
 const rangFace = (b: Bilan, texte: string) => { const c = candidats.find((x) => x.id === b.id)!; return `<li><a class="ligne haute" href="#/face/${c.id}">${portrait(c)}<span>${nomComplet(c)}<small>${texte}</small></span><b>›</b></a></li>`; };
 const ELOIGNES = 3;
 
