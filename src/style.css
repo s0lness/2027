@@ -571,15 +571,28 @@ button.credit { justify-self: start; align-self: flex-start; text-align: left; b
   .milieu button { font-size: 14px; }
   .milieu .extreme, .sens { display: none; }
 }
-.face-a-face { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px 10px; padding: 20px 14px; border-radius: 20px; background: var(--carte); }
-.face-a-face > b { padding-bottom: 54px; }
-.cote { display: grid; justify-items: center; gap: 10px; }
-.cote .portrait { width: 88px; height: 88px; }
-.cote > span { display: grid; border-radius: 50%; }
-.cote > [data-devant] { box-shadow: 0 0 0 4px var(--carte), 0 0 0 9px #7a5cf0; }
-.cote select { width: 100%; max-width: 240px; min-height: 44px; padding: 0 10px; border: 1px solid var(--trait); border-radius: 12px; background: var(--fond); color: inherit; font: inherit; font-size: 16px; }
-.face-a-face > p, .face-a-face > .bouton { grid-column: 1 / -1; margin: 0; text-align: center; }
-.face-a-face > p { min-height: 50px; font-size: 18px; }
-.face-a-face > p small { display: block; }
+.qui-duel { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px 4px; margin-bottom: 14px; }
+.qui-duel button { display: grid; justify-items: center; gap: 4px; padding: 6px 0; border: 0; border-radius: 12px; background: none; font-size: 12px; white-space: nowrap; }
+.qui-duel .portrait { width: 48px; height: 48px; }
+.qui-duel [aria-pressed="true"] { background: var(--accent); color: var(--sur); }
+.duels ul { display: grid; gap: 6px; padding: 0; list-style: none; }
+.duels li button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 8px 14px 8px 10px; border: 1px solid transparent; border-radius: 14px; text-align: left; }
+.duels li button > span:not(.portrait, .deux) { flex: 1; min-width: 0; }
+.duels li .portrait { flex: none; width: 44px; height: 44px; }
+.duels li .deux .portrait { width: 32px; height: 32px; }
+.duels small { display: block; color: inherit; font-size: 14px; }
+.duels em { font-size: 14px; font-style: normal; font-weight: 650; text-align: right; }
+[data-palier="0"] { border-color: var(--trait) !important; background: var(--fond); }
+[data-palier="1"] { background: #ebe5ff; }
+[data-palier="2"] { background: #b9a5ff; }
+[data-palier="3"] { background: #5133c4; color: #fff; }
+[data-palier="inconnu"] { background: #ededeb; color: var(--doux); }
+.duels [data-palier="0"] em, .duels [data-palier="inconnu"] em { max-width: 90px; font-weight: 400; }
+@media (min-width: 860px) {
+  .qui-duel { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+  .duels ul { grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(4, auto); gap: 8px; }
+}
+@media (max-width: 379px) { .qui-duel button { font-size: 11px; } }
 @media (min-width: 1100px) { .second:has(.poles) > h1, .second:has(.poles) > h1 + p { justify-self: center; text-align: center; } }
 @media (max-width: 379px) { .milieu .portrait { width: 30px; height: 30px; } .milieu .echelle::before { top: 15px; } .milieu button { font-size: 10.5px; } .milieu li:nth-child(odd) button span:not(.portrait) { top: 34px; } }
+@media (max-width: 379px) { .duels li button { gap: 8px; padding: 8px 10px 8px 8px; } .duels small, .duels em { font-size: 13px; } }

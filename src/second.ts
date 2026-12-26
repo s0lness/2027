@@ -11,11 +11,13 @@ export const QUESTIONS_SECOND = 10;
 export const ECARTS_MINIMUM = 3;
 const ECARTS_VISES = 5;
 const EGALITE = 0.2;
+const PRUDENCE = 3;
+const PALIERS = [0.35, 0.6];
 const LOIN = -1 / 3;
 
 export type Issue = "moins-loin" | "egalite" | "inconnu";
 export type Ecart = { sujet: string; vers: string; force: number };
-export type Duel = { a: string; b: string; issue: Issue; moinsLoin: string; loin: boolean; ecarts: Ecart[]; communs: number };
+export type Duel = { a: string; b: string; issue: Issue; moinsLoin: string; palier: number; force: number; loin: boolean; ecarts: Ecart[]; communs: number };
 
 const paires = finalistes.candidats.flatMap((a, i) => finalistes.candidats.slice(i + 1).map((b) => [a, b] as const));
 const etapeSujet = (id: string): Etape => ({ phase: "choisi", type: "sujet", id });
@@ -58,5 +60,6 @@ export function duelSecond(x: Bilan, y: Bilan): Duel {
   const poids = communes.reduce((n, [l]) => n + l.poids, 0);
   const moyenne = (rang: 0 | 1) => communes.reduce((n, c) => n + c[rang].poids * c[rang].valeur, 0) / poids;
   const issue = ecarts.length < ECARTS_MINIMUM ? "inconnu" : Math.abs(avance) < EGALITE * total ? "egalite" : "moins-loin";
-  return { a: x.id, b: y.id, issue, moinsLoin: avance > 0 ? x.id : y.id, loin: communes.length >= ECARTS_MINIMUM && moyenne(0) <= LOIN && moyenne(1) <= LOIN, ecarts, communs: communes.length };
+  const force = total ? (Math.abs(avance) / total) * (ecarts.length / (ecarts.length + PRUDENCE)) : 0;
+  return { a: x.id, b: y.id, issue, force, palier: issue === "moins-loin" ? 1 + PALIERS.filter((p) => force >= p).length : 0, moinsLoin: avance > 0 ? x.id : y.id, loin: communes.length >= ECARTS_MINIMUM && moyenne(0) <= LOIN && moyenne(1) <= LOIN, ecarts, communs: communes.length };
 }

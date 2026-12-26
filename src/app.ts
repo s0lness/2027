@@ -365,17 +365,23 @@ function questionSecond(questions: string[], n: number) {
 }
 
 const issues = { egalite: "Presque à égalité", inconnu: "On n’en sait pas assez" };
-const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `${dernier(d.moinsLoin)} est moins loin de vous` : issues[d.issue]);
-let choisisDuel: [string, string] | undefined;
+const nettetes = ["", "un peu", "nettement", "franchement"];
+const direIssue = (d: Duel) => (d.issue === "moins-loin" ? `${dernier(d.moinsLoin)} est ${nettetes[d.palier]} moins loin de vous` : issues[d.issue]);
+let enDuel: string | undefined;
 
-function faceAFace() {
-  const [a, b] = choisisDuel!;
+function rangDuel(d: Duel) {
+  const [moi, autre] = d.a === enDuel ? [d.a, d.b] : [d.b, d.a];
+  const gagne = d.issue === "moins-loin";
+  const texte = gagne ? `<strong>${dernier(d.moinsLoin)}</strong><small>face à ${dernier(d.moinsLoin === moi ? autre : moi)}</small>` : `<strong>${dernier(moi)} ou ${dernier(autre)}</strong>`;
+  return `<li><button data-ouvrir="second:${moi}:${autre}" data-palier="${d.issue === "inconnu" ? "inconnu" : d.palier}">${gagne ? teteDe(d.moinsLoin) : `<span class="deux">${teteDe(moi)}${teteDe(autre)}</span>`}<span>${texte}</span><em>${gagne ? nettetes[d.palier] : d.issue === "egalite" ? "presque à égalité" : "on n’en sait pas assez"}</em></button></li>`;
+}
+
+function duelsDe() {
   const bilans = calculerSecond();
-  const d = duelSecond(bilans.find((x) => x.id === a)!, bilans.find((x) => x.id === b)!);
-  const liste = (cote: 0 | 1) => `<select data-cote="${cote}" aria-label="${cote ? "Second" : "Premier"} candidat">${finalistes.candidats.map((id) => `<option value="${id}"${id === choisisDuel![cote] ? " selected" : ""}>${dernier(id)}</option>`).join("")}</select>`;
-  const visageDe = (id: string) => `<span${d.issue === "moins-loin" && d.moinsLoin === id ? " data-devant" : ""}>${teteDe(id)}</span>`;
-  return `<div class="face-a-face"><div class="cote">${visageDe(a)}${liste(0)}</div><b>ou</b><div class="cote">${visageDe(b)}${liste(1)}</div>
-    <p aria-live="polite"><strong>${direIssue(d)}</strong>${d.loin ? "<small>Les deux sont loin de vous</small>" : ""}</p><button class="bouton" data-ouvrir="second:${a}:${b}">Voir ce qui les sépare</button></div>`;
+  const lui = bilans.find((b) => b.id === enDuel)!;
+  const cote = (d: Duel) => (d.issue === "inconnu" ? -2 : d.issue === "egalite" ? 0 : d.moinsLoin === enDuel ? d.force : -d.force);
+  const duels = bilans.filter((b) => b !== lui).map((b) => duelSecond(lui, b)).sort((x, y) => cote(y) - cote(x));
+  return `<div class="duels"><div class="qui-duel" role="group" aria-label="Candidat">${finalistes.candidats.map((id) => `<button data-duels-de="${id}" aria-pressed="${id === enDuel}">${teteDe(id)}<span>${dernier(id)}</span></button>`).join("")}</div><ul>${duels.map(rangDuel).join("")}</ul></div>`;
 }
 
 function pole(b: Bilan, etat: "identique" | "different") {
@@ -395,28 +401,35 @@ function polesSecond() {
 
 function preparerCarte(quoi: string): Carte {
   const deuxieme = quoi === "second";
-  const { loins, proches, pres, bout } = polesSecond();
+  const { connus, loins, proches, pres, bout } = polesSecond();
   const calcul = deuxieme ? undefined : calculer();
-  const bilans = calcul ? calcul.retenus.slice(0, PARTAGES) : [...loins, ...proches];
+  const bilans = calcul ? calcul.retenus.slice(0, PARTAGES) : proches.length ? [loins[0], proches[0]] : [loins[0]];
   const reactions = calcul ? calcul.reactions : reactionsSecond();
   const questions = [...new Map(bilans.flatMap((b) => b.lignes).filter((l) => l.e.type === "sujet").map((l) => [cle(l.e), l.e])).values()];
   const rangs = questions.map((e) => ({ sujet: titreDe(e), reponse: maReaction(e, reactions), accords: bilans.map((b) => (b.lignes.find((l) => cle(l.e) === cle(e))?.etat ?? "absent") as Accord) }));
+  const connues = rangs.filter((r) => r.accords.some((a) => a !== "absent"));
+  const separe = ({ accords: [a, b] }: { accords: Accord[] }) => a !== "absent" && b !== "absent" && a !== b;
+  const separent = deuxieme ? rangs.filter(separe) : [];
+  const tete = (b: Bilan) => {
+    const c = candidats.find((x) => x.id === b.id)!;
+    return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, bilan: bilanCourt(b) };
+  };
   return {
     fond: deuxieme ? "#beacff" : "#ff9d85",
-    question: deuxieme ? "Présidentielle 2027, second tour" : "Présidentielle 2027",
-    titre: deuxieme ? "Qui est le moins loin de mes\u00a0idées ?" : "Qui porte mes idées ?",
+    tour: deuxieme ? "2e tour" : "1er tour",
+    titre: deuxieme ? "Et s’il n’en reste que\u00a0deux ?" : "Qui porte mes idées ?",
     adresse: deuxieme ? "2027.sylve.org/second-tour" : "2027.sylve.org",
-    tetes: bilans.map((b) => {
-      const c = candidats.find((x) => x.id === b.id)!;
-      return { nom: nomDe(b.id), court: c.nom, initiales: c.prenom[0] + c.nom[0], image: portraits[b.id]?.image, titre: deuxieme && proches.length ? (loins.includes(b) ? bout : `Le ${pres}`) : undefined, bilan: bilanCourt(b) };
-    }),
-    rangs: rangs.filter((r) => r.accords.some((a) => a !== "absent")),
+    tetes: bilans.map(tete),
+    faces: deuxieme ? [{ titre: proches.length ? bout : "À égalité", tetes: loins.map(tete) }, ...(proches.length ? [{ titre: `Le ${pres}`, tetes: proches.map(tete) }] : [])] : undefined,
+    ordre: deuxieme ? connus.map(tete) : [],
+    sousTitre: separent.length ? "Ce qui les sépare" : "Comment j’en arrive là",
+    rangs: separent.length ? separent : connues,
   };
 }
 
 async function partager(quoi: string) {
   const carte = preparerCarte(quoi);
-  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox" checked>Montrer aussi mes réponses</label><canvas class="carte-partage" role="img" aria-label="Image de votre résultat"></canvas><p class="repere">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>Partager</button><button class="bouton" data-garder>Enregistrer</button></div>`);
+  montrerFeuille("", "", "Partager mon résultat", `<label class="avec"><input type="checkbox">Montrer aussi mes réponses</label><canvas class="carte-partage" role="img" aria-label="Image de votre résultat"></canvas><p class="repere">L’image est faite sur votre appareil. Le site ne reçoit rien.</p><div class="actions-partage"><button class="bouton plein" data-envoyer>Partager</button><button class="bouton" data-garder>Enregistrer</button></div>`);
   const toile = feuille.querySelector("canvas")!;
   const envoyer = feuille.querySelector<HTMLButtonElement>("[data-envoyer]")!;
   const choix = feuille.querySelector<HTMLInputElement>(".avec input")!;
@@ -449,17 +462,16 @@ function resultatSecond() {
   const { connus, loins, proches, devant, pres, bout } = polesSecond();
   if (!connus.length) return `<section class="etroit resultat second"><h1>On n’en sait pas assez</h1><p class="repere">Il faut au moins ${ECARTS_MINIMUM} réponses comparables avec un candidat.</p><a class="bouton plein" href="#/second/1">Revoir les questions</a></section>`;
   const noms = new Intl.ListFormat("fr").format(devant.map((b) => nomDe(b.id)));
-  const suivis = connus.slice(-2).reverse().map((b) => b.id);
-  choisisDuel ??= suivis.length > 1 ? [suivis[0], suivis[1]] : [finalistes.candidats[0], finalistes.candidats[1]];
+  enDuel ??= connus.at(-1)!.id;
   return `<section class="etroit resultat second"><h1>${noms} ${devant.length > 1 ? "sont" : "est"} ${devant.length > 1 ? `les ${pres.replace("proche", "proches")}` : `le ${pres}`} de vos idées</h1>
     <p class="repere">Parmi les ${enLettres[finalistes.candidats.length]} candidats comparés ici.</p>
     ${proches.length ? `<div class="poles"><section><h2>${bout}</h2>${loins.map((b) => pole(b, "different")).join("")}</section><div class="milieu"><p class="sens" aria-hidden="true"><span>Plus loin</span><span>Plus proche</span></p><ol class="echelle" aria-label="Du plus loin au plus proche">${connus.map((b) => `<li${loins.includes(b) || proches.includes(b) ? ` class="extreme"` : ""}><button data-ouvrir="tete:${b.id}">${teteDe(b.id)}<span>${dernier(b.id)}</span></button></li>`).join("")}</ol></div><section><h2>Le ${pres}</h2>${proches.map((b) => pole(b, "identique")).join("")}</section></div>` : loins.map((b) => carte(b, reactionsSecond())).join("")}
     ${essai ? `<button class="bouton plein" data-ouvrir="partager:second">Partager mon résultat</button>` : ""}
-    <h2 class="partie">Comparer deux candidats</h2>
-    <p class="repere">Choisissez deux noms pour voir lequel est le moins loin de vos réponses.</p>
-    ${faceAFace()}
+    <h2 class="partie">Duel par duel</h2>
+    <p class="repere">Choisissez un candidat pour voir ses ${enLettres[finalistes.candidats.length - 1]} duels. Le nom en couleur est le moins loin de vous : plus c’est foncé, plus l’écart est franc.</p>
+    ${duelsDe()}
     <h2 class="partie">Comment c’est calculé</h2>
-    <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
+    <p>Pour chaque duel, seuls comptent les sujets où l’avis des deux est connu et où l’un est plus proche de vous que l’autre. Il en faut au moins ${ECARTS_MINIMUM}. L’écart compte moins quand il repose sur peu de sujets : « franchement » en demande au moins cinq. « Les deux sont loin » : chacun a au moins deux fois plus de désaccords que d’accords avec vous sur les sujets où leur avis à tous deux est connu.</p>
     <a class="bouton" href="#/second/1">Revoir ces questions</a><a class="bouton" href="${reprise()}">${pret() && parcours(mien).complet ? "Mon résultat au quiz" : "Faire le quiz complet"}</a></section>`;
 }
 
@@ -1102,15 +1114,12 @@ racine.addEventListener("click", (e) => {
   }
 });
 
-racine.addEventListener("change", (e) => {
-  const liste = (e.target as HTMLElement).closest<HTMLSelectElement>("[data-cote]");
-  if (!liste || !choisisDuel) return;
-  const cote = Number(liste.dataset.cote) as 0 | 1;
-  const avant = choisisDuel[cote];
-  if (choisisDuel[1 - cote] === liste.value) choisisDuel[1 - cote] = avant;
-  choisisDuel[cote] = liste.value;
-  racine.querySelector(".face-a-face")!.outerHTML = insecables(faceAFace());
-  racine.querySelector<HTMLElement>(`[data-cote="${cote}"]`)!.focus();
+racine.addEventListener("click", (e) => {
+  const id = (e.target as HTMLElement).closest<HTMLElement>("[data-duels-de]")?.dataset.duelsDe;
+  if (!id) return;
+  enDuel = id;
+  racine.querySelector(".duels")!.outerHTML = insecables(duelsDe());
+  racine.querySelector<HTMLElement>(`[data-duels-de="${id}"]`)!.focus();
 });
 racine.addEventListener("input", (e) => {
   const champ = e.target as HTMLInputElement;

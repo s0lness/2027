@@ -90,6 +90,10 @@ comparé. Marine Tondelier atteignait 3 % aussi ; elle s'est retirée en décemb
   données au hasard.
 - 3 000 profils au hasard : chacun sort « le plus loin » dans 7 à 14 % des cas, pour 11 % attendus. À cinq candidats,
   Marine Le Pen sortait à 38 %.
+- La couleur d'un duel dit la taille de l'écart : « un peu », « nettement » à partir de 0,35, « franchement » à partir de
+  0,6. L'écart va de 0 à 1 et il est réduit quand il repose sur peu de sujets : « franchement » en demande au moins cinq.
+  Sur 900 profils simulés, le gagnant des 10 questions l'est aussi sur les autres sujets dans plus de 8 duels sur 10 pour
+  « franchement », environ 6 sur 10 pour « nettement », à peine plus d'un sur deux pour « un peu ».
 - Limite : 31 % des duels restent sans réponse avec ces 10 questions, faute de trois sujets qui les séparent. Il en
   resterait 13 % avec 15 questions. Le quiz du premier tour fait baisser ce nombre.
 
