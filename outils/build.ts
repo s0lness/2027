@@ -35,6 +35,8 @@ const remplacer = (texte: string, avant: string, apres: string) => {
 };
 await Bun.write(`${dist}/second-tour.html`, [
   ["Qui porte mes idées ? Présidentielle 2027", "Qui est le moins loin de mes idées ? Second tour 2027"],
+  ["Quiz Présidentielles 2027", "Qui est le moins loin de mes idées ? Second tour 2027"],
+  ["Trouvez votre candidat sur 2027.sylve.org", "Pour chaque duel possible au second tour de la présidentielle 2027, le candidat le moins loin de vos réponses, phrases exactes et sources à l’appui."],
   ["Ce que veulent faire les candidats à la présidentielle 2027, phrases exactes et sources à l’appui, et un quiz pour voir qui porte vos idées.", "Pour chaque duel possible au second tour de la présidentielle 2027, le candidat le moins loin de vos réponses, phrases exactes et sources à l’appui."],
   ['content="https://2027.sylve.org/"', 'content="https://2027.sylve.org/second-tour"'],
   ["/apercu.png", await empreinte("apercu-second.png")],
