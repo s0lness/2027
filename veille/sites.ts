@@ -1,7 +1,7 @@
 export type Site = { departs: string[]; garde: RegExp; max: number };
 
 export const sites: Record<string, Site> = {
-  arthaud: { departs: ["https://www.nathalie-arthaud.info/"], garde: /nathalie-arthaud\.info\//, max: 40 },
+  arthaud: { departs: ["https://www.nathalie-arthaud.info/"], garde: /nathalie-arthaud\.info\/|lutte-ouvriere\.org\/medias\/document\//, max: 40 },
   asselineau: { departs: ["https://upr.fr/notre-programme", "https://upr.fr/"], garde: /upr\.fr\/.*(programme|president|2027)/, max: 30 },
   attal: { departs: ["https://attalpresident.fr/programme"], garde: /attalpresident\.fr\/programme/, max: 420 },
   batho: { departs: ["https://www.delphinebatho.fr/priorites/", "https://www.delphinebatho.fr/"], garde: /delphinebatho\.fr\/(priorites|actualites|[a-z-]+\/?$)/, max: 60 },
@@ -11,7 +11,7 @@ export const sites: Record<string, Site> = {
   "dupont-aignan": { departs: ["https://www.debout-la-france.fr/notre-projet/"], garde: /debout-la-france\.fr\/(notre-)?projet/, max: 80 },
   durif: { departs: ["https://2027presidentielle.fr/sylvain-pierre-durif"], garde: /2027presidentielle\.fr\/sylvain/, max: 10 },
   egger: { departs: ["https://solutiondemocratique.fr/"], garde: /solutiondemocratique\.fr\/.*(programme|proposition|mesure|projet|2027|egger)/i, max: 50 },
-  glucksmann: { departs: ["https://glucks2027.fr/"], garde: /glucks2027\.fr\//, max: 40 },
+  glucksmann: { departs: ["https://glucks2027.fr/"], garde: /glucks2027\.fr\/|place-publique\.eu\/document\//, max: 40 },
   kazib: { departs: ["https://anasse2027.fr/programme", "https://anasse2027.fr/"], garde: /anasse2027\.fr\//, max: 50 },
   labib: { departs: ["https://npa-revolutionnaires.org/"], garde: /npa-revolutionnaires\.org\/.*(labib|president|2027|programme)/, max: 40 },
   "le-pen": { departs: ["https://marinelepen.com/", "https://marinelepen.com/actualites"], garde: /marinelepen\.com\//, max: 80 },
@@ -30,5 +30,10 @@ export const sites: Record<string, Site> = {
   villepin: { departs: ["https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"], garde: /lafrancehumaniste\.fr\/programme\//, max: 60 },
   zemmour: { departs: ["https://www.ericzemmour.fr/"], garde: /ericzemmour\.fr\//, max: 70 },
 };
+
+export function chezLui({ garde }: Site, url: string) {
+  const { host, pathname } = new URL(url);
+  return new RegExp(`^(?:[\\w-]+\\.)*(?:${garde.source})`, garde.flags).test(host + pathname);
+}
 
 export const PRESSE = /(^|\.)(franceinfo\.fr|lemonde\.fr|lefigaro\.fr|liberation\.fr|lexpress\.fr|lepoint\.fr|20minutes\.fr|publicsenat\.fr|lcp\.fr|orange\.fr|cnews\.fr|sudradio\.fr|ici\.fr|radiofrance\.fr|politiquematin\.fr|nicepremium\.fr|la-croix\.com|lesechos\.fr|lopinion\.fr|legrandcontinent\.eu|marianne\.net|humanite\.fr|rfi\.fr|france24\.com|sudouest\.fr|lavoixdunord\.fr|courrier-picard\.fr|conseil-constitutionnel\.fr|vie-publique\.fr)$/;

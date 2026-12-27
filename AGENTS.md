@@ -86,7 +86,7 @@ Direction grand public. Depuis le 25/12/2026 : des couleurs, des réponses nuanc
 - Les réponses restent dans `localStorage`, jamais dans l'adresse ni sur un serveur.
 - `src/_headers` interdit toute connexion sortante et tout script extérieur : ni traceur, ni envoi. Ne pas l'assouplir.
   Il bloque aussi tout attribut `style` dans le HTML : passer par une classe. Le serveur local applique la même règle.
-  `no-transform` empêche Cloudflare d'insérer sa mesure d'audience, active sur toute la zone sylve.org.
+  `no-transform` empêche Cloudflare d'insérer sa mesure d'audience, active sur toute la zone sylve.org. Il coupe aussi la compression : jamais sur le JS ni le CSS (27/12/2026).
 - edouardphilippe.fr sans `www` renvoie toute page vers l'accueil : toujours `www.edouardphilippe.fr`.
 - Chaque réponse d’un sujet se comprend sans sa question, car la page d’un candidat ne montre que le titre et la réponse : jamais « Oui » seul (25/12/2026, sur Parcoursup).
 - Israël et aide aux pays pauvres (25/12/2026) : déclarations acceptées depuis janvier 2025, dit dans la page Méthode. Ailleurs, 2026.

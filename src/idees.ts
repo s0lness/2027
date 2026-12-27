@@ -78,7 +78,7 @@ function autreVersion(candidat: string, id: string, reactions: Reactions) {
   if (!tranchee(version)) return false;
   const siennes = reponses(trouver(candidat, id)!);
   const choisies = versions.find((v) => v.sujet === id && cochees(reactions[`sujet:${id}`]).includes(v.option) && siennes.includes(v.option));
-  return choisies !== undefined && !choisies.versions[Number(version)].candidats.includes(candidat);
+  return choisies !== undefined && !choisies.versions[Number(version)].candidats.includes(candidat) && choisies.versions.some((v) => v.candidats.includes(candidat));
 }
 
 function valeur(candidat: string, e: Etape, trouve: Proximite, reactions: Reactions) {

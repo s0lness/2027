@@ -4,7 +4,7 @@ import { boite, type Piece, pieceSeule } from "./boite";
 import signaturesJson from "./signatures.json";
 import oppositionsJson from "./oppositions.json";
 import { candidats, etudes, grandesIdees, motsCles, positions, sujets, themes, type Candidat, type Position, type Sujet } from "./donnees";
-import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, retenir, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
+import { type Bilan, type Choix, classer, cle, cochees, compte, conclure, connu, COURSE_MAXIMUM, COURSE_MINIMUM, couverture, EN_COURSE, type Etape, type Fiche, type Mesure, mesureDe, mesures, MESURES_CHACUN, parcours, pharesDe, type Porteur, proximite, type Proximite, reponses, sujetDe, themeDe, tranchee, trouver, versions, vuDe } from "./idees";
 import { icone, type Theme } from "./icones";
 import { bilansSecond, comparable, type Duel, duelSecond, ECARTS_MINIMUM, finalistes, positionsConnues, questionsSecond } from "./second";
 import { type Accord, type Carte, cases, dessiner, marques, ORDRE } from "./partage";
@@ -926,7 +926,7 @@ function listeSignatures() {
   const bloc = (titre: string, note: string, lignes: string[]) => `<section class="theme"><div><h2>${titre}</h2><p class="repere">${note}</p></div><ul>${lignes.join("")}</ul></section>`;
   return `<section class="chiffres"><h1>Où en sont les 500 signatures ?</h1>
     <p class="repere">Pour être candidat, il faut la signature de 500 élus, d’au moins 30 départements ou collectivités d’outre-mer. <strong>Aucune n’est encore validée, pour personne</strong> : la collecte officielle commence fin janvier 2027, <a class="lien" href="https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1" target="_blank" rel="noreferrer">selon l’Élysée</a>. En attendant, il n’y a que des promesses, annoncées par les candidats et que personne ne peut vérifier.</p>
-    ${bloc("Un chiffre annoncé", `Le plus récent trouvé au ${lu}. Les dates vont de septembre à décembre : ce n’est pas un classement.`, annonces.filter((a) => a.nombre).map(annonce))}
+    ${bloc("Un chiffre annoncé", `Le plus récent trouvé au ${lu}. Les dates diffèrent : ce n’est pas un classement.`, annonces.filter((a) => a.nombre).map(annonce))}
     ${bloc("Ils en parlent, sans chiffre", "Leur dernière déclaration trouvée.", annonces.filter((a) => !a.nombre).map(annonce))}
     ${bloc("Aucun chiffre trouvé", "Cela ne veut pas dire aucune promesse. Les partis qui ont beaucoup d’élus en parlent peu.", muets.map((c) => rang(c.id, "")))}
     <p class="repere">Signatures de 2022 : <a class="lien" href="https://presidentielle2022.conseil-constitutionnel.fr/les-parrainages/tous-les-parrainages.html" target="_blank" rel="noreferrer">Conseil constitutionnel</a>, liste définitive du 7 mars 2022.</p>
@@ -1186,12 +1186,12 @@ racine.addEventListener("click", (e) => {
     const total = questionsSecond(mien.reactions).length;
     mien.second[quoi!] = reaction;
     enregistrer();
-    location.hash = Number(numero) < total ? `#/second/${Number(numero) + 1}` : "#/second/resultat";
+    aller(Number(numero) < total ? `#/second/${Number(numero) + 1}` : "#/second/resultat");
   } else if (reaction) {
     const { etape: quoi, numero } = bouton.closest<HTMLElement>("[data-etape]")!.dataset;
     mien.reactions[quoi!] = reaction;
     enregistrer();
-    location.hash = Number(numero) < parcours(mien).etapes.length ? `#/idees/${Number(numero) + 1}` : "#/resultat";
+    aller(Number(numero) < parcours(mien).etapes.length ? `#/idees/${Number(numero) + 1}` : "#/resultat");
   }
   if (tranche) {
     const { duel: quel, numero } = bouton.closest<HTMLElement>("[data-duel]")!.dataset;
@@ -1224,6 +1224,10 @@ racine.addEventListener("input", (e) => {
   montrerRayons(champ.value);
 });
 
+function aller(adresse: string) {
+  if (location.hash === adresse) afficher();
+  else location.hash = adresse;
+}
 const retenirHauteur = () => history.replaceState({ ...history.state, y: scrollY }, "");
 history.scrollRestoration = "manual";
 document.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest('a[href^="#"]')) retenirHauteur(); }, true);

@@ -9,7 +9,7 @@ import signaturesJson from "../src/signatures.json";
 import sujetsJson from "../src/sujets.json";
 import { contient, lire, normal } from "./pages";
 import { comparer, ETAT, relever, type Ecart, type Releve } from "./releve";
-import { PRESSE, sites } from "./sites";
+import { chezLui, PRESSE, sites } from "./sites";
 
 type Proposition = {
   id: number;
@@ -62,6 +62,7 @@ function pret() {
   if (commande(["git", "branch", "--show-current"]) !== "main") throw new Error("le dépôt n'est pas sur main");
   if (commande(["git", "status", "--porcelain", "--untracked-files=no"])) throw new Error("le dépôt a des changements non enregistrés, rien publié");
   commande(["git", "pull", "-q", "--ff-only"]);
+  commande(["git", "push", "-q", "origin", "HEAD:main"]);
 }
 
 function publier(nom: string, message: string) {
@@ -94,7 +95,7 @@ async function releverTout() {
         const e = comparer(avant, apres);
         if (e.ajouts.length + e.retraits.length + e.disparues.length) resume.push(`- ${id} : ${e.ajouts.length} phrases nouvelles, ${e.retraits.length} parties, ${e.disparues.length} de nos citations disparues`);
       }
-      if (!Object.keys(apres.pages).length || apres.pannes.length > Object.keys(apres.pages).length) resume.push(`- ${id} : site illisible, ${apres.pannes[0] ?? "aucune page"}`);
+      if (!apres.lues || apres.pannes.length > apres.lues) resume.push(`- ${id} : site illisible, ${apres.pannes[0] ?? "aucune page"}`);
     }
   }));
   await ecrire(fichier.passe, { le: jour, finie: false } satisfies Passe);
@@ -115,6 +116,11 @@ function dateLue(t: string) {
   return iso > jour ? arreter(`date « ${t} » dans le futur`) : iso;
 }
 
+const auPlusTard = (t: string) => {
+  const m = /^(?:fin )?([a-zéû]+) (\d{4})$/.exec(t);
+  return m && MOIS.includes(m[1]!) ? `${m[2]}-${String(MOIS.indexOf(m[1]!) + 1).padStart(2, "0")}-31` : dateLue(t);
+};
+
 const candidat = (id = "") => candidats.find((c) => c.id === id) ?? arreter(`candidat inconnu : ${id}. Connus : ${candidats.map((c) => c.id).join(", ")}`);
 const besoin = (v: string | undefined, nom: string) => v?.trim() || arreter(`il manque --${nom}`);
 
@@ -127,7 +133,7 @@ async function verifiee(url: string, citations: string[]) {
 
 function chezQui(id: string, url: string) {
   const u = new URL(url);
-  return PRESSE.test(u.hostname) || sites[id]?.garde.test(u.host + u.pathname) || arreter(`${u.hostname} n'est ni son site ni un média de la liste (veille/sites.ts)`);
+  return PRESSE.test(u.hostname) || (sites[id] && chezLui(sites[id]!, url)) || arreter(`${u.hostname} n'est ni son site ni un média de la liste (veille/sites.ts)`);
 }
 
 const { invokeAgent } = await import(pathToFileURL(join(OUTILS, "lanceur.ts")).href as string).catch(() => ({ invokeAgent: undefined }));
@@ -178,6 +184,8 @@ async function signature(args: string[]) {
   const c = candidat(v.candidat);
   const url = besoin(v.url, "url"), date = besoin(v.date, "date"), texte = besoin(v.texte, "texte"), citation = besoin(v.citation, "citation"), source = besoin(v.source, "source");
   const nombre = v.nombre ? Number(v.nombre) : undefined;
+  if (/[<>&]/.test(texte)) arreter("texte sans < > ni &");
+  if (nombre !== undefined && !texte.replace(/\s/g, "").match(/\d+/g)?.includes(String(nombre))) arreter("le texte doit porter le même nombre");
   if (texte.length > 45) arreter("texte trop long, 45 caractères au plus");
   if (nombre !== undefined && (!Number.isInteger(nombre) || nombre < 1 || nombre > 5000)) arreter("nombre invalide");
   if (nombre !== undefined && !new RegExp(`(?<!\\d)${nombre}(?!\\d)`).test(normal(citation).replace(/(\d) (?=\d{3})/g, "$1"))) arreter("le nombre doit être en chiffres dans la citation");
@@ -189,7 +197,7 @@ async function signature(args: string[]) {
   const s = await json(`${RACINE}/src/signatures.json`, signaturesJson);
   const place = s.annonces.findIndex((a) => a.candidat === c.id);
   const ancienne = s.annonces[place] as { nombre?: number; date: string } | undefined;
-  if (ancienne && dateLue(date) <= dateLue(ancienne.date)) arreter(`pas plus récent que notre annonce du ${ancienne.date}`);
+  if (ancienne && dateLue(date) <= auPlusTard(ancienne.date)) arreter(`pas plus récent que notre annonce du ${ancienne.date}`);
   if (ancienne?.nombre && nombre === undefined) arreter("nous avons déjà un chiffre, une phrase sans chiffre ne le remplace pas");
   if (ancienne?.nombre && nombre !== undefined && nombre < ancienne.nombre) arreter(`plus bas que notre chiffre (${ancienne.nombre}) : à dire dans le verdict`);
   pret();
@@ -248,12 +256,15 @@ async function appliquer(id: number) {
   pret();
   const liste = (await Bun.file(`${RACINE}/src/positions.json`).json()) as Position[];
   const place = liste.findIndex((x) => x.candidat === p.candidat && x.sujet === p.sujet);
-  if (JSON.stringify(liste[place]) !== JSON.stringify(p.avant)) arreter("cette position a changé depuis la proposition : à revoir en session");
-  if (!p.retirer) await verifiee(p.apres!.url, p.apres!.citation);
-  if (place >= 0) liste.splice(place, 1, ...(p.apres ? [p.apres] : []));
-  else liste.push(p.apres!);
-  await ecrireSource("positions.json", liste);
-  publier("positions.json", `Position ${p.candidat}, ${p.sujet} : ${p.quoi}`);
+  const dejaLa = JSON.stringify(liste[place]) === JSON.stringify(p.apres);
+  if (!dejaLa && JSON.stringify(liste[place]) !== JSON.stringify(p.avant)) arreter("cette position a changé depuis la proposition : à revoir en session");
+  if (!dejaLa) {
+    if (!p.retirer) await verifiee(p.apres!.url, p.apres!.citation);
+    if (place >= 0) liste.splice(place, 1, ...(p.apres ? [p.apres] : []));
+    else liste.push(p.apres!);
+    await ecrireSource("positions.json", liste);
+    publier("positions.json", `Position ${p.candidat}, ${p.sujet} : ${p.quoi}`);
+  }
   p.etat = "appliquee";
   await ecrire(fichier.propositions, toutes);
   console.log(`appliquée et publiée : ${commande(["git", "rev-parse", "--short", "HEAD"])}`);
